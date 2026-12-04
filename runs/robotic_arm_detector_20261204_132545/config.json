@@ -1,0 +1,21 @@
+{
+  "annotations": "data/coco/annotations.json",
+  "images": "data/raw/images",
+  "output_root": "runs",
+  "run_name": "robotic_arm_detector",
+  "epochs": 40,
+  "batch_size": 8,
+  "image_size": 256,
+  "learning_rate": 0.0005,
+  "weight_decay": 0.0001,
+  "warmup_epochs": 2,
+  "patience": 10,
+  "min_delta": 0.0001,
+  "box_weight": 5.0,
+  "workers": 0,
+  "device": "auto",
+  "seed": 42,
+  "score_threshold": 0.05,
+  "max_train_batches": null,
+  "max_val_batches": null
+}

@@ -1,0 +1,778 @@
+[
+  {
+    "question": "Give me a statistical health check of the dataset: how many images and boxes are there, and what does the box-area distribution look like?",
+    "answer": "**Offline deterministic audit.** No LLM API key was configured, so this answer was produced by the built-in planner using the same retrieval index and Python tools an LLM would call.\n\n- Dataset: **168 images**, **283 boxes**, categories {'robotic arm': 283}, 0 images without boxes.\n- Image sizes: width 900-4096 px, height 766-4096 px.\n- Box area (relative): median 26.2446%, p05 1.8069%, p95 94.8676%; tiny (<0.5%): 3, extreme aspect (>10): 1.\n- Suspicious boxes: **4 / 283** (1.41%) flagged. Small-area: 3, extreme-aspect: 1.\n\n| Image | File | Area % | Aspect | Reason |\n|---:|---|---:|---:|---|\n| 88 | 6f265f529f29dcb5_Kuka_y_Naranjo_Back_Courtyard.jpg.jpg | 0.2339% | 1.61 | small_area |\n| 74 | 17e9f6c6438690a8_Le_Haillan_-_Kuka.jpg.jpg | 0.2789% | 2.80 | small_area |\n| 88 | 6f265f529f29dcb5_Kuka_y_Naranjo_Back_Courtyard.jpg.jpg | 0.4301% | 2.28 | small_area |\n| 32 | b96a827d6823f7a5_Autumn_and_John_Siegel_making_a_17ft_long_Robot_.jpg | 3.5835% | 12.14 | extreme_aspect_ratio |\n- Class balance: {'robotic arm': 283}; Only one class is present, so class imbalance is not applicable. Image-level density is reported instead. Densest images: [{'image_id': 15, 'annotations': 6}, {'image_id': 28, 'annotations': 4}, {'image_id': 64, 'annotations': 4}].\n- Training: best epoch **17** (val loss 4.9607, mAP@0.5 0.1860); final train/val loss 3.9980/4.8381; generalisation gap 0.8400. Validation loss has started to rise while training loss continues to fall; early stopping should retain the best checkpoint.\n\n**Retrieved evidence**\n- [box-area-stats] (score 0.559) Box-area statistics. Relative area (fraction of image): {\"min\": 0.002339052924806028, \"p05\": 0.018068592047747793, \"p25\": 0.09495346815586353, \"p50\": 0.26244623986879984, \"p75\": 0.43715687554539967, \"p95\": 0.9486764250294657, \"max\": 0.9985026611328125, \"mean\": 0.323213077786498, \"std\": 0.27671187525585006}. Pixel area:\n- [suspicious-boxes] (score 0.469) Suspicious bounding boxes. 4 of 283 boxes (1.41%) are either smaller than 0.5% of the image area or have an aspect ratio above 10. Examples: image 88 (6f265f529f29dcb5_Kuka_y_Naranjo_Back_Courtyard.jpg.jpg) box [1943.79, 2266.47, 104.13, 167.5] area 0.2339% aspect 1.61; image 74 (17e9f6c6438690a8_Le_Haillan_-_Kuka.jpg.\n- [overview] (score 0.414) Dataset overview. The COCO file contains 168 images, 283 bounding-box annotations and 1 categories. Class counts: {'robotic arm': 283}. Images without annotations: 0. Annotations per image: {\"min\": 1.0, \"p05\": 1.0, \"p25\": 1.0, \"p50\": 1.0, \"p75\": 2.0, \"p95\": 3.0, \"max\": 6.0, \"mean\": 1.6845238095238095, \"std\": 0.90066034\n- [image-109] (score 0.408) Image 109, file b596f689a4d50331_Assay_plate_carousel.jpg.jpg, 2048x1152 px, licence Public domain, source https://commons.wikimedia.org/wiki/File:Assay_plate_carousel.jpg. Annotation 177: bbox [970.0, 0.0, 537.3, 1146.8], area 616137.3 px (26.1153% of image), aspect 2.13, confidence 0.4984. Annotation 178: bbox [1665.\n\n**Tools used:** `box_area_stats`, `find_suspicious_boxes`, `class_balance`, `training_summary`, `dataset_overview`",
+    "provider": "offline",
+    "model": "deterministic-offline-planner",
+    "tool_calls": [
+      {
+        "tool": "box_area_stats",
+        "arguments": {
+          "relative": true
+        },
+        "result": {
+          "relative": true,
+          "quantiles": {
+            "min": 0.002339052924806028,
+            "p05": 0.018068592047747793,
+            "p25": 0.09495346815586353,
+            "p50": 0.26244623986879984,
+            "p75": 0.43715687554539967,
+            "p95": 0.9486764250294657,
+            "max": 0.9985026611328125,
+            "mean": 0.323213077786498,
+            "std": 0.27671187525585006
+          },
+          "histogram_relative": {
+            "<0.1%": 0,
+            "0.1-0.5%": 3,
+            "0.5-1%": 5,
+            "1-5%": 37,
+            "5-10%": 28,
+            ">10%": 210
+          },
+          "tiny_boxes_relative_lt_0_005": 3,
+          "extreme_aspect_ratio_gt_10": 1,
+          "aspect_ratio": {
+            "min": 1.0036972960906325,
+            "p05": 1.0169069267979505,
+            "p25": 1.1840726925667366,
+            "p50": 1.4180652015660968,
+            "p75": 1.7926671022381093,
+            "p95": 3.3957370089192254,
+            "max": 12.145422462113347,
+            "mean": 1.7106736068623998,
+            "std": 1.0800227963158027
+          }
+        },
+        "error": null,
+        "seconds": 0.0047
+      },
+      {
+        "tool": "find_suspicious_boxes",
+        "arguments": {
+          "limit": 10
+        },
+        "result": {
+          "total_annotations": 283,
+          "num_flagged": 4,
+          "fraction_flagged": 0.014134275618374558,
+          "area_pct_threshold": 0.005,
+          "aspect_ratio_threshold": 10.0,
+          "small_count": 3,
+          "extreme_aspect_count": 1,
+          "examples": [
+            {
+              "image_id": 88,
+              "file_name": "6f265f529f29dcb5_Kuka_y_Naranjo_Back_Courtyard.jpg.jpg",
+              "annotation_id": 137,
+              "bbox": [
+                1943.79,
+                2266.47,
+                104.13,
+                167.5
+              ],
+              "area_px": 17441.77,
+              "area_pct": 0.002339,
+              "aspect_ratio": 1.609,
+              "score": 0.2848,
+              "reason": "small_area"
+            },
+            {
+              "image_id": 74,
+              "file_name": "17e9f6c6438690a8_Le_Haillan_-_Kuka.jpg.jpg",
+              "annotation_id": 110,
+              "bbox": [
+                306.76,
+                729.54,
+                52.74,
+                147.84
+              ],
+              "area_px": 7797.08,
+              "area_pct": 0.002789,
+              "aspect_ratio": 2.803,
+              "score": 0.3606,
+              "reason": "small_area"
+            },
+            {
+              "image_id": 88,
+              "file_name": "6f265f529f29dcb5_Kuka_y_Naranjo_Back_Courtyard.jpg.jpg",
+              "annotation_id": 136,
+              "bbox": [
+                1799.55,
+                2283.59,
+                118.65,
+                270.29
+              ],
+              "area_px": 32069.91,
+              "area_pct": 0.004301,
+              "aspect_ratio": 2.278,
+              "score": 0.3213,
+              "reason": "small_area"
+            },
+            {
+              "image_id": 32,
+              "file_name": "b96a827d6823f7a5_Autumn_and_John_Siegel_making_a_17ft_long_Robot_.jpg",
+              "annotation_id": 47,
+              "bbox": [
+                899.06,
+                2.5,
+                96.34,
+                1170.09
+              ],
+              "area_px": 112726.47,
+              "area_pct": 0.035835,
+              "aspect_ratio": 12.145,
+              "score": 0.3616,
+              "reason": "extreme_aspect_ratio"
+            }
+          ]
+        },
+        "error": null,
+        "seconds": 0.0005
+      },
+      {
+        "tool": "class_balance",
+        "arguments": {},
+        "result": {
+          "class_counts": {
+            "robotic arm": 283
+          },
+          "class_imbalance_ratio": 1.0,
+          "single_class": true,
+          "note": "Only one class is present, so class imbalance is not applicable. Image-level density is reported instead.",
+          "annotation_density": {
+            "min": 1.0,
+            "p05": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 2.0,
+            "p95": 3.0,
+            "max": 6.0,
+            "mean": 1.6845238095238095,
+            "std": 0.9006603460555572
+          },
+          "images_without_annotations": 0,
+          "densest_images": [
+            {
+              "image_id": 15,
+              "annotations": 6
+            },
+            {
+              "image_id": 28,
+              "annotations": 4
+            },
+            {
+              "image_id": 64,
+              "annotations": 4
+            },
+            {
+              "image_id": 98,
+              "annotations": 4
+            },
+            {
+              "image_id": 104,
+              "annotations": 4
+            }
+          ],
+          "sparsest_images": [
+            {
+              "image_id": 164,
+              "annotations": 1
+            },
+            {
+              "image_id": 165,
+              "annotations": 1
+            },
+            {
+              "image_id": 167,
+              "annotations": 1
+            },
+            {
+              "image_id": 168,
+              "annotations": 1
+            },
+            {
+              "image_id": 169,
+              "annotations": 1
+            }
+          ]
+        },
+        "error": null,
+        "seconds": 0.0039
+      },
+      {
+        "tool": "training_summary",
+        "arguments": {},
+        "result": {
+          "epochs": 27,
+          "best_epoch": 17,
+          "best_val_loss": 4.9606874199474555,
+          "best_loss_epoch": 18,
+          "best_val_map50": 0.18601056933403015,
+          "best_map_epoch": 17,
+          "final": {
+            "epoch": 26,
+            "learning_rate": 0.00015027699154908415,
+            "train_loss": 3.9980318403955715,
+            "train_objectness": 1.157906969981407,
+            "train_box": 0.5680249689230278,
+            "train_positives": 232.0,
+            "val_loss": 4.838055049671846,
+            "val_map50": 0.15280155837535858,
+            "val_precision": 0.0159663874655962,
+            "val_recall": 0.7599999904632568,
+            "val_detections": 1190,
+            "val_ground_truth": 25,
+            "epoch_seconds": 20.3462872505188
+          },
+          "train_loss_drop": 29.68931466074132,
+          "val_loss_drop": 0.6041895081015198,
+          "final_generalisation_gap": 0.8400232092762745,
+          "overfitting_signal": true,
+          "interpretation": "Validation loss has started to rise while training loss continues to fall; early stopping should retain the best checkpoint."
+        },
+        "error": null,
+        "seconds": 0.0
+      },
+      {
+        "tool": "dataset_overview",
+        "arguments": {},
+        "result": {
+          "num_images": 168,
+          "num_annotations": 283,
+          "categories": {
+            "robotic arm": 283
+          },
+          "images_without_annotations": 0,
+          "annotations_per_image": {
+            "min": 1.0,
+            "p05": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 2.0,
+            "p95": 3.0,
+            "max": 6.0,
+            "mean": 1.6845238095238095,
+            "std": 0.9006603460555572
+          },
+          "image_width": {
+            "min": 900.0,
+            "max": 4096.0,
+            "mean": 2298.589285714286
+          },
+          "image_height": {
+            "min": 766.0,
+            "max": 4096.0,
+            "mean": 2095.0833333333335
+          },
+          "licences": {
+            "CC BY-SA 4.0": 96,
+            "Public domain": 12,
+            "CC BY-SA 3.0": 27,
+            "CC BY 4.0": 5,
+            "CC BY 2.0": 13,
+            "CC BY-SA 2.0": 4,
+            "CC BY 3.0": 4,
+            "CC0": 6,
+            "CC BY-SA 3.0 de": 1
+          },
+          "validation_valid": true,
+          "validation_errors": [],
+          "validation_warnings": []
+        },
+        "error": null,
+        "seconds": 0.004
+      }
+    ],
+    "retrieved": [
+      {
+        "doc_id": "box-area-stats",
+        "score": 0.558611,
+        "metadata": {
+          "type": "box_stats"
+        },
+        "text": "Box-area statistics. Relative area (fraction of image): {\"min\": 0.002339052924806028, \"p05\": 0.018068592047747793, \"p25\": 0.09495346815586353, \"p50\": 0.26244623986879984, \"p75\": 0.43715687554539967, \"p95\": 0.9486764250294657, \"max\": 0.9985026611328125, \"mean\": 0.323213077786498, \"std\": 0.27671187525585006}. Pixel area: {\"min\": 7797.0816, \"p05\": 56394.32868000001, \"p25\": 325671.10985, \"p50\": 927988.2786, \"p75\": 2298062.6960500004, \"p95\": 6052560.973609998, \"max\": 12453271.2855, \"mean\": 1663452.8086236748, \"std\": 1971118.8777903102}. Aspect ratio: {\"min\": 1.0036972960906325, \"p05\": 1.0169069267979505, \"p25\": 1.1840726925667366, \"p50\": 1.4180652015660968, \"p75\": 1.7926671022381093, \"p95\": 3.3957370089192254, \"max\": 12.145422462113347, \"mean\": 1.7106736068623998, \"std\": 1.0800227963158027}. Count below 0.5% relative area: 3. Count with aspect ratio above 10: 1."
+      },
+      {
+        "doc_id": "suspicious-boxes",
+        "score": 0.468677,
+        "metadata": {
+          "type": "suspicious_boxes"
+        },
+        "text": "Suspicious bounding boxes. 4 of 283 boxes (1.41%) are either smaller than 0.5% of the image area or have an aspect ratio above 10. Examples: image 88 (6f265f529f29dcb5_Kuka_y_Naranjo_Back_Courtyard.jpg.jpg) box [1943.79, 2266.47, 104.13, 167.5] area 0.2339% aspect 1.61; image 74 (17e9f6c6438690a8_Le_Haillan_-_Kuka.jpg.jpg) box [306.76, 729.54, 52.74, 147.84] area 0.2789% aspect 2.80; image 88 (6f265f529f29dcb5_Kuka_y_Naranjo_Back_Courtyard.jpg.jpg) box [1799.55, 2283.59, 118.65, 270.29] area 0.4301% aspect 2.28; image 32 (b96a827d6823f7a5_Autumn_and_John_Siegel_making_a_17ft_long_Robot_.jpg) box [899.06, 2.5, 96.34, 1170.09] area 3.5835% aspect 12.14"
+      },
+      {
+        "doc_id": "overview",
+        "score": 0.414484,
+        "metadata": {
+          "type": "overview",
+          "source": "annotations.json"
+        },
+        "text": "Dataset overview. The COCO file contains 168 images, 283 bounding-box annotations and 1 categories. Class counts: {'robotic arm': 283}. Images without annotations: 0. Annotations per image: {\"min\": 1.0, \"p05\": 1.0, \"p25\": 1.0, \"p50\": 1.0, \"p75\": 2.0, \"p95\": 3.0, \"max\": 6.0, \"mean\": 1.6845238095238095, \"std\": 0.9006603460555572}. Relative box area quantiles: {\"min\": 0.002339052924806028, \"p05\": 0.018068592047747793, \"p25\": 0.09495346815586353, \"p50\": 0.26244623986879984, \"p75\": 0.43715687554539967, \"p95\": 0.9486764250294657, \"max\": 0.9985026611328125, \"mean\": 0.323213077786498, \"std\": 0.27671187525585006}. Extreme aspect-ratio boxes (>10): 1. Tiny boxes (<0.5% of image area): 3. Image width range: 900-4096 px; height range: 766-4096 px. Licences: {\"CC BY-SA 4.0\": 96, \"Public domain\": 12, \"CC BY-SA 3.0\": 27, \"CC BY 4.0\": 5, \"CC BY 2.0\": 13, \"CC BY-SA 2.0\": 4, \"CC BY 3.0\": 4, \"CC0\": 6, \"CC BY-SA 3.0 de\": 1}. Annotations were produced zero-shot with Grounding DINO and converted to COCO xywh boxes."
+      },
+      {
+        "doc_id": "image-109",
+        "score": 0.407878,
+        "metadata": {
+          "type": "image",
+          "image_id": 109,
+          "file_name": "b596f689a4d50331_Assay_plate_carousel.jpg.jpg"
+        },
+        "text": "Image 109, file b596f689a4d50331_Assay_plate_carousel.jpg.jpg, 2048x1152 px, licence Public domain, source https://commons.wikimedia.org/wiki/File:Assay_plate_carousel.jpg. Annotation 177: bbox [970.0, 0.0, 537.3, 1146.8], area 616137.3 px (26.1153% of image), aspect 2.13, confidence 0.4984. Annotation 178: bbox [1665.5, 0.0, 382.5, 1149.0], area 439496.4 px (18.6283% of image), aspect 3.00, confidence 0.3123. Annotation 179: bbox [0.1, 0.0, 2047.9, 1150.3], area 2355763.3 px (99.8503% of image), aspect 1.78, confidence 0.3085. Annotation 180: bbox [315.7, 0.0, 542.8, 1149.7], area 624062.6 px (26.4512% of image), aspect 2.12, confidence 0.2921."
+      },
+      {
+        "doc_id": "image-124",
+        "score": 0.405951,
+        "metadata": {
+          "type": "image",
+          "image_id": 124,
+          "file_name": "24a6ecb7517227f9_F_rderanlage_Heute.jpg.jpg"
+        },
+        "text": "Image 124, file 24a6ecb7517227f9_F_rderanlage_Heute.jpg.jpg, 2048x1365 px, licence CC BY-SA 3.0, source https://commons.wikimedia.org/wiki/File:F%C3%B6rderanlage_Heute.jpg. Annotation 207: bbox [568.3, 516.8, 486.2, 283.0], area 137580.0 px (4.9214% of image), aspect 1.72, confidence 0.4448. Annotation 208: bbox [535.9, 517.8, 944.7, 482.2], area 455539.4 px (16.2953% of image), aspect 1.96, confidence 0.2918."
+      },
+      {
+        "doc_id": "image-126",
+        "score": 0.404963,
+        "metadata": {
+          "type": "image",
+          "image_id": 126,
+          "file_name": "8e26ad283b5fd16a_Ibeltinaction.jpg.jpg"
+        },
+        "text": "Image 126, file 8e26ad283b5fd16a_Ibeltinaction.jpg.jpg, 2048x1356 px, licence CC BY-SA 4.0, source https://commons.wikimedia.org/wiki/File:Ibeltinaction.jpg. Annotation 211: bbox [5.4, 1.2, 2022.0, 1351.9], area 2733602.5 px (98.4341% of image), aspect 1.50, confidence 0.4525. Annotation 212: bbox [2.1, 0.0, 1362.2, 653.0], area 889462.1 px (32.0286% of image), aspect 2.09, confidence 0.2638."
+      }
+    ],
+    "error": null
+  },
+  {
+    "question": "Find suspiciously small bounding boxes and name the images they belong to.",
+    "answer": "**Offline deterministic audit.** No LLM API key was configured, so this answer was produced by the built-in planner using the same retrieval index and Python tools an LLM would call.\n\n- Box area (relative): median 26.2446%, p05 1.8069%, p95 94.8676%; tiny (<0.5%): 3, extreme aspect (>10): 1.\n- Suspicious boxes: **4 / 283** (1.41%) flagged. Small-area: 3, extreme-aspect: 1.\n\n| Image | File | Area % | Aspect | Reason |\n|---:|---|---:|---:|---|\n| 88 | 6f265f529f29dcb5_Kuka_y_Naranjo_Back_Courtyard.jpg.jpg | 0.2339% | 1.61 | small_area |\n| 74 | 17e9f6c6438690a8_Le_Haillan_-_Kuka.jpg.jpg | 0.2789% | 2.80 | small_area |\n| 88 | 6f265f529f29dcb5_Kuka_y_Naranjo_Back_Courtyard.jpg.jpg | 0.4301% | 2.28 | small_area |\n| 32 | b96a827d6823f7a5_Autumn_and_John_Siegel_making_a_17ft_long_Robot_.jpg | 3.5835% | 12.14 | extreme_aspect_ratio |\n\n**Retrieved evidence**\n- [suspicious-boxes] (score 0.674) Suspicious bounding boxes. 4 of 283 boxes (1.41%) are either smaller than 0.5% of the image area or have an aspect ratio above 10. Examples: image 88 (6f265f529f29dcb5_Kuka_y_Naranjo_Back_Courtyard.jpg.jpg) box [1943.79, 2266.47, 104.13, 167.5] area 0.2339% aspect 1.61; image 74 (17e9f6c6438690a8_Le_Haillan_-_Kuka.jpg.\n- [image-137] (score 0.515) Image 137, file c6d4046bd07a1a84_OTTO_1500_.jpg.jpg, 2048x1365 px, licence CC BY-SA 4.0, source https://commons.wikimedia.org/wiki/File:OTTO_1500_.jpg. Annotation 234: bbox [51.9, 687.7, 1926.4, 554.6], area 1068309.9 px (38.2151% of image), aspect 3.47, confidence 0.8714.\n- [image-129] (score 0.499) Image 129, file b46d2417e4e6b524_IMAG0582.jpg.jpg, 2048x1535 px, licence CC BY-SA 3.0, source https://commons.wikimedia.org/wiki/File:IMAG0582.jpg. Annotation 217: bbox [1319.3, 396.4, 272.8, 322.9], area 88070.3 px (2.8015% of image), aspect 1.18, confidence 0.7531.\n- [image-139] (score 0.495) Image 139, file 2fa09fc309e8bce8_Aligning_robots_69600417_.jpg.jpg, 2272x1704 px, licence CC BY-SA 2.0, source https://commons.wikimedia.org/wiki/File:Aligning_robots_(69600417).jpg. Annotation 236: bbox [131.0, 163.6, 730.4, 1103.1], area 805719.1 px (20.8116% of image), aspect 1.51, confidence 0.431. Annotation 237: \n\n**Tools used:** `box_area_stats`, `find_suspicious_boxes`",
+    "provider": "offline",
+    "model": "deterministic-offline-planner",
+    "tool_calls": [
+      {
+        "tool": "box_area_stats",
+        "arguments": {
+          "relative": true
+        },
+        "result": {
+          "relative": true,
+          "quantiles": {
+            "min": 0.002339052924806028,
+            "p05": 0.018068592047747793,
+            "p25": 0.09495346815586353,
+            "p50": 0.26244623986879984,
+            "p75": 0.43715687554539967,
+            "p95": 0.9486764250294657,
+            "max": 0.9985026611328125,
+            "mean": 0.323213077786498,
+            "std": 0.27671187525585006
+          },
+          "histogram_relative": {
+            "<0.1%": 0,
+            "0.1-0.5%": 3,
+            "0.5-1%": 5,
+            "1-5%": 37,
+            "5-10%": 28,
+            ">10%": 210
+          },
+          "tiny_boxes_relative_lt_0_005": 3,
+          "extreme_aspect_ratio_gt_10": 1,
+          "aspect_ratio": {
+            "min": 1.0036972960906325,
+            "p05": 1.0169069267979505,
+            "p25": 1.1840726925667366,
+            "p50": 1.4180652015660968,
+            "p75": 1.7926671022381093,
+            "p95": 3.3957370089192254,
+            "max": 12.145422462113347,
+            "mean": 1.7106736068623998,
+            "std": 1.0800227963158027
+          }
+        },
+        "error": null,
+        "seconds": 0.0041
+      },
+      {
+        "tool": "find_suspicious_boxes",
+        "arguments": {
+          "limit": 10
+        },
+        "result": {
+          "total_annotations": 283,
+          "num_flagged": 4,
+          "fraction_flagged": 0.014134275618374558,
+          "area_pct_threshold": 0.005,
+          "aspect_ratio_threshold": 10.0,
+          "small_count": 3,
+          "extreme_aspect_count": 1,
+          "examples": [
+            {
+              "image_id": 88,
+              "file_name": "6f265f529f29dcb5_Kuka_y_Naranjo_Back_Courtyard.jpg.jpg",
+              "annotation_id": 137,
+              "bbox": [
+                1943.79,
+                2266.47,
+                104.13,
+                167.5
+              ],
+              "area_px": 17441.77,
+              "area_pct": 0.002339,
+              "aspect_ratio": 1.609,
+              "score": 0.2848,
+              "reason": "small_area"
+            },
+            {
+              "image_id": 74,
+              "file_name": "17e9f6c6438690a8_Le_Haillan_-_Kuka.jpg.jpg",
+              "annotation_id": 110,
+              "bbox": [
+                306.76,
+                729.54,
+                52.74,
+                147.84
+              ],
+              "area_px": 7797.08,
+              "area_pct": 0.002789,
+              "aspect_ratio": 2.803,
+              "score": 0.3606,
+              "reason": "small_area"
+            },
+            {
+              "image_id": 88,
+              "file_name": "6f265f529f29dcb5_Kuka_y_Naranjo_Back_Courtyard.jpg.jpg",
+              "annotation_id": 136,
+              "bbox": [
+                1799.55,
+                2283.59,
+                118.65,
+                270.29
+              ],
+              "area_px": 32069.91,
+              "area_pct": 0.004301,
+              "aspect_ratio": 2.278,
+              "score": 0.3213,
+              "reason": "small_area"
+            },
+            {
+              "image_id": 32,
+              "file_name": "b96a827d6823f7a5_Autumn_and_John_Siegel_making_a_17ft_long_Robot_.jpg",
+              "annotation_id": 47,
+              "bbox": [
+                899.06,
+                2.5,
+                96.34,
+                1170.09
+              ],
+              "area_px": 112726.47,
+              "area_pct": 0.035835,
+              "aspect_ratio": 12.145,
+              "score": 0.3616,
+              "reason": "extreme_aspect_ratio"
+            }
+          ]
+        },
+        "error": null,
+        "seconds": 0.0005
+      }
+    ],
+    "retrieved": [
+      {
+        "doc_id": "suspicious-boxes",
+        "score": 0.674043,
+        "metadata": {
+          "type": "suspicious_boxes"
+        },
+        "text": "Suspicious bounding boxes. 4 of 283 boxes (1.41%) are either smaller than 0.5% of the image area or have an aspect ratio above 10. Examples: image 88 (6f265f529f29dcb5_Kuka_y_Naranjo_Back_Courtyard.jpg.jpg) box [1943.79, 2266.47, 104.13, 167.5] area 0.2339% aspect 1.61; image 74 (17e9f6c6438690a8_Le_Haillan_-_Kuka.jpg.jpg) box [306.76, 729.54, 52.74, 147.84] area 0.2789% aspect 2.80; image 88 (6f265f529f29dcb5_Kuka_y_Naranjo_Back_Courtyard.jpg.jpg) box [1799.55, 2283.59, 118.65, 270.29] area 0.4301% aspect 2.28; image 32 (b96a827d6823f7a5_Autumn_and_John_Siegel_making_a_17ft_long_Robot_.jpg) box [899.06, 2.5, 96.34, 1170.09] area 3.5835% aspect 12.14"
+      },
+      {
+        "doc_id": "image-137",
+        "score": 0.514746,
+        "metadata": {
+          "type": "image",
+          "image_id": 137,
+          "file_name": "c6d4046bd07a1a84_OTTO_1500_.jpg.jpg"
+        },
+        "text": "Image 137, file c6d4046bd07a1a84_OTTO_1500_.jpg.jpg, 2048x1365 px, licence CC BY-SA 4.0, source https://commons.wikimedia.org/wiki/File:OTTO_1500_.jpg. Annotation 234: bbox [51.9, 687.7, 1926.4, 554.6], area 1068309.9 px (38.2151% of image), aspect 3.47, confidence 0.8714."
+      },
+      {
+        "doc_id": "image-129",
+        "score": 0.499297,
+        "metadata": {
+          "type": "image",
+          "image_id": 129,
+          "file_name": "b46d2417e4e6b524_IMAG0582.jpg.jpg"
+        },
+        "text": "Image 129, file b46d2417e4e6b524_IMAG0582.jpg.jpg, 2048x1535 px, licence CC BY-SA 3.0, source https://commons.wikimedia.org/wiki/File:IMAG0582.jpg. Annotation 217: bbox [1319.3, 396.4, 272.8, 322.9], area 88070.3 px (2.8015% of image), aspect 1.18, confidence 0.7531."
+      },
+      {
+        "doc_id": "image-139",
+        "score": 0.494906,
+        "metadata": {
+          "type": "image",
+          "image_id": 139,
+          "file_name": "2fa09fc309e8bce8_Aligning_robots_69600417_.jpg.jpg"
+        },
+        "text": "Image 139, file 2fa09fc309e8bce8_Aligning_robots_69600417_.jpg.jpg, 2272x1704 px, licence CC BY-SA 2.0, source https://commons.wikimedia.org/wiki/File:Aligning_robots_(69600417).jpg. Annotation 236: bbox [131.0, 163.6, 730.4, 1103.1], area 805719.1 px (20.8116% of image), aspect 1.51, confidence 0.431. Annotation 237: bbox [1487.0, 339.7, 716.7, 719.4], area 515615.6 px (13.3183% of image), aspect 1.00, confidence 0.3482. Annotation 238: bbox [909.5, 252.9, 648.1, 899.6], area 582990.8 px (15.0586% of image), aspect 1.39, confidence 0.3162."
+      },
+      {
+        "doc_id": "image-138",
+        "score": 0.486688,
+        "metadata": {
+          "type": "image",
+          "image_id": 138,
+          "file_name": "04d3f79b631c8061_P-50iA.jpg.jpg"
+        },
+        "text": "Image 138, file 04d3f79b631c8061_P-50iA.jpg.jpg, 2048x1509 px, licence CC BY-SA 3.0, source https://commons.wikimedia.org/wiki/File:P-50iA.jpg. Annotation 235: bbox [8.4, 111.9, 1760.0, 1385.6], area 2438673.6 px (78.9104% of image), aspect 1.27, confidence 0.3684."
+      },
+      {
+        "doc_id": "image-41",
+        "score": 0.485789,
+        "metadata": {
+          "type": "image",
+          "image_id": 41,
+          "file_name": "aaceaa0bfa5ca238_TI_S404-01.jpg.jpg"
+        },
+        "text": "Image 41, file aaceaa0bfa5ca238_TI_S404-01.jpg.jpg, 2048x1672 px, licence CC BY-SA 3.0, source https://commons.wikimedia.org/wiki/File:TI_S404-01.jpg. Annotation 61: bbox [541.2, 201.6, 1185.4, 940.4], area 1114724.4 px (32.5538% of image), aspect 1.26, confidence 0.3753. Annotation 62: bbox [1143.0, 204.6, 582.7, 593.2], area 345622.5 px (10.0934% of image), aspect 1.02, confidence 0.2699."
+      }
+    ],
+    "error": null
+  },
+  {
+    "question": "Is there any class imbalance or image-level annotation imbalance?",
+    "answer": "**Offline deterministic audit.** No LLM API key was configured, so this answer was produced by the built-in planner using the same retrieval index and Python tools an LLM would call.\n\n- Class balance: {'robotic arm': 283}; Only one class is present, so class imbalance is not applicable. Image-level density is reported instead. Densest images: [{'image_id': 15, 'annotations': 6}, {'image_id': 28, 'annotations': 4}, {'image_id': 64, 'annotations': 4}].\n\n**Retrieved evidence**\n- [class-balance] (score 0.593) Class balance. Categories: {'robotic arm': 283}. Class imbalance ratio: 1.0. Annotation density per image: {\"min\": 1.0, \"p05\": 1.0, \"p25\": 1.0, \"p50\": 1.0, \"p75\": 2.0, \"p95\": 3.0, \"max\": 6.0, \"mean\": 1.6845238095238095, \"std\": 0.9006603460555572}. The dataset is single-class, so class imbalance is not applicable; image\n- [image-111] (score 0.398) Image 111, file eab81c80d916b687_BiolityRoboticsPrototypeMark2_photo1.jpg.jpg, 2048x1024 px, licence CC BY-SA 4.0, source https://commons.wikimedia.org/wiki/File:BiolityRoboticsPrototypeMark2_photo1.jpg. Annotation 183: bbox [1719.0, 33.6, 218.6, 980.7], area 214389.8 px (10.2229% of image), aspect 4.49, confidence 0.3\n- [image-110] (score 0.384) Image 110, file e9b1bc1b46ecb040_BiolityRoboticsPrototypeMark1_photo3.jpg.jpg, 2048x1024 px, licence CC BY-SA 4.0, source https://commons.wikimedia.org/wiki/File:BiolityRoboticsPrototypeMark1_photo3.jpg. Annotation 181: bbox [606.2, 382.8, 586.3, 552.7], area 324060.1 px (15.4524% of image), aspect 1.06, confidence 0.4\n- [image-132] (score 0.380) Image 132, file 8dd1214b9f8f49b7_IntelliCart1.jpg.jpg, 2048x1536 px, licence Public domain, source https://commons.wikimedia.org/wiki/File:IntelliCart1.jpg. Annotation 225: bbox [515.1, 465.3, 1127.3, 818.0], area 922102.7 px (29.3129% of image), aspect 1.38, confidence 0.3624. Annotation 226: bbox [1174.5, 275.9, 331.\n\n**Tools used:** `class_balance`",
+    "provider": "offline",
+    "model": "deterministic-offline-planner",
+    "tool_calls": [
+      {
+        "tool": "class_balance",
+        "arguments": {},
+        "result": {
+          "class_counts": {
+            "robotic arm": 283
+          },
+          "class_imbalance_ratio": 1.0,
+          "single_class": true,
+          "note": "Only one class is present, so class imbalance is not applicable. Image-level density is reported instead.",
+          "annotation_density": {
+            "min": 1.0,
+            "p05": 1.0,
+            "p25": 1.0,
+            "p50": 1.0,
+            "p75": 2.0,
+            "p95": 3.0,
+            "max": 6.0,
+            "mean": 1.6845238095238095,
+            "std": 0.9006603460555572
+          },
+          "images_without_annotations": 0,
+          "densest_images": [
+            {
+              "image_id": 15,
+              "annotations": 6
+            },
+            {
+              "image_id": 28,
+              "annotations": 4
+            },
+            {
+              "image_id": 64,
+              "annotations": 4
+            },
+            {
+              "image_id": 98,
+              "annotations": 4
+            },
+            {
+              "image_id": 104,
+              "annotations": 4
+            }
+          ],
+          "sparsest_images": [
+            {
+              "image_id": 164,
+              "annotations": 1
+            },
+            {
+              "image_id": 165,
+              "annotations": 1
+            },
+            {
+              "image_id": 167,
+              "annotations": 1
+            },
+            {
+              "image_id": 168,
+              "annotations": 1
+            },
+            {
+              "image_id": 169,
+              "annotations": 1
+            }
+          ]
+        },
+        "error": null,
+        "seconds": 0.0032
+      }
+    ],
+    "retrieved": [
+      {
+        "doc_id": "class-balance",
+        "score": 0.593081,
+        "metadata": {
+          "type": "class_balance"
+        },
+        "text": "Class balance. Categories: {'robotic arm': 283}. Class imbalance ratio: 1.0. Annotation density per image: {\"min\": 1.0, \"p05\": 1.0, \"p25\": 1.0, \"p50\": 1.0, \"p75\": 2.0, \"p95\": 3.0, \"max\": 6.0, \"mean\": 1.6845238095238095, \"std\": 0.9006603460555572}. The dataset is single-class, so class imbalance is not applicable; image-level density is the relevant balance signal."
+      },
+      {
+        "doc_id": "image-111",
+        "score": 0.398139,
+        "metadata": {
+          "type": "image",
+          "image_id": 111,
+          "file_name": "eab81c80d916b687_BiolityRoboticsPrototypeMark2_photo1.jpg.jpg"
+        },
+        "text": "Image 111, file eab81c80d916b687_BiolityRoboticsPrototypeMark2_photo1.jpg.jpg, 2048x1024 px, licence CC BY-SA 4.0, source https://commons.wikimedia.org/wiki/File:BiolityRoboticsPrototypeMark2_photo1.jpg. Annotation 183: bbox [1719.0, 33.6, 218.6, 980.7], area 214389.8 px (10.2229% of image), aspect 4.49, confidence 0.3244. Annotation 184: bbox [1211.7, 22.2, 731.4, 988.9], area 723210.1 px (34.4853% of image), aspect 1.35, confidence 0.2998. Annotation 185: bbox [151.4, 0.9, 784.3, 772.3], area 605738.2 px (28.8838% of image), aspect 1.02, confidence 0.2512."
+      },
+      {
+        "doc_id": "image-110",
+        "score": 0.384389,
+        "metadata": {
+          "type": "image",
+          "image_id": 110,
+          "file_name": "e9b1bc1b46ecb040_BiolityRoboticsPrototypeMark1_photo3.jpg.jpg"
+        },
+        "text": "Image 110, file e9b1bc1b46ecb040_BiolityRoboticsPrototypeMark1_photo3.jpg.jpg, 2048x1024 px, licence CC BY-SA 4.0, source https://commons.wikimedia.org/wiki/File:BiolityRoboticsPrototypeMark1_photo3.jpg. Annotation 181: bbox [606.2, 382.8, 586.3, 552.7], area 324060.1 px (15.4524% of image), aspect 1.06, confidence 0.4679. Annotation 182: bbox [1156.8, 216.7, 459.2, 780.2], area 358232.0 px (17.0818% of image), aspect 1.70, confidence 0.2673."
+      },
+      {
+        "doc_id": "image-132",
+        "score": 0.380272,
+        "metadata": {
+          "type": "image",
+          "image_id": 132,
+          "file_name": "8dd1214b9f8f49b7_IntelliCart1.jpg.jpg"
+        },
+        "text": "Image 132, file 8dd1214b9f8f49b7_IntelliCart1.jpg.jpg, 2048x1536 px, licence Public domain, source https://commons.wikimedia.org/wiki/File:IntelliCart1.jpg. Annotation 225: bbox [515.1, 465.3, 1127.3, 818.0], area 922102.7 px (29.3129% of image), aspect 1.38, confidence 0.3624. Annotation 226: bbox [1174.5, 275.9, 331.6, 211.9], area 70256.1 px (2.2334% of image), aspect 1.57, confidence 0.2904."
+      },
+      {
+        "doc_id": "validation-report",
+        "score": 0.377158,
+        "metadata": {
+          "type": "validation"
+        },
+        "text": "COCO validation report. Valid: True. Errors: []. Warnings: []. Statistics: {\"num_images\": 168, \"num_annotations\": 283, \"num_categories\": 1, \"annotations_per_image_mean\": 1.6845238095238095, \"annotations_per_image_max\": 6, \"images_without_annotations\": 0, \"class_counts\": {\"robotic arm\": 283}, \"box_area_quantiles\": {\"min\": 7797.0816, \"p05\": 56394.32868000001, \"p50\": 927988.2786, \"p95\": 6052560.973609998, \"max\": 12453271.2855}, \"aspect_ratio_max\": 12.145422462113347}."
+      },
+      {
+        "doc_id": "image-109",
+        "score": 0.367635,
+        "metadata": {
+          "type": "image",
+          "image_id": 109,
+          "file_name": "b596f689a4d50331_Assay_plate_carousel.jpg.jpg"
+        },
+        "text": "Image 109, file b596f689a4d50331_Assay_plate_carousel.jpg.jpg, 2048x1152 px, licence Public domain, source https://commons.wikimedia.org/wiki/File:Assay_plate_carousel.jpg. Annotation 177: bbox [970.0, 0.0, 537.3, 1146.8], area 616137.3 px (26.1153% of image), aspect 2.13, confidence 0.4984. Annotation 178: bbox [1665.5, 0.0, 382.5, 1149.0], area 439496.4 px (18.6283% of image), aspect 3.00, confidence 0.3123. Annotation 179: bbox [0.1, 0.0, 2047.9, 1150.3], area 2355763.3 px (99.8503% of image), aspect 1.78, confidence 0.3085. Annotation 180: bbox [315.7, 0.0, 542.8, 1149.7], area 624062.6 px (26.4512% of image), aspect 2.12, confidence 0.2921."
+      }
+    ],
+    "error": null
+  },
+  {
+    "question": "Did the detector overfit? Compare training and validation loss across epochs.",
+    "answer": "**Offline deterministic audit.** No LLM API key was configured, so this answer was produced by the built-in planner using the same retrieval index and Python tools an LLM would call.\n\n- Training: best epoch **17** (val loss 4.9607, mAP@0.5 0.1860); final train/val loss 3.9980/4.8381; generalisation gap 0.8400. Validation loss has started to rise while training loss continues to fall; early stopping should retain the best checkpoint.\n\n**Retrieved evidence**\n- [training-epoch-21] (score 0.625) Training epoch 22. Train loss 4.1895740423629535, objectness loss 1.2077583234701583, box loss 0.5963631450240292, validation loss 4.995101255529067, validation mAP@0.5 0.15144215524196625, precision 0.013925151899456978, recall 0.6399999856948853, learning rate 0.0002505, epoch time 24.89206290245056 s.\n- [training-epoch-19] (score 0.623) Training epoch 20. Train loss 4.185407108335353, objectness loss 1.2293077760667943, box loss 0.5912198682329548, validation loss 4.9073768643771905, validation mAP@0.5 0.15717139840126038, precision 0.012522361241281033, recall 0.5600000023841858, learning rate 0.0002915663502750431, epoch time 22.479976892471313 s.\n- [training-epoch-12] (score 0.622) Training epoch 13. Train loss 4.70287754286581, objectness loss 1.3291148819140535, box loss 0.6747525218707412, validation loss 4.900989280027502, validation mAP@0.5 0.08570411801338196, precision 0.015799256041646004, recall 0.6800000071525574, learning rate 0.00041948175212062243, epoch time 20.173157691955566 s.\n- [training-epoch-14] (score 0.621) Training epoch 15. Train loss 4.630954785133476, objectness loss 1.2970284828499181, box loss 0.6667852695308515, validation loss 5.3758925409878, validation mAP@0.5 0.1343330442905426, precision 0.012430938892066479, recall 0.7200000286102295, learning rate 0.0003869635654515456, epoch time 22.72990345954895 s.\n\n**Tools used:** `training_summary`",
+    "provider": "offline",
+    "model": "deterministic-offline-planner",
+    "tool_calls": [
+      {
+        "tool": "training_summary",
+        "arguments": {},
+        "result": {
+          "epochs": 27,
+          "best_epoch": 17,
+          "best_val_loss": 4.9606874199474555,
+          "best_loss_epoch": 18,
+          "best_val_map50": 0.18601056933403015,
+          "best_map_epoch": 17,
+          "final": {
+            "epoch": 26,
+            "learning_rate": 0.00015027699154908415,
+            "train_loss": 3.9980318403955715,
+            "train_objectness": 1.157906969981407,
+            "train_box": 0.5680249689230278,
+            "train_positives": 232.0,
+            "val_loss": 4.838055049671846,
+            "val_map50": 0.15280155837535858,
+            "val_precision": 0.0159663874655962,
+            "val_recall": 0.7599999904632568,
+            "val_detections": 1190,
+            "val_ground_truth": 25,
+            "epoch_seconds": 20.3462872505188
+          },
+          "train_loss_drop": 29.68931466074132,
+          "val_loss_drop": 0.6041895081015198,
+          "final_generalisation_gap": 0.8400232092762745,
+          "overfitting_signal": true,
+          "interpretation": "Validation loss has started to rise while training loss continues to fall; early stopping should retain the best checkpoint."
+        },
+        "error": null,
+        "seconds": 0.0
+      }
+    ],
+    "retrieved": [
+      {
+        "doc_id": "training-epoch-21",
+        "score": 0.625018,
+        "metadata": {
+          "type": "training_epoch",
+          "epoch": 21
+        },
+        "text": "Training epoch 22. Train loss 4.1895740423629535, objectness loss 1.2077583234701583, box loss 0.5963631450240292, validation loss 4.995101255529067, validation mAP@0.5 0.15144215524196625, precision 0.013925151899456978, recall 0.6399999856948853, learning rate 0.0002505, epoch time 24.89206290245056 s."
+      },
+      {
+        "doc_id": "training-epoch-19",
+        "score": 0.622832,
+        "metadata": {
+          "type": "training_epoch",
+          "epoch": 19
+        },
+        "text": "Training epoch 20. Train loss 4.185407108335353, objectness loss 1.2293077760667943, box loss 0.5912198682329548, validation loss 4.9073768643771905, validation mAP@0.5 0.15717139840126038, precision 0.012522361241281033, recall 0.5600000023841858, learning rate 0.0002915663502750431, epoch time 22.479976892471313 s."
+      },
+      {
+        "doc_id": "training-epoch-12",
+        "score": 0.621954,
+        "metadata": {
+          "type": "training_epoch",
+          "epoch": 12
+        },
+        "text": "Training epoch 13. Train loss 4.70287754286581, objectness loss 1.3291148819140535, box loss 0.6747525218707412, validation loss 4.900989280027502, validation mAP@0.5 0.08570411801338196, precision 0.015799256041646004, recall 0.6800000071525574, learning rate 0.00041948175212062243, epoch time 20.173157691955566 s."
+      },
+      {
+        "doc_id": "training-epoch-14",
+        "score": 0.620656,
+        "metadata": {
+          "type": "training_epoch",
+          "epoch": 14
+        },
+        "text": "Training epoch 15. Train loss 4.630954785133476, objectness loss 1.2970284828499181, box loss 0.6667852695308515, validation loss 5.3758925409878, validation mAP@0.5 0.1343330442905426, precision 0.012430938892066479, recall 0.7200000286102295, learning rate 0.0003869635654515456, epoch time 22.72990345954895 s."
+      },
+      {
+        "doc_id": "training-epoch-17",
+        "score": 0.620293,
+        "metadata": {
+          "type": "training_epoch",
+          "epoch": 17
+        },
+        "text": "Training epoch 18. Train loss 4.513566344531615, objectness loss 1.2737159960305513, box loss 0.6479700643624833, validation loss 4.747416748720057, validation mAP@0.5 0.07044254243373871, precision 0.013396374881267548, recall 0.6800000071525574, learning rate 0.0003315125175665686, epoch time 23.514395236968994 s."
+      },
+      {
+        "doc_id": "training-epoch-23",
+        "score": 0.617408,
+        "metadata": {
+          "type": "training_epoch",
+          "epoch": 23
+        },
+        "text": "Training epoch 24. Train loss 4.077512591632445, objectness loss 1.1841196996062548, box loss 0.5786785781383514, validation loss 4.924678816514857, validation mAP@0.5 0.18291273713111877, precision 0.015576324425637722, recall 0.6000000238418579, learning rate 0.00020943364972495683, epoch time 22.391345024108887 s."
+      }
+    ],
+    "error": null
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "annotation_model": "IDEA-Research/grounding-dino-tiny",
+  "prompt": "robotic arm.",
+  "thresholds": {
+    "box": 0.25,
+    "text": 0.25,
+    "nms": 0.5,
+    "min_box_area_pct": 0.001
+  },
+  "manifest_images": 170,
+  "annotated_images": 168,
+  "annotations": 283,
+  "skipped": [
+    {
+      "file_name": "87d8359f3c8885de_John_Siegel_designing_a_Rail_guided_robotic_arm_.jpg",
+      "reason": "no detections above threshold"
+    },
+    {
+      "file_name": "1317e94a30bcdd81_John_Siegel_designing_robotic_tic_tac_toe.jpg.jpg",
+      "reason": "no detections above threshold"
+    }
+  ],
+  "validation": {
+    "valid": true,
+    "errors": [],
+    "warnings": [],
+    "stats": {
+      "num_images": 168,
+      "num_annotations": 283,
+      "num_categories": 1,
+      "annotations_per_image_mean": 1.6845238095238095,
+      "annotations_per_image_max": 6,
+      "images_without_annotations": 0,
+      "class_counts": {
+        "robotic arm": 283
+      },
+      "box_area_quantiles": {
+        "min": 7797.0816,
+        "p05": 56394.32868000001,
+        "p50": 927988.2786,
+        "p95": 6052560.973609998,
+        "max": 12453271.2855
+      },
+      "aspect_ratio_max": 12.145422462113347
+    }
+  }
+}

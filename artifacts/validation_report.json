@@ -1,0 +1,24 @@
+{
+  "valid": true,
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "num_images": 168,
+    "num_annotations": 283,
+    "num_categories": 1,
+    "annotations_per_image_mean": 1.6845238095238095,
+    "annotations_per_image_max": 6,
+    "images_without_annotations": 0,
+    "class_counts": {
+      "robotic arm": 283
+    },
+    "box_area_quantiles": {
+      "min": 7797.0816,
+      "p05": 56394.32868000001,
+      "p50": 927988.2786,
+      "p95": 6052560.973609998,
+      "max": 12453271.2855
+    },
+    "aspect_ratio_max": 12.145422462113347
+  }
+}

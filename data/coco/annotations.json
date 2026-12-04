@@ -1,0 +1,6439 @@
+{
+  "info": {
+    "description": "Robotic-arm images collected from Wikimedia Commons and auto-labelled with Grounding DINO.",
+    "version": "1.0",
+    "year": 2026,
+    "contributor": "Augle AI internship submission",
+    "date_created": "2026-12-04T07:44:34.572726+00:00",
+    "source": "https://commons.wikimedia.org",
+    "annotation_model": "IDEA-Research/grounding-dino-tiny",
+    "prompt": "robotic arm.",
+    "inference_size": 512,
+    "box_threshold": 0.25
+  },
+  "licenses": [
+    {
+      "name": "CC BY-SA 4.0",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    {
+      "name": "Public domain",
+      "url": ""
+    },
+    {
+      "name": "CC BY-SA 3.0",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "name": "CC BY 2.0",
+      "url": "https://creativecommons.org/licenses/by/2.0"
+    },
+    {
+      "name": "CC BY-SA 2.0",
+      "url": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    {
+      "name": "CC BY 3.0",
+      "url": "https://creativecommons.org/licenses/by/3.0"
+    },
+    {
+      "name": "CC0",
+      "url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "name": "CC BY-SA 3.0 de",
+      "url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "robotic arm",
+      "supercategory": "robot"
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "file_name": "33ae467f0d8e12b2_UR16e_robot_arm.png.jpg",
+      "width": 4096,
+      "height": 3314,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Auledas",
+      "source_title": "File:UR16e robot arm.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:UR16e_robot_arm.png"
+    },
+    {
+      "id": 2,
+      "file_name": "104fa6d495151130_KUKA_industrial_robotic_arm_performing_The_Beach.jpg",
+      "width": 4032,
+      "height": 3024,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"The Beach\" by Roy Nachum - 02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_02.jpg"
+    },
+    {
+      "id": 3,
+      "file_name": "7b63774aabdee353_KUKA_industrial_robotic_arm_performing_The_Beach.jpg",
+      "width": 3072,
+      "height": 4096,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"The Beach\" by Roy Nachum - 14.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_14.jpg"
+    },
+    {
+      "id": 4,
+      "file_name": "1dbdcdb833ae12f8_KUKA_industrial_robotic_arm_performing_The_Beach.jpg",
+      "width": 3072,
+      "height": 4096,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"The Beach\" by Roy Nachum - 11.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_11.jpg"
+    },
+    {
+      "id": 5,
+      "file_name": "4e19eda3cc63c74d_KUKA_industrial_robotic_arm_performing_The_Beach.jpg",
+      "width": 3072,
+      "height": 4096,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"The Beach\" by Roy Nachum - 12.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_12.jpg"
+    },
+    {
+      "id": 6,
+      "file_name": "1194515a3bb58b19_KUKA_industrial_robotic_arm_performing_The_Beach.jpg",
+      "width": 3024,
+      "height": 4032,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"The Beach\" by Roy Nachum - 06.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_06.jpg"
+    },
+    {
+      "id": 7,
+      "file_name": "0a8cb52f42cec50e_KUKA_industrial_robotic_arm_performing_The_Beach.jpg",
+      "width": 3024,
+      "height": 4032,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"The Beach\" by Roy Nachum - 10.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_10.jpg"
+    },
+    {
+      "id": 8,
+      "file_name": "63f77b18433053e0_Hoops_Basketball_Robotic_Arm.JPG.jpg",
+      "width": 1536,
+      "height": 2048,
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Photojunkie",
+      "source_title": "File:Hoops Basketball Robotic Arm.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hoops_Basketball_Robotic_Arm.JPG"
+    },
+    {
+      "id": 9,
+      "file_name": "3a8e9b116ce20b7f_TI_A620-30.JPG.jpg",
+      "width": 1280,
+      "height": 1920,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Humanrobo",
+      "source_title": "File:TI A620-30.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TI_A620-30.JPG"
+    },
+    {
+      "id": 10,
+      "file_name": "24f2435d6c03234a_SCARA_robot_2R.png.jpg",
+      "width": 1080,
+      "height": 1037,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Mitsubishi Electric Automation, Inc. 500 Corporate Woods Pkwy - Vernon Hills, IL - 60061 - US",
+      "source_title": "File:SCARA robot 2R.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SCARA_robot_2R.png"
+    },
+    {
+      "id": 11,
+      "file_name": "3171b8081ce0cd27_KUKA_industrial_robotic_arm_performing_The_Beach.jpg",
+      "width": 3072,
+      "height": 4096,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"The Beach\" by Roy Nachum - 15.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_15.jpg"
+    },
+    {
+      "id": 12,
+      "file_name": "0d5d19a6965e0ec1_KUKA_industrial_robotic_arm_performing_The_Beach.jpg",
+      "width": 3840,
+      "height": 2880,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"The Beach\" by Roy Nachum - 03.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_03.jpg"
+    },
+    {
+      "id": 13,
+      "file_name": "383466d83fa4bfb8_KUKA_industrial_robotic_arm_performing_The_Beach.jpg",
+      "width": 3072,
+      "height": 4096,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"The Beach\" by Roy Nachum - 07.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_07.jpg"
+    },
+    {
+      "id": 14,
+      "file_name": "4aa81f86abdc6730_KUKA_industrial_robotic_arm_performing_The_Beach.jpg",
+      "width": 3072,
+      "height": 4096,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"The Beach\" by Roy Nachum - 13.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_13.jpg"
+    },
+    {
+      "id": 15,
+      "file_name": "abfebf9904508297_KUKA_industrial_robotic_arm_performing_Maestros_.jpg",
+      "width": 3072,
+      "height": 4096,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"Maestros and the Machines\" by Roy Nachum - 03.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22Maestros_and_the_Machines%22_by_Roy_Nachum_-_03.jpg"
+    },
+    {
+      "id": 16,
+      "file_name": "7f6ee672f67494b5_Robotic_Arm_Polishing_Guitars_at_Martin_Guitar_F.jpg",
+      "width": 2048,
+      "height": 3072,
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Henrysz",
+      "source_title": "File:Robotic Arm Polishing Guitars at Martin Guitar Factory.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Robotic_Arm_Polishing_Guitars_at_Martin_Guitar_Factory.jpg"
+    },
+    {
+      "id": 17,
+      "file_name": "ed1e4a41c7ae6806_Robot_arm_operates_machine_in_factory_setting.jp.jpg",
+      "width": 2048,
+      "height": 1363,
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Shixart1985",
+      "source_title": "File:Robot arm operates machine in factory setting.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Robot_arm_operates_machine_in_factory_setting.jpg"
+    },
+    {
+      "id": 18,
+      "file_name": "255e452ca9497da4_Robot_arm_picks_up_cylindrical_objects_in_a_fact.jpg",
+      "width": 2048,
+      "height": 3078,
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Shixart1985",
+      "source_title": "File:Robot arm picks up cylindrical objects in a factory setting.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Robot_arm_picks_up_cylindrical_objects_in_a_factory_setting.jpg"
+    },
+    {
+      "id": 19,
+      "file_name": "8d9c84cca24ae10a_Control_panel_of_a_robotic_arm_in_a_factory.jpg.jpg",
+      "width": 2048,
+      "height": 3078,
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Shixart1985",
+      "source_title": "File:Control panel of a robotic arm in a factory.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Control_panel_of_a_robotic_arm_in_a_factory.jpg"
+    },
+    {
+      "id": 20,
+      "file_name": "ec36a66972babb54_Japanese_Experiment_Module_and_its_robotic_arm_i.jpg",
+      "width": 2048,
+      "height": 1362,
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "NASA/George Shelton",
+      "source_title": "File:Japanese Experiment Module and its robotic arm in gold light in the SSPF.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Japanese_Experiment_Module_and_its_robotic_arm_in_gold_light_in_the_SSPF.jpg"
+    },
+    {
+      "id": 21,
+      "file_name": "dec207fdc4cbb2a4_Machine_places_components_on_a_circuit_board_dur.jpg",
+      "width": 2048,
+      "height": 3078,
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Shixart1985",
+      "source_title": "File:Machine places components on a circuit board during manufacturing in a factory environment.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Machine_places_components_on_a_circuit_board_during_manufacturing_in_a_factory_environment.jpg"
+    },
+    {
+      "id": 22,
+      "file_name": "b0e96b1ab7bc7f04_ATG_-_NPTM_Photothon_78.jpg.jpg",
+      "width": 2048,
+      "height": 3068,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Antonio Georgiev",
+      "source_title": "File:ATG - NPTM Photothon 78.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ATG_-_NPTM_Photothon_78.jpg"
+    },
+    {
+      "id": 23,
+      "file_name": "e732f17afbd20792_KUKA_industrial_robotic_arm_performing_The_Beach.jpg",
+      "width": 2048,
+      "height": 2731,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"The Beach\" by Roy Nachum - 08.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_08.jpg"
+    },
+    {
+      "id": 24,
+      "file_name": "5b236c3accf7c051_KUKA_industrial_robotic_arm_performing_The_Beach.jpg",
+      "width": 2048,
+      "height": 2731,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"The Beach\" by Roy Nachum - 01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_01.jpg"
+    },
+    {
+      "id": 25,
+      "file_name": "93b5493fdc7583f8_KUKA_industrial_robotic_arm_performing_The_Beach.jpg",
+      "width": 2048,
+      "height": 2731,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"The Beach\" by Roy Nachum - 04.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_04.jpg"
+    },
+    {
+      "id": 26,
+      "file_name": "d8a976fe8471ba1e_KUKA_industrial_robotic_arm_performing_The_Beach.jpg",
+      "width": 2048,
+      "height": 2731,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"The Beach\" by Roy Nachum - 05.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22The_Beach%22_by_Roy_Nachum_-_05.jpg"
+    },
+    {
+      "id": 27,
+      "file_name": "fb659f58ab55f728_KUKA_industrial_robotic_arm_performing_Maestros_.jpg",
+      "width": 2048,
+      "height": 2731,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"Maestros and the Machines\" by Roy Nachum - 02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22Maestros_and_the_Machines%22_by_Roy_Nachum_-_02.jpg"
+    },
+    {
+      "id": 28,
+      "file_name": "44fc17ab11418125_KUKA_industrial_robotic_arm_performing_Maestros_.jpg",
+      "width": 2048,
+      "height": 2731,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Oleg Yunakov",
+      "source_title": "File:KUKA industrial robotic arm performing \"Maestros and the Machines\" by Roy Nachum - 01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_industrial_robotic_arm_performing_%22Maestros_and_the_Machines%22_by_Roy_Nachum_-_01.jpg"
+    },
+    {
+      "id": 29,
+      "file_name": "3d11d682402e6b23_Robot_arm_handles_an_assay_plate.jpg.jpg",
+      "width": 2048,
+      "height": 1153,
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "National Institute of Allergy and Infectious Diseases",
+      "source_title": "File:Robot arm handles an assay plate.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Robot_arm_handles_an_assay_plate.jpg"
+    },
+    {
+      "id": 30,
+      "file_name": "fcf79e787a1e2640_TOSY_Arm_Robot.JPG.jpg",
+      "width": 2048,
+      "height": 1365,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Humanrobo",
+      "source_title": "File:TOSY Arm Robot.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TOSY_Arm_Robot.JPG"
+    },
+    {
+      "id": 31,
+      "file_name": "9655960f12e3865d_John_Siegel_making_a_17ft_long_Robot_Arm_for_NAS.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:John Siegel making a 17ft long Robot Arm for NASA.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:John_Siegel_making_a_17ft_long_Robot_Arm_for_NASA.jpg"
+    },
+    {
+      "id": 32,
+      "file_name": "b96a827d6823f7a5_Autumn_and_John_Siegel_making_a_17ft_long_Robot_.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:Autumn and John Siegel making a 17ft long Robot Arm for NASA.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Autumn_and_John_Siegel_making_a_17ft_long_Robot_Arm_for_NASA.jpg"
+    },
+    {
+      "id": 33,
+      "file_name": "86b3eae33f955e1b_Aurora_Siegel_making_the_brains_for_the_17ft_lon.jpg",
+      "width": 2048,
+      "height": 1181,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:Aurora Siegel making the brains for the 17ft long Robot Arm made for NASA.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aurora_Siegel_making_the_brains_for_the_17ft_long_Robot_Arm_made_for_NASA.png"
+    },
+    {
+      "id": 34,
+      "file_name": "694669907615a471_MRISAR_Team_with_the_ISS_Space_Station_17ft_long.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:MRISAR Team with the ISS Space Station 17ft long Robot Arm they made for NASA.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MRISAR_Team_with_the_ISS_Space_Station_17ft_long_Robot_Arm_they_made_for_NASA.jpg"
+    },
+    {
+      "id": 35,
+      "file_name": "2e43529d583aca64_A_telepresence_robot_made_from_scrap.jpg.jpg",
+      "width": 2048,
+      "height": 3072,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:A telepresence robot made from scrap.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_telepresence_robot_made_from_scrap.jpg"
+    },
+    {
+      "id": 36,
+      "file_name": "491465670ddfc4b8_Industrial_automation_setup_shows_robotic_arm_an.jpg",
+      "width": 2048,
+      "height": 1363,
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Shixart1985",
+      "source_title": "File:Industrial automation setup shows robotic arm and equipment for laboratory tasks.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Industrial_automation_setup_shows_robotic_arm_and_equipment_for_laboratory_tasks.jpg"
+    },
+    {
+      "id": 37,
+      "file_name": "af2a655544f3f0d9_Modern_industrial_robot_in_action_during_a_techn.jpg",
+      "width": 2048,
+      "height": 1367,
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Shixart1985",
+      "source_title": "File:Modern industrial robot in action during a technology exhibition in a large hall.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Modern_industrial_robot_in_action_during_a_technology_exhibition_in_a_large_hall.jpg"
+    },
+    {
+      "id": 38,
+      "file_name": "39e98181104e1b42_Autumn_Siegel_with_a_3_finger_robot_arm.jpg.jpg",
+      "width": 2048,
+      "height": 2731,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:Autumn Siegel with a 3 finger robot arm.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Autumn_Siegel_with_a_3_finger_robot_arm.jpg"
+    },
+    {
+      "id": 39,
+      "file_name": "39479d30e8983180_MRISAR_hand_crafted_three_finger_robotic_arm-1.j.jpg",
+      "width": 2048,
+      "height": 1398,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:MRISAR hand crafted three finger robotic arm-1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MRISAR_hand_crafted_three_finger_robotic_arm-1.jpg"
+    },
+    {
+      "id": 40,
+      "file_name": "fc05c34bf08c7571_MRISAR_hand_crafted_three_finger_robotic_arm-2.j.jpg",
+      "width": 2048,
+      "height": 1441,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:MRISAR hand crafted three finger robotic arm-2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:MRISAR_hand_crafted_three_finger_robotic_arm-2.jpg"
+    },
+    {
+      "id": 41,
+      "file_name": "aaceaa0bfa5ca238_TI_S404-01.jpg.jpg",
+      "width": 2048,
+      "height": 1672,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Humanrobo",
+      "source_title": "File:TI S404-01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TI_S404-01.jpg"
+    },
+    {
+      "id": 43,
+      "file_name": "81c8ad022438aa00_Bra_o_rob_tico_colaborativo_Universal_Robots_UR3.jpg",
+      "width": 2048,
+      "height": 1365,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Caio.st.oliveira",
+      "source_title": "File:Braço robótico colaborativo Universal Robots UR3 no Laboratório de Investigação e Inovação, CeDRI, Bragança.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bra%C3%A7o_rob%C3%B3tico_colaborativo_Universal_Robots_UR3_no_Laborat%C3%B3rio_de_Investiga%C3%A7%C3%A3o_e_Inova%C3%A7%C3%A3o,_CeDRI,_Bragan%C3%A7a.jpg"
+    },
+    {
+      "id": 44,
+      "file_name": "5e3afbdb9164f656_Chemical_Genomics_Robot.jpg.jpg",
+      "width": 2048,
+      "height": 1359,
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Maggie Bartlett, National Human Genome Research Institute",
+      "source_title": "File:Chemical Genomics Robot.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chemical_Genomics_Robot.jpg"
+    },
+    {
+      "id": 45,
+      "file_name": "c715b810337a2de2_Tour4_Spoetzl_Brewery_Shiner_Texas_2024.jpg.jpg",
+      "width": 2048,
+      "height": 1152,
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Larry D. Moore",
+      "source_title": "File:Tour4 Spoetzl Brewery Shiner Texas 2024.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tour4_Spoetzl_Brewery_Shiner_Texas_2024.jpg"
+    },
+    {
+      "id": 46,
+      "file_name": "137034a2754a0178_John_Siegel_machining_custom_parts_for_Robotic_A.jpg",
+      "width": 2048,
+      "height": 1365,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:John Siegel machining custom parts for Robotic Arm.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:John_Siegel_machining_custom_parts_for_Robotic_Arm.jpg"
+    },
+    {
+      "id": 47,
+      "file_name": "b4cd5237cfaf5150_Roboticist_John_Siegel_designing_a_robot_body_sh.jpg",
+      "width": 2048,
+      "height": 2675,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:Roboticist John Siegel designing a robot body shell.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Roboticist_John_Siegel_designing_a_robot_body_shell.jpg"
+    },
+    {
+      "id": 48,
+      "file_name": "def51fc71593d819_Roboticist_John_Siegel_making_part_of_a_robot_br.jpg",
+      "width": 2048,
+      "height": 1641,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:Roboticist John Siegel making part of a robot brain.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Roboticist_John_Siegel_making_part_of_a_robot_brain.jpg"
+    },
+    {
+      "id": 49,
+      "file_name": "518fe005c6315229_HK_WCN_Wan_Chai_North_HKCEC_Construction_Innovat.jpg",
+      "width": 2048,
+      "height": 2731,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "AKAMGO yalms",
+      "source_title": "File:HK WCN 灣仔北 Wan Chai North 香港會展 HKCEC 建造創新博覽會 Construction Innovation Expo December 2022 Px3 10.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_WCN_%E7%81%A3%E4%BB%94%E5%8C%97_Wan_Chai_North_%E9%A6%99%E6%B8%AF%E6%9C%83%E5%B1%95_HKCEC_%E5%BB%BA%E9%80%A0%E5%89%B5%E6%96%B0%E5%8D%9A%E8%A6%BD%E6%9C%83_Construction_Innovation_Expo_December_2022_Px3_10.jpg"
+    },
+    {
+      "id": 50,
+      "file_name": "127f105ece35f20a_HK_WCN_Wan_Chai_North_HKCEC_Construction_Innovat.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "AKAMGO yalms",
+      "source_title": "File:HK WCN 灣仔北 Wan Chai North 香港會展 HKCEC 建造創新博覽會 Construction Innovation Expo December 2022 Px3 09.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_WCN_%E7%81%A3%E4%BB%94%E5%8C%97_Wan_Chai_North_%E9%A6%99%E6%B8%AF%E6%9C%83%E5%B1%95_HKCEC_%E5%BB%BA%E9%80%A0%E5%89%B5%E6%96%B0%E5%8D%9A%E8%A6%BD%E6%9C%83_Construction_Innovation_Expo_December_2022_Px3_09.jpg"
+    },
+    {
+      "id": 51,
+      "file_name": "68ee1c98d2d653a6_HK_WCN_Wan_Chai_North_HKCEC_Construction_Innovat.jpg",
+      "width": 2048,
+      "height": 2731,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "AKAMGO yalms",
+      "source_title": "File:HK WCN 灣仔北 Wan Chai North 香港會展 HKCEC 建造創新博覽會 Construction Innovation Expo December 2022 Px3 11.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:HK_WCN_%E7%81%A3%E4%BB%94%E5%8C%97_Wan_Chai_North_%E9%A6%99%E6%B8%AF%E6%9C%83%E5%B1%95_HKCEC_%E5%BB%BA%E9%80%A0%E5%89%B5%E6%96%B0%E5%8D%9A%E8%A6%BD%E6%9C%83_Construction_Innovation_Expo_December_2022_Px3_11.jpg"
+    },
+    {
+      "id": 52,
+      "file_name": "615a465cb78ccdf7_Rethink_Robotics_Brooks_and_Baxter_8000143255_.j.jpg",
+      "width": 2048,
+      "height": 1488,
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Steve Jurvetson from Los Altos, USA",
+      "source_title": "File:Rethink Robotics — Brooks and Baxter (8000143255).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rethink_Robotics_%E2%80%94_Brooks_and_Baxter_(8000143255).jpg"
+    },
+    {
+      "id": 53,
+      "file_name": "858e80c63e50d9aa_Olhar_de_perto_crian_as_observam_um_bra_o_rob_ti.jpg",
+      "width": 2048,
+      "height": 1365,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Caio.st.oliveira",
+      "source_title": "File:Olhar de perto – crianças observam um braço robótico colaborativo UR3, CeDRI, Bragança.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Olhar_de_perto_%E2%80%93_crian%C3%A7as_observam_um_bra%C3%A7o_rob%C3%B3tico_colaborativo_UR3,_CeDRI,_Bragan%C3%A7a.jpg"
+    },
+    {
+      "id": 54,
+      "file_name": "4283a0f56268501b_John_Siegel_designing_a_robotic_prototype.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:John Siegel designing a robotic prototype.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:John_Siegel_designing_a_robotic_prototype.jpg"
+    },
+    {
+      "id": 55,
+      "file_name": "76ec8fa3aee886ca_John_and_Victoria_Siegel_creating_a_robotic_prot.jpg",
+      "width": 2048,
+      "height": 1469,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:John and Victoria Siegel creating a robotic prototype.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:John_and_Victoria_Siegel_creating_a_robotic_prototype.jpg"
+    },
+    {
+      "id": 56,
+      "file_name": "052267afcda20c48_Family_designed_7ft_robotic_spider.jpg.jpg",
+      "width": 2048,
+      "height": 1339,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:Family designed 7ft robotic spider.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Family_designed_7ft_robotic_spider.jpg"
+    },
+    {
+      "id": 57,
+      "file_name": "d69d305185ffe474_Aurora_Siegel_testing_a_telepresence_robot.png.jpg",
+      "width": 2048,
+      "height": 1152,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:Aurora Siegel testing a telepresence robot.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aurora_Siegel_testing_a_telepresence_robot.png"
+    },
+    {
+      "id": 58,
+      "file_name": "3c5bdfa5ff7bdedd_Bio-inspired_7ft_robotic_spider.jpg.jpg",
+      "width": 2048,
+      "height": 3072,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:Bio-inspired 7ft robotic spider.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bio-inspired_7ft_robotic_spider.jpg"
+    },
+    {
+      "id": 59,
+      "file_name": "5660f296383b3e51_Aurora_and_Autumn_Siegel_with_robotic_tic_tac_to.jpg",
+      "width": 2048,
+      "height": 2731,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:Aurora and Autumn Siegel with robotic tic tac toe.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aurora_and_Autumn_Siegel_with_robotic_tic_tac_toe.jpg"
+    },
+    {
+      "id": 60,
+      "file_name": "900e93dd09326d3e_Giant_7ft_wide_robotic_spider_by_MRISAR.jpg.jpg",
+      "width": 2048,
+      "height": 1365,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Victoria Lee Croasdell",
+      "source_title": "File:Giant 7ft wide robotic spider by MRISAR.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Giant_7ft_wide_robotic_spider_by_MRISAR.jpg"
+    },
+    {
+      "id": 62,
+      "file_name": "d4fe1cd7f2c4e4e3_Basketball_Robot.JPG.jpg",
+      "width": 2048,
+      "height": 2731,
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Photojunkie",
+      "source_title": "File:Basketball Robot.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Basketball_Robot.JPG"
+    },
+    {
+      "id": 63,
+      "file_name": "5cbde8eaeee0a16a_jpg.jpg",
+      "width": 2048,
+      "height": 1366,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Surface engineering",
+      "source_title": "File:Процесс газопламенного напыления.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%BE%D1%86%D0%B5%D1%81%D1%81_%D0%B3%D0%B0%D0%B7%D0%BE%D0%BF%D0%BB%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BD%D0%B0%D0%BF%D1%8B%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F.jpg"
+    },
+    {
+      "id": 64,
+      "file_name": "d071df381664759c_KUKA_Industrial_Robots_IR.jpg.jpg",
+      "width": 2048,
+      "height": 1362,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Mixabest",
+      "source_title": "File:KUKA Industrial Robots IR.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_Industrial_Robots_IR.jpg"
+    },
+    {
+      "id": 65,
+      "file_name": "dbffe38b72e3a26b_Robot_industrial_Kuka_Movicontrol.png.jpg",
+      "width": 2048,
+      "height": 1035,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Movicontrol",
+      "source_title": "File:Robot industrial Kuka Movicontrol.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Robot_industrial_Kuka_Movicontrol.png"
+    },
+    {
+      "id": 66,
+      "file_name": "0b6b3dd185092037_Industrial_Robot_DJ.jpg.jpg",
+      "width": 2048,
+      "height": 1370,
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Vincent Diamante",
+      "source_title": "File:Industrial Robot DJ.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Industrial_Robot_DJ.jpg"
+    },
+    {
+      "id": 67,
+      "file_name": "c3944ee458baa4d8_Bios_robotlab_writing_robot.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Mirko Tobias Schaefer",
+      "source_title": "File:Bios robotlab writing robot.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bios_robotlab_writing_robot.jpg"
+    },
+    {
+      "id": 68,
+      "file_name": "c75492ebb1f90570_Industrial_Robot_Painter.jpg.jpg",
+      "width": 2048,
+      "height": 1362,
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Claudio Moderini",
+      "source_title": "File:Industrial Robot Painter.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Industrial_Robot_Painter.jpg"
+    },
+    {
+      "id": 69,
+      "file_name": "3843445130827b16_Automatix_KukaRobot483.agr.jpg.jpg",
+      "width": 2048,
+      "height": 1417,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "ArnoldReinhold",
+      "source_title": "File:Automatix KukaRobot483.agr.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Automatix_KukaRobot483.agr.jpg"
+    },
+    {
+      "id": 70,
+      "file_name": "01ea38622240408e_3D_Printshow_2014_London_-_Industrial_robot_3D_p.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Creative Tools from Halmstad, Sweden",
+      "source_title": "File:3D Printshow 2014 London - Industrial robot 3D printer v01 (14964343917).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:3D_Printshow_2014_London_-_Industrial_robot_3D_printer_v01_(14964343917).jpg"
+    },
+    {
+      "id": 71,
+      "file_name": "6702b216171604ad_KUKA_01.jpg.jpg",
+      "width": 2048,
+      "height": 3072,
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Алексей Четверухин",
+      "source_title": "File:KUKA 01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_01.jpg"
+    },
+    {
+      "id": 72,
+      "file_name": "4a72a701e5257850_KUKA_plate_at_first_company_site.jpg.jpg",
+      "width": 2048,
+      "height": 1250,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Saluk",
+      "source_title": "File:KUKA plate at first company site.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_plate_at_first_company_site.jpg"
+    },
+    {
+      "id": 73,
+      "file_name": "7113bf088efae7aa_Articulated_robot_DJ.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Photo by Andy Smith",
+      "source_title": "File:Articulated robot DJ.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Articulated_robot_DJ.jpg"
+    },
+    {
+      "id": 74,
+      "file_name": "17e9f6c6438690a8_Le_Haillan_-_Kuka.jpg.jpg",
+      "width": 2048,
+      "height": 1365,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "PA",
+      "source_title": "File:Le Haillan - Kuka.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Le_Haillan_-_Kuka.jpg"
+    },
+    {
+      "id": 75,
+      "file_name": "c63db0061f68ca20_Kuka_Naranjo_Staircase.jpg.jpg",
+      "width": 2048,
+      "height": 3641,
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Eden, Janine and Jim from New York City",
+      "source_title": "File:Kuka & Naranjo Staircase.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kuka_%26_Naranjo_Staircase.jpg"
+    },
+    {
+      "id": 76,
+      "file_name": "a5506d838689f99f_jpg.jpg",
+      "width": 2048,
+      "height": 1365,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "AKomkova",
+      "source_title": "File:Линия сварки боковой стены вагона. «Тихвинский вагоностроительный завод».jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B8%D0%BD%D0%B8%D1%8F_%D1%81%D0%B2%D0%B0%D1%80%D0%BA%D0%B8_%D0%B1%D0%BE%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9_%D1%81%D1%82%D0%B5%D0%BD%D1%8B_%D0%B2%D0%B0%D0%B3%D0%BE%D0%BD%D0%B0._%C2%AB%D0%A2%D0%B8%D1%85%D0%B2%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D0%B2%D0%B0%D0%B3%D0%BE%D0%BD%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%C2%BB.jpg"
+    },
+    {
+      "id": 77,
+      "file_name": "dc574c12d6c58a5f_Kuka_Y_Naranjo.jpg.jpg",
+      "width": 2048,
+      "height": 1152,
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Eden, Janine and Jim from New York City",
+      "source_title": "File:Kuka Y Naranjo.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kuka_Y_Naranjo.jpg"
+    },
+    {
+      "id": 78,
+      "file_name": "1e436bc1e1c897a3_Factory_Automation_Robotics_Palettizing_Bread.jp.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "KUKA Roboter GmbH, Bachmann",
+      "source_title": "File:Factory Automation Robotics Palettizing Bread.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Factory_Automation_Robotics_Palettizing_Bread.jpg"
+    },
+    {
+      "id": 79,
+      "file_name": "f23172eff96de5eb_Kuka_y_Naranjo_Pool.jpg.jpg",
+      "width": 2048,
+      "height": 1152,
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Eden, Janine and Jim from New York City",
+      "source_title": "File:Kuka y Naranjo Pool.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kuka_y_Naranjo_Pool.jpg"
+    },
+    {
+      "id": 80,
+      "file_name": "d435db720c6f96fc_Miyan_kuka_02.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Sadeeq Abubakar taiger",
+      "source_title": "File:Miyan kuka 02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Miyan_kuka_02.jpg"
+    },
+    {
+      "id": 81,
+      "file_name": "20d638c5323bcfc9_Miyan_kuka_01.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Sadeeq Abubakar taiger",
+      "source_title": "File:Miyan kuka 01.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Miyan_kuka_01.jpg"
+    },
+    {
+      "id": 82,
+      "file_name": "8459a718e04dd372_Pavel_Kuka_2014.JPG.jpg",
+      "width": 2048,
+      "height": 1746,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "David Sedlecký",
+      "source_title": "File:Pavel Kuka 2014.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pavel_Kuka_2014.JPG"
+    },
+    {
+      "id": 83,
+      "file_name": "aea161f63cc01a92_Pavel_Kuka_Praha_2024.jpg.jpg",
+      "width": 2048,
+      "height": 1874,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "David Sedlecký",
+      "source_title": "File:Pavel Kuka Praha 2024.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pavel_Kuka_Praha_2024.jpg"
+    },
+    {
+      "id": 84,
+      "file_name": "bcea7d4ca928debe_Kuka_Kolou_ek_2016.jpg.jpg",
+      "width": 2048,
+      "height": 1714,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "David Sedlecký",
+      "source_title": "File:Kuka Koloušek 2016.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kuka_Kolou%C5%A1ek_2016.jpg"
+    },
+    {
+      "id": 85,
+      "file_name": "1b53893a2fa5a5f9_Pavel_Kuka_2016.jpg.jpg",
+      "width": 1982,
+      "height": 4096,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "David Sedlecký",
+      "source_title": "File:Pavel Kuka 2016.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pavel_Kuka_2016.jpg"
+    },
+    {
+      "id": 86,
+      "file_name": "b174bc8546a4050d_Pavel_Kuka_2018.jpg.jpg",
+      "width": 2048,
+      "height": 3011,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "David Sedlecký",
+      "source_title": "File:Pavel Kuka 2018.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pavel_Kuka_2018.jpg"
+    },
+    {
+      "id": 87,
+      "file_name": "6aecd4a69d595d63_Clinchen_audi.jpg.jpg",
+      "width": 2048,
+      "height": 1793,
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "artist": "Nestor Jarque",
+      "source_title": "File:Clinchen audi.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Clinchen_audi.jpg"
+    },
+    {
+      "id": 88,
+      "file_name": "6f265f529f29dcb5_Kuka_y_Naranjo_Back_Courtyard.jpg.jpg",
+      "width": 2048,
+      "height": 3641,
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "artist": "Eden, Janine and Jim from New York City",
+      "source_title": "File:Kuka y Naranjo Back Courtyard.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kuka_y_Naranjo_Back_Courtyard.jpg"
+    },
+    {
+      "id": 89,
+      "file_name": "265d4d27bab3e6fe_Pavel_Kuka_2017.jpg.jpg",
+      "width": 2048,
+      "height": 3407,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "David Sedlecký",
+      "source_title": "File:Pavel Kuka 2017.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pavel_Kuka_2017.jpg"
+    },
+    {
+      "id": 90,
+      "file_name": "46689d7ff4490674_KUKA_02.jpg.jpg",
+      "width": 2048,
+      "height": 3072,
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Алексей Четверухин",
+      "source_title": "File:KUKA 02.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_02.jpg"
+    },
+    {
+      "id": 91,
+      "file_name": "9f8ac512329d61ee_Prix_Ars_Electronical_2013_12_Huang_Yi_KUKA.jpg.jpg",
+      "width": 2048,
+      "height": 1280,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Manfred Werner - Tsui",
+      "source_title": "File:Prix Ars Electronical 2013 12 Huang Yi KUKA.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Prix_Ars_Electronical_2013_12_Huang_Yi_KUKA.jpg"
+    },
+    {
+      "id": 92,
+      "file_name": "91432435de4dde63_KUKA_Industialroboter_IR_161.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Mixabest",
+      "source_title": "File:KUKA Industialroboter IR 161.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_Industialroboter_IR_161.jpg"
+    },
+    {
+      "id": 93,
+      "file_name": "5883e56d7bf6d19b_P_Kuka_2014.JPG.jpg",
+      "width": 2048,
+      "height": 3008,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "David Sedlecký",
+      "source_title": "File:P Kuka 2014.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:P_Kuka_2014.JPG"
+    },
+    {
+      "id": 94,
+      "file_name": "f9761e766c7e3eb5_Pavel_Kuka_Praha.jpg.jpg",
+      "width": 2048,
+      "height": 3060,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "David Sedlecký",
+      "source_title": "File:Pavel Kuka Praha.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pavel_Kuka_Praha.jpg"
+    },
+    {
+      "id": 95,
+      "file_name": "9b1d2028097dce4f_Pavel_Kuka_2019.jpg.jpg",
+      "width": 2048,
+      "height": 3515,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "David Sedlecký",
+      "source_title": "File:Pavel Kuka 2019.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pavel_Kuka_2019.jpg"
+    },
+    {
+      "id": 96,
+      "file_name": "e85c0afb0b67b36b_KUKA_RCM2_Platecard_03200.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Mixabest",
+      "source_title": "File:KUKA RCM2 Platecard 03200.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:KUKA_RCM2_Platecard_03200.jpg"
+    },
+    {
+      "id": 97,
+      "file_name": "1eaf5980195ece7c_SV_Mattersburg_vs._SK_Rapid_Wien_2015-11-21_056_.jpg",
+      "width": 2048,
+      "height": 2048,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Steindy ( talk ) 00:10, 30 November 2015 (UTC) Permission= Camera location 47° 44′ 21.66″ N, 16° 24′ 23.13″ E View this and other nearby images on: OpenStreetMap 47.739350; 16.406425 The making of this work was supported by Wikimedia Austria . For other files made with the support of Wikimedia Austria, please see the category Supported by Wikimedia Österreich .",
+      "source_title": "File:SV Mattersburg vs. SK Rapid Wien 2015-11-21 (056).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SV_Mattersburg_vs._SK_Rapid_Wien_2015-11-21_(056).jpg"
+    },
+    {
+      "id": 98,
+      "file_name": "ed855eb5fcb23fb9_ABB_Schweissroboter_Technisches_Museum_Wien_Febr.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Projekt ANA",
+      "source_title": "File:ABB Schweissroboter Technisches Museum Wien Februar 2013 File1.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ABB_Schweissroboter_Technisches_Museum_Wien_Februar_2013_File1.JPG"
+    },
+    {
+      "id": 99,
+      "file_name": "e6c5e91970cd2201_ABB_Schweissroboter_Technisches_Museum_Wien_Febr.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Projekt ANA",
+      "source_title": "File:ABB Schweissroboter Technisches Museum Wien Februar 2013 File2.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ABB_Schweissroboter_Technisches_Museum_Wien_Februar_2013_File2.JPG"
+    },
+    {
+      "id": 100,
+      "file_name": "efdaed3e116b36ca_ABB_welding_robot.jpg.jpg",
+      "width": 2048,
+      "height": 1361,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Ana 2016",
+      "source_title": "File:ABB welding robot.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ABB_welding_robot.jpg"
+    },
+    {
+      "id": 101,
+      "file_name": "4139aa5190a57321_AGV_-_Automated_Guided_Vehicle.jpg.jpg",
+      "width": 2048,
+      "height": 1367,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Marta Veverica",
+      "source_title": "File:AGV - Automated Guided Vehicle.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:AGV_-_Automated_Guided_Vehicle.jpg"
+    },
+    {
+      "id": 102,
+      "file_name": "ff06dfe658b84acc_ASEA_and_ABB_industrial_robots.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Dependability",
+      "source_title": "File:ASEA and ABB industrial robots.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ASEA_and_ABB_industrial_robots.jpg"
+    },
+    {
+      "id": 103,
+      "file_name": "b7f3c77e0f097ad8_Automated_vacuum_impregnation_system.jpg.jpg",
+      "width": 2048,
+      "height": 1365,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Godfrey&Wing",
+      "source_title": "File:Automated vacuum impregnation system.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Automated_vacuum_impregnation_system.jpg"
+    },
+    {
+      "id": 104,
+      "file_name": "4f1f52d10de26f3c_Corepackage_assembly.jpg.jpg",
+      "width": 2048,
+      "height": 1370,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Laempe",
+      "source_title": "File:Corepackage assembly.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Corepackage_assembly.jpg"
+    },
+    {
+      "id": 105,
+      "file_name": "ebcf58c785825602_FANUC_robot_programoz_sa_s_haszn_lata_a_PTE_MIK-.jpg",
+      "width": 2048,
+      "height": 1365,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "PTEMIK",
+      "source_title": "File:FANUC robot programozása és használata a PTE MIK-en.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FANUC_robot_programoz%C3%A1sa_%C3%A9s_haszn%C3%A1lata_a_PTE_MIK-en.jpg"
+    },
+    {
+      "id": 106,
+      "file_name": "c72562cc140466ea_2024-07-26_Rechenwerk_Halle_Saale_07.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Stefan Kühn",
+      "source_title": "File:2024-07-26 Rechenwerk, Halle (Saale), 07.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024-07-26_Rechenwerk,_Halle_(Saale),_07.jpg"
+    },
+    {
+      "id": 107,
+      "file_name": "6e7f4c3d5603aef6_220_MNACTEC_Terrassa_exposici_temporal_Robots_Di.jpg",
+      "width": 2048,
+      "height": 1552,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Enric",
+      "source_title": "File:220 MNACTEC (Terrassa), exposició temporal Robots, Diablo, RB Summit i Unitree A1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:220_MNACTEC_(Terrassa),_exposici%C3%B3_temporal_Robots,_Diablo,_RB_Summit_i_Unitree_A1.jpg"
+    },
+    {
+      "id": 108,
+      "file_name": "4125df1bb446ca34_3d_tekening_volledige_geautomatiseerde_combinati.jpg",
+      "width": 2048,
+      "height": 1329,
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "artist": "Orfa Visser",
+      "source_title": "File:3d tekening volledige geautomatiseerde combinatie van forceerbak met robot en aan en afvoerlijn.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:3d_tekening_volledige_geautomatiseerde_combinatie_van_forceerbak_met_robot_en_aan_en_afvoerlijn.JPG"
+    },
+    {
+      "id": 109,
+      "file_name": "b596f689a4d50331_Assay_plate_carousel.jpg.jpg",
+      "width": 2048,
+      "height": 1152,
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "National Institute of Allergy and Infectious Diseases",
+      "source_title": "File:Assay plate carousel.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Assay_plate_carousel.jpg"
+    },
+    {
+      "id": 110,
+      "file_name": "e9b1bc1b46ecb040_BiolityRoboticsPrototypeMark1_photo3.jpg.jpg",
+      "width": 2048,
+      "height": 1024,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "AndriiVoropai",
+      "source_title": "File:BiolityRoboticsPrototypeMark1 photo3.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BiolityRoboticsPrototypeMark1_photo3.jpg"
+    },
+    {
+      "id": 111,
+      "file_name": "eab81c80d916b687_BiolityRoboticsPrototypeMark2_photo1.jpg.jpg",
+      "width": 2048,
+      "height": 1024,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "AndriiVoropai",
+      "source_title": "File:BiolityRoboticsPrototypeMark2 photo1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BiolityRoboticsPrototypeMark2_photo1.jpg"
+    },
+    {
+      "id": 112,
+      "file_name": "832bc00636c291a8_BiolityRoboticsPrototypeMark2_photo2.jpg.jpg",
+      "width": 2048,
+      "height": 1024,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "AndriiVoropai",
+      "source_title": "File:BiolityRoboticsPrototypeMark2 photo2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BiolityRoboticsPrototypeMark2_photo2.jpg"
+    },
+    {
+      "id": 113,
+      "file_name": "da9aa78519754cde_Blindniet_Roboter_Zufuehr-Schwingtopf_4361.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Michael KR",
+      "source_title": "File:Blindniet Roboter Zufuehr-Schwingtopf 4361.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blindniet_Roboter_Zufuehr-Schwingtopf_4361.jpg"
+    },
+    {
+      "id": 114,
+      "file_name": "55b9bb81bd11da39_Blindniet_Roboteranlage_4327.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Michael KR",
+      "source_title": "File:Blindniet Roboteranlage 4327.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Blindniet_Roboteranlage_4327.jpg"
+    },
+    {
+      "id": 115,
+      "file_name": "14bcb4bb9a257764_Agv.tugger2.jpg.jpg",
+      "width": 2048,
+      "height": 1839,
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "AutoGuidedVehicles",
+      "source_title": "File:Agv.tugger2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Agv.tugger2.jpg"
+    },
+    {
+      "id": 116,
+      "file_name": "fce3cce0162475f9_Bras_robotis_s.jpg.jpg",
+      "width": 2048,
+      "height": 1425,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Gzen92",
+      "source_title": "File:Bras robotisés.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bras_robotis%C3%A9s.jpg"
+    },
+    {
+      "id": 117,
+      "file_name": "30ed991003f5bb6a_Burgemeester_Van_Thijn_opent_computerexpositite_.jpg",
+      "width": 2048,
+      "height": 1361,
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Sjakkelien Vollebregt",
+      "source_title": "File:Burgemeester Van Thijn opent computerexpositite EXHIBIT voor jongeren burgemees, Bestanddeelnr 933-2886.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Burgemeester_Van_Thijn_opent_computerexpositite_EXHIBIT_voor_jongeren_burgemees,_Bestanddeelnr_933-2886.jpg"
+    },
+    {
+      "id": 118,
+      "file_name": "a9dab80563bd840e_DEA_835_System_front_side.jpg.jpg",
+      "width": 2048,
+      "height": 2929,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Georg Clementelli",
+      "source_title": "File:DEA 835 System front side.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DEA_835_System_front_side.jpg"
+    },
+    {
+      "id": 119,
+      "file_name": "ccaa6dbb5b7b5cbd_Electronica_Bangalore_International_Exhibition_C.jpg",
+      "width": 2048,
+      "height": 2720,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Gpkp",
+      "source_title": "File:Electronica, Bangalore International Exhibition Centre (2025) 104.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Electronica,_Bangalore_International_Exhibition_Centre_(2025)_104.jpg"
+    },
+    {
+      "id": 120,
+      "file_name": "90b1738b66029c71_End_striyel_Robot.jpg.jpg",
+      "width": 2048,
+      "height": 3072,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Ceylan Robot",
+      "source_title": "File:Endüstriyel Robot.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:End%C3%BCstriyel_Robot.jpg"
+    },
+    {
+      "id": 121,
+      "file_name": "9d0b9273f0e837a4_ExR-2_Inspection_Robot_01_.jpg.jpg",
+      "width": 2048,
+      "height": 2730,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "S.J. de Waard",
+      "source_title": "File:ExR-2 Inspection Robot (01).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ExR-2_Inspection_Robot_(01).jpg"
+    },
+    {
+      "id": 122,
+      "file_name": "273a0eb2c8fd355f_ExR-2_Inspection_Robot_02_.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "S.J. de Waard",
+      "source_title": "File:ExR-2 Inspection Robot (02).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ExR-2_Inspection_Robot_(02).jpg"
+    },
+    {
+      "id": 123,
+      "file_name": "f2ad4d784ff62623_ExR-2_Inspection_Robot_03_.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "S.J. de Waard",
+      "source_title": "File:ExR-2 Inspection Robot (03).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ExR-2_Inspection_Robot_(03).jpg"
+    },
+    {
+      "id": 124,
+      "file_name": "24a6ecb7517227f9_F_rderanlage_Heute.jpg.jpg",
+      "width": 2048,
+      "height": 1365,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "TrapoAG",
+      "source_title": "File:Förderanlage Heute.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:F%C3%B6rderanlage_Heute.jpg"
+    },
+    {
+      "id": 125,
+      "file_name": "5286974eb0ee8912_Glasabstapeln_durch_Roboter.jpg.jpg",
+      "width": 2048,
+      "height": 1365,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "TheGrenzebachGroup",
+      "source_title": "File:Glasabstapeln durch Roboter.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Glasabstapeln_durch_Roboter.jpg"
+    },
+    {
+      "id": 126,
+      "file_name": "8e26ad283b5fd16a_Ibeltinaction.jpg.jpg",
+      "width": 2048,
+      "height": 1356,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Purple Rain 1965",
+      "source_title": "File:Ibeltinaction.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ibeltinaction.jpg"
+    },
+    {
+      "id": 127,
+      "file_name": "06969724ef711dd4_Igm_Robot_20181002.jpg.jpg",
+      "width": 2048,
+      "height": 1152,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "MORON",
+      "source_title": "File:Igm Robot 20181002.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Igm_Robot_20181002.jpg"
+    },
+    {
+      "id": 128,
+      "file_name": "7d7e44eca7131667_Ilot_robotis_de_contr_le_d_tanch_it_.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "artist": "Gkisten",
+      "source_title": "File:Ilot robotisé de contrôle d'étanchéité.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ilot_robotis%C3%A9_de_contr%C3%B4le_d%27%C3%A9tanch%C3%A9it%C3%A9.jpg"
+    },
+    {
+      "id": 129,
+      "file_name": "b46d2417e4e6b524_IMAG0582.jpg.jpg",
+      "width": 2048,
+      "height": 1535,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Rajandatta",
+      "source_title": "File:IMAG0582.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:IMAG0582.jpg"
+    },
+    {
+      "id": 130,
+      "file_name": "401541705d5c9cb3_Industrial_robot_accident.png.jpg",
+      "width": 2048,
+      "height": 1324,
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "U.S. National Institute for Occupational Safety and Health",
+      "source_title": "File:Industrial robot accident.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Industrial_robot_accident.png"
+    },
+    {
+      "id": 131,
+      "file_name": "dc17acc89d9c2fff_Industry_Robot.jpg.jpg",
+      "width": 2048,
+      "height": 1480,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Junbao1234",
+      "source_title": "File:Industry Robot.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Industry_Robot.jpg"
+    },
+    {
+      "id": 132,
+      "file_name": "8dd1214b9f8f49b7_IntelliCart1.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Mukeshhrs",
+      "source_title": "File:IntelliCart1.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:IntelliCart1.jpg"
+    },
+    {
+      "id": 133,
+      "file_name": "d089896b2e9f6792_Kowey_high_speed_robot_for_plastic_thin-wall_pro.jpg",
+      "width": 2048,
+      "height": 1367,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Koweyrobortlucia",
+      "source_title": "File:Kowey high speed robot for plastic thin-wall product .jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kowey_high_speed_robot_for_plastic_thin-wall_product_.jpg"
+    },
+    {
+      "id": 134,
+      "file_name": "0423b44a8e004443_Machine_injection_platique_Engel_4_.jpg.jpg",
+      "width": 2048,
+      "height": 3078,
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Bricetofly",
+      "source_title": "File:Machine injection platique Engel (4).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Machine_injection_platique_Engel_(4).jpg"
+    },
+    {
+      "id": 135,
+      "file_name": "bcc3a19346ea2c7a_Mirror_Button_Application.JPG.jpg",
+      "width": 2048,
+      "height": 2731,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "ICAPlants",
+      "source_title": "File:Mirror Button Application.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mirror_Button_Application.JPG"
+    },
+    {
+      "id": 136,
+      "file_name": "d14b5d4c7d668fca_Motoman_Industrie-Schweissroboter.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Michael KR",
+      "source_title": "File:Motoman Industrie-Schweissroboter.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Motoman_Industrie-Schweissroboter.jpg"
+    },
+    {
+      "id": 137,
+      "file_name": "c6d4046bd07a1a84_OTTO_1500_.jpg.jpg",
+      "width": 2048,
+      "height": 1365,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "M P Hennessey",
+      "source_title": "File:OTTO 1500 .jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:OTTO_1500_.jpg"
+    },
+    {
+      "id": 138,
+      "file_name": "04d3f79b631c8061_P-50iA.jpg.jpg",
+      "width": 2048,
+      "height": 1509,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "RoboGuru",
+      "source_title": "File:P-50iA.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:P-50iA.jpg"
+    },
+    {
+      "id": 139,
+      "file_name": "2fa09fc309e8bce8_Aligning_robots_69600417_.jpg.jpg",
+      "width": 2272,
+      "height": 1704,
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "artist": "Bernat Agullo from Tokyo, Japan",
+      "source_title": "File:Aligning robots (69600417).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Aligning_robots_(69600417).jpg"
+    },
+    {
+      "id": 140,
+      "file_name": "3f5bf2eb11648bd5_Centrum_Programowana_Robot_w_Przemys_owych.jpg.jpg",
+      "width": 3456,
+      "height": 2304,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "PomorskaSSE",
+      "source_title": "File:Centrum Programowana Robotów Przemysłowych.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Centrum_Programowana_Robot%C3%B3w_Przemys%C5%82owych.jpg"
+    },
+    {
+      "id": 141,
+      "file_name": "1cbbd17b773cf6ea_Delkor_Systems_Robotic_Case_Packer.jpg.jpg",
+      "width": 3840,
+      "height": 2560,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Delkorpackaging",
+      "source_title": "File:Delkor Systems Robotic Case Packer.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Delkor_Systems_Robotic_Case_Packer.jpg"
+    },
+    {
+      "id": 142,
+      "file_name": "01e97ffecdca9f49_FANUC_6-axis_welding_robots.jpg.jpg",
+      "width": 2048,
+      "height": 1536,
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "artist": "Phasmatisnox",
+      "source_title": "File:FANUC 6-axis welding robots.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FANUC_6-axis_welding_robots.jpg"
+    },
+    {
+      "id": 143,
+      "file_name": "5bf793c352314540_FANUC_INTELLIGENT_ROBOT_017.jpg.jpg",
+      "width": 3264,
+      "height": 2448,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Mixabest",
+      "source_title": "File:FANUC INTELLIGENT ROBOT 017.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FANUC_INTELLIGENT_ROBOT_017.jpg"
+    },
+    {
+      "id": 144,
+      "file_name": "40dd52c3390bbcd1_FANUC_INTELLIGENT_ROBOT_018.jpg.jpg",
+      "width": 3264,
+      "height": 2448,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Mixabest",
+      "source_title": "File:FANUC INTELLIGENT ROBOT 018.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FANUC_INTELLIGENT_ROBOT_018.jpg"
+    },
+    {
+      "id": 145,
+      "file_name": "7ae2309326db2f6a_Fanuc_LR_Mate_200iD_7L_aka_Roberta_counts_meds_a.jpg",
+      "width": 3840,
+      "height": 2743,
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "Caleb F. Butler",
+      "source_title": "File:Fanuc LR Mate 200iD 7L aka “Roberta” counts meds and fills prescriptions Luke AFB.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fanuc_LR_Mate_200iD_7L_aka_%E2%80%9CRoberta%E2%80%9D_counts_meds_and_fills_prescriptions_Luke_AFB.jpg"
+    },
+    {
+      "id": 146,
+      "file_name": "a7d8ff0d6ffab6ec_FANUC_R-2000iB_series_robot_021.jpg.jpg",
+      "width": 3264,
+      "height": 2448,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Mixabest",
+      "source_title": "File:FANUC R-2000iB series robot 021.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FANUC_R-2000iB_series_robot_021.jpg"
+    },
+    {
+      "id": 147,
+      "file_name": "c0f35ad41b499055_FANUC_R-2000iB_series_robot_023.jpg.jpg",
+      "width": 3264,
+      "height": 2448,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Mixabest",
+      "source_title": "File:FANUC R-2000iB series robot 023.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FANUC_R-2000iB_series_robot_023.jpg"
+    },
+    {
+      "id": 148,
+      "file_name": "4618067590d0c9f9_FANUC_R-2000iB_series_robot_027.jpg.jpg",
+      "width": 3264,
+      "height": 2448,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Mixabest",
+      "source_title": "File:FANUC R-2000iB series robot 027.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FANUC_R-2000iB_series_robot_027.jpg"
+    },
+    {
+      "id": 149,
+      "file_name": "82e1b78660f67e22_FANUC_R-2000iB_series_robot_038.jpg.jpg",
+      "width": 3264,
+      "height": 2448,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Mixabest",
+      "source_title": "File:FANUC R-2000iB series robot 038.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FANUC_R-2000iB_series_robot_038.jpg"
+    },
+    {
+      "id": 150,
+      "file_name": "012aa736b6e27b3c_FANUC_R-2000iB_series_robot_042.jpg.jpg",
+      "width": 3264,
+      "height": 2448,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Mixabest",
+      "source_title": "File:FANUC R-2000iB series robot 042.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FANUC_R-2000iB_series_robot_042.jpg"
+    },
+    {
+      "id": 151,
+      "file_name": "6acbf17fc01a31e1_Automatische_Gep_ckverladung.tif.jpg",
+      "width": 1920,
+      "height": 1475,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "TheGrenzebachGroup",
+      "source_title": "File:Automatische Gepäckverladung.tif",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Automatische_Gep%C3%A4ckverladung.tif"
+    },
+    {
+      "id": 152,
+      "file_name": "5cfcb3ba39e405b4_Comau_robotics.jpg.jpg",
+      "width": 3264,
+      "height": 2448,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "S211897polito",
+      "source_title": "File:Comau robotics.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Comau_robotics.jpg"
+    },
+    {
+      "id": 153,
+      "file_name": "ec4d42a0e4d2f7c8_Ifc-composite2.jpg.jpg",
+      "width": 2471,
+      "height": 1535,
+      "license": "CC BY-SA 3.0 de",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+      "artist": "Peter Sierigk",
+      "source_title": "File:Ifc-composite2.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ifc-composite2.jpg"
+    },
+    {
+      "id": 154,
+      "file_name": "15b0c6c6edbd9f75_Paris_Motor_Show_2018_Paris_1Y7A1752_.jpg.jpg",
+      "width": 3840,
+      "height": 2560,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Matti Blume",
+      "source_title": "File:Paris Motor Show 2018, Paris (1Y7A1752).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Paris_Motor_Show_2018,_Paris_(1Y7A1752).jpg"
+    },
+    {
+      "id": 155,
+      "file_name": "8c8f1653fd082745_Pi4_workerbot.png.jpg",
+      "width": 900,
+      "height": 972,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Pi4 robotics",
+      "source_title": "File:Pi4 workerbot.png",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pi4_workerbot.png"
+    },
+    {
+      "id": 156,
+      "file_name": "aa4def5779bb893a_Pokaz_pracy_automatycznej_linii_.jpg.jpg",
+      "width": 3840,
+      "height": 2563,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Artur.Lowi",
+      "source_title": "File:Pokaz pracy automatycznej linii .jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pokaz_pracy_automatycznej_linii_.jpg"
+    },
+    {
+      "id": 157,
+      "file_name": "ea334aba4f0e3a4a_Pokrowiec_ochronny_na_robocie_odlewniczym.jpg.jpg",
+      "width": 3072,
+      "height": 4096,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Evo lublin",
+      "source_title": "File:Pokrowiec ochronny na robocie odlewniczym.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pokrowiec_ochronny_na_robocie_odlewniczym.jpg"
+    },
+    {
+      "id": 158,
+      "file_name": "a7bd7cbf7f4308fd_PRAGMA_A3000.jpg.jpg",
+      "width": 1063,
+      "height": 766,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Georg Clementelli",
+      "source_title": "File:PRAGMA A3000.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:PRAGMA_A3000.jpg"
+    },
+    {
+      "id": 159,
+      "file_name": "7619a26c2ceb3256_Revolocity_DNA_sequencer.jpg.jpg",
+      "width": 3840,
+      "height": 2880,
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "artist": "Scotted400",
+      "source_title": "File:Revolocity DNA sequencer.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Revolocity_DNA_sequencer.jpg"
+    },
+    {
+      "id": 160,
+      "file_name": "d4747ab98ad3377d_Robot_Neum_tico.jpg.jpg",
+      "width": 3840,
+      "height": 2161,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "Biensito",
+      "source_title": "File:Robot Neumático.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Robot_Neum%C3%A1tico.jpg"
+    },
+    {
+      "id": 161,
+      "file_name": "a0e430449bcd14a4_Robot_ROXANE.jpg.jpg",
+      "width": 2980,
+      "height": 3172,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "IPRA France",
+      "source_title": "File:Robot ROXANE.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Robot_ROXANE.jpg"
+    },
+    {
+      "id": 162,
+      "file_name": "756a83f4996dbabc_Robots_empaquetado_automatico.jpg.jpg",
+      "width": 1417,
+      "height": 976,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Tecnowey",
+      "source_title": "File:Robots empaquetado automatico.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Robots_empaquetado_automatico.jpg"
+    },
+    {
+      "id": 163,
+      "file_name": "d5ce38490f4689de_Robotworld_linear_motor.agr.jpg.jpg",
+      "width": 2103,
+      "height": 1985,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "ArnoldReinhold",
+      "source_title": "File:Robotworld linear motor.agr.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Robotworld_linear_motor.agr.jpg"
+    },
+    {
+      "id": 164,
+      "file_name": "021e4c3390a76e6f_ROMO_FerRobotics_Technisches_Museum_Wien_Februar.jpg",
+      "width": 3264,
+      "height": 2448,
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Projekt ANA",
+      "source_title": "File:ROMO FerRobotics Technisches Museum Wien Februar 2013 File1.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:ROMO_FerRobotics_Technisches_Museum_Wien_Februar_2013_File1.JPG"
+    },
+    {
+      "id": 165,
+      "file_name": "70254a13f5dc37ff_Taller_Nodosafer.JPG.jpg",
+      "width": 3504,
+      "height": 2336,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "Nodosa",
+      "source_title": "File:Taller Nodosafer.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taller_Nodosafer.JPG"
+    },
+    {
+      "id": 166,
+      "file_name": "499b45ac57d91552_Tech_fest_crane_Dnipro_Ukraine_14.09.19.jpg.jpg",
+      "width": 3754,
+      "height": 3456,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "VKras",
+      "source_title": "File:Tech fest crane; Dnipro, Ukraine; 14.09.19.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tech_fest_crane;_Dnipro,_Ukraine;_14.09.19.jpg"
+    },
+    {
+      "id": 167,
+      "file_name": "f09b10b9730957e9_Technobeurs_82_in_Utrechtse_Jaarbeurs._Een_indus.jpg",
+      "width": 3682,
+      "height": 2442,
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "artist": "Rob Bogaerts / Anefo",
+      "source_title": "File:Technobeurs 82 in Utrechtse Jaarbeurs. Een industriele robot op de beurs die doz, Bestanddeelnr 932-0570.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Technobeurs_82_in_Utrechtse_Jaarbeurs._Een_industriele_robot_op_de_beurs_die_doz,_Bestanddeelnr_932-0570.jpg"
+    },
+    {
+      "id": 168,
+      "file_name": "ced4ae814bed58f8_Tyres_Lubrication.JPG.jpg",
+      "width": 3264,
+      "height": 2448,
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "artist": "ICAPlants",
+      "source_title": "File:Tyres Lubrication.JPG",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tyres_Lubrication.JPG"
+    },
+    {
+      "id": 169,
+      "file_name": "1c2a430d2df60e8d_U.S._Department_of_Energy_-_Science_-_337_016_00.jpg",
+      "width": 2463,
+      "height": 3200,
+      "license": "Public domain",
+      "license_url": "",
+      "artist": "U.S. Department of Energy from United States",
+      "source_title": "File:U.S. Department of Energy - Science - 337 016 005 (10190812975).jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:U.S._Department_of_Energy_-_Science_-_337_016_005_(10190812975).jpg"
+    },
+    {
+      "id": 170,
+      "file_name": "10815d79bf481050_Vector3DHD_autonomous_mobile_robot_and_EnZone_wi.jpg",
+      "width": 2220,
+      "height": 1480,
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "artist": "PattyK33",
+      "source_title": "File:Vector3DHD autonomous mobile robot and EnZone wireless charging.jpg",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vector3DHD_autonomous_mobile_robot_and_EnZone_wireless_charging.jpg"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 1,
+      "bbox": [
+        630.39,
+        87.82,
+        3020.67,
+        1901.18
+      ],
+      "area": 5742847.73,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4845,
+      "label": "robotic arm"
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 1,
+      "bbox": [
+        348.49,
+        176.76,
+        3238.77,
+        2397.62
+      ],
+      "area": 7765333.73,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.7514,
+      "label": "robotic arm"
+    },
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        283.52,
+        154.04,
+        1125.65,
+        2394.81
+      ],
+      "area": 2695730.5,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.839,
+      "label": "robotic arm"
+    },
+    {
+      "id": 4,
+      "image_id": 4,
+      "category_id": 1,
+      "bbox": [
+        174.54,
+        203.55,
+        2148.44,
+        2489.71
+      ],
+      "area": 5348993.55,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.6696,
+      "label": "robotic arm"
+    },
+    {
+      "id": 5,
+      "image_id": 5,
+      "category_id": 1,
+      "bbox": [
+        344.15,
+        746.5,
+        2118.9,
+        2613.39
+      ],
+      "area": 5537502.86,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.6741,
+      "label": "robotic arm"
+    },
+    {
+      "id": 6,
+      "image_id": 6,
+      "category_id": 1,
+      "bbox": [
+        559.97,
+        393.92,
+        2172.36,
+        2161.72
+      ],
+      "area": 4696046.0,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.6691,
+      "label": "robotic arm"
+    },
+    {
+      "id": 7,
+      "image_id": 7,
+      "category_id": 1,
+      "bbox": [
+        648.79,
+        596.65,
+        2020.7,
+        2392.31
+      ],
+      "area": 4834129.29,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.7115,
+      "label": "robotic arm"
+    },
+    {
+      "id": 8,
+      "image_id": 8,
+      "category_id": 1,
+      "bbox": [
+        2.84,
+        379.8,
+        972.13,
+        1019.59
+      ],
+      "area": 991170.71,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.406,
+      "label": "robotic arm"
+    },
+    {
+      "id": 9,
+      "image_id": 9,
+      "category_id": 1,
+      "bbox": [
+        332.16,
+        110.77,
+        836.74,
+        1754.44
+      ],
+      "area": 1468012.62,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.7226,
+      "label": "robotic arm"
+    },
+    {
+      "id": 10,
+      "image_id": 10,
+      "category_id": 1,
+      "bbox": [
+        16.14,
+        96.12,
+        1058.8,
+        936.52
+      ],
+      "area": 991588.09,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.6807,
+      "label": "robotic arm"
+    },
+    {
+      "id": 11,
+      "image_id": 11,
+      "category_id": 1,
+      "bbox": [
+        45.22,
+        312.79,
+        1498.04,
+        3137.64
+      ],
+      "area": 4700308.46,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.7247,
+      "label": "robotic arm"
+    },
+    {
+      "id": 12,
+      "image_id": 12,
+      "category_id": 1,
+      "bbox": [
+        174.78,
+        1117.55,
+        3355.38,
+        912.19
+      ],
+      "area": 3060760.05,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.6799,
+      "label": "robotic arm"
+    },
+    {
+      "id": 13,
+      "image_id": 13,
+      "category_id": 1,
+      "bbox": [
+        890.71,
+        934.41,
+        1494.46,
+        1858.41
+      ],
+      "area": 2777312.03,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.9047,
+      "label": "robotic arm"
+    },
+    {
+      "id": 14,
+      "image_id": 14,
+      "category_id": 1,
+      "bbox": [
+        244.75,
+        533.69,
+        2056.67,
+        2484.68
+      ],
+      "area": 5110157.62,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.7232,
+      "label": "robotic arm"
+    },
+    {
+      "id": 15,
+      "image_id": 15,
+      "category_id": 1,
+      "bbox": [
+        933.85,
+        1156.67,
+        702.56,
+        949.27
+      ],
+      "area": 666920.53,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3523,
+      "label": "robotic arm"
+    },
+    {
+      "id": 16,
+      "image_id": 15,
+      "category_id": 1,
+      "bbox": [
+        299.61,
+        1157.71,
+        1311.42,
+        2093.4
+      ],
+      "area": 2745312.49,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3474,
+      "label": "robotic arm"
+    },
+    {
+      "id": 17,
+      "image_id": 15,
+      "category_id": 1,
+      "bbox": [
+        299.02,
+        759.27,
+        2536.91,
+        2494.23
+      ],
+      "area": 6327634.81,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2928,
+      "label": "robotic arm"
+    },
+    {
+      "id": 18,
+      "image_id": 15,
+      "category_id": 1,
+      "bbox": [
+        1827.61,
+        777.65,
+        1009.6,
+        2247.34
+      ],
+      "area": 2268918.08,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2664,
+      "label": "robotic arm"
+    },
+    {
+      "id": 19,
+      "image_id": 15,
+      "category_id": 1,
+      "bbox": [
+        1423.57,
+        759.87,
+        740.11,
+        2463.52
+      ],
+      "area": 1823274.44,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2548,
+      "label": "robotic arm"
+    },
+    {
+      "id": 20,
+      "image_id": 15,
+      "category_id": 1,
+      "bbox": [
+        1815.99,
+        781.94,
+        596.95,
+        1047.61
+      ],
+      "area": 625368.86,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2539,
+      "label": "arm"
+    },
+    {
+      "id": 21,
+      "image_id": 16,
+      "category_id": 1,
+      "bbox": [
+        1075.95,
+        205.96,
+        964.77,
+        1661.05
+      ],
+      "area": 1602531.62,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3111,
+      "label": "robotic arm"
+    },
+    {
+      "id": 22,
+      "image_id": 17,
+      "category_id": 1,
+      "bbox": [
+        835.97,
+        555.25,
+        363.09,
+        628.81
+      ],
+      "area": 228317.96,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4553,
+      "label": "robotic arm"
+    },
+    {
+      "id": 23,
+      "image_id": 18,
+      "category_id": 1,
+      "bbox": [
+        403.61,
+        1.42,
+        1633.59,
+        2152.44
+      ],
+      "area": 3516206.3,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.658,
+      "label": "robotic arm"
+    },
+    {
+      "id": 24,
+      "image_id": 19,
+      "category_id": 1,
+      "bbox": [
+        140.41,
+        0.89,
+        1277.64,
+        2401.57
+      ],
+      "area": 3068349.12,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3447,
+      "label": "robotic arm"
+    },
+    {
+      "id": 25,
+      "image_id": 20,
+      "category_id": 1,
+      "bbox": [
+        478.79,
+        764.96,
+        602.6,
+        593.69
+      ],
+      "area": 357752.78,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3784,
+      "label": "robotic arm"
+    },
+    {
+      "id": 26,
+      "image_id": 20,
+      "category_id": 1,
+      "bbox": [
+        1.19,
+        963.02,
+        443.87,
+        396.38
+      ],
+      "area": 175941.66,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3071,
+      "label": "robotic arm"
+    },
+    {
+      "id": 27,
+      "image_id": 20,
+      "category_id": 1,
+      "bbox": [
+        8.17,
+        513.03,
+        1378.39,
+        837.88
+      ],
+      "area": 1154916.31,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3021,
+      "label": "robotic arm"
+    },
+    {
+      "id": 28,
+      "image_id": 21,
+      "category_id": 1,
+      "bbox": [
+        605.04,
+        199.94,
+        1051.69,
+        1611.2
+      ],
+      "area": 1694488.18,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5821,
+      "label": "robotic arm"
+    },
+    {
+      "id": 29,
+      "image_id": 22,
+      "category_id": 1,
+      "bbox": [
+        591.26,
+        1778.29,
+        706.24,
+        942.42
+      ],
+      "area": 665578.58,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3635,
+      "label": "robotic arm"
+    },
+    {
+      "id": 30,
+      "image_id": 22,
+      "category_id": 1,
+      "bbox": [
+        1383.43,
+        2503.76,
+        383.58,
+        427.98
+      ],
+      "area": 164165.38,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3081,
+      "label": "robotic arm"
+    },
+    {
+      "id": 31,
+      "image_id": 23,
+      "category_id": 1,
+      "bbox": [
+        429.0,
+        493.35,
+        1200.99,
+        1449.98
+      ],
+      "area": 1741409.62,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.7327,
+      "label": "robotic arm"
+    },
+    {
+      "id": 32,
+      "image_id": 24,
+      "category_id": 1,
+      "bbox": [
+        475.56,
+        143.87,
+        1051.69,
+        2399.78
+      ],
+      "area": 2523819.56,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.6626,
+      "label": "robotic arm"
+    },
+    {
+      "id": 33,
+      "image_id": 25,
+      "category_id": 1,
+      "bbox": [
+        446.58,
+        294.39,
+        995.17,
+        2132.07
+      ],
+      "area": 2121764.91,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.8594,
+      "label": "robotic arm"
+    },
+    {
+      "id": 34,
+      "image_id": 26,
+      "category_id": 1,
+      "bbox": [
+        453.14,
+        382.35,
+        1186.18,
+        1905.88
+      ],
+      "area": 2260717.37,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.8358,
+      "label": "robotic arm"
+    },
+    {
+      "id": 35,
+      "image_id": 27,
+      "category_id": 1,
+      "bbox": [
+        729.37,
+        358.94,
+        1310.21,
+        1946.52
+      ],
+      "area": 2550360.1,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3745,
+      "label": "robotic arm"
+    },
+    {
+      "id": 36,
+      "image_id": 27,
+      "category_id": 1,
+      "bbox": [
+        148.35,
+        578.46,
+        984.87,
+        1452.79
+      ],
+      "area": 1430808.21,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2655,
+      "label": "robotic arm"
+    },
+    {
+      "id": 37,
+      "image_id": 28,
+      "category_id": 1,
+      "bbox": [
+        489.41,
+        533.84,
+        526.35,
+        883.85
+      ],
+      "area": 465216.26,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3235,
+      "label": "robotic arm"
+    },
+    {
+      "id": 38,
+      "image_id": 28,
+      "category_id": 1,
+      "bbox": [
+        4.0,
+        420.66,
+        988.45,
+        1977.16
+      ],
+      "area": 1954319.97,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3005,
+      "label": "robotic arm"
+    },
+    {
+      "id": 39,
+      "image_id": 28,
+      "category_id": 1,
+      "bbox": [
+        7.45,
+        349.46,
+        2017.41,
+        2051.13
+      ],
+      "area": 4137974.84,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2844,
+      "label": "robotic arm"
+    },
+    {
+      "id": 40,
+      "image_id": 28,
+      "category_id": 1,
+      "bbox": [
+        993.2,
+        333.23,
+        303.33,
+        1030.85
+      ],
+      "area": 312689.27,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2673,
+      "label": "robotic arm"
+    },
+    {
+      "id": 41,
+      "image_id": 29,
+      "category_id": 1,
+      "bbox": [
+        1053.44,
+        633.52,
+        858.33,
+        264.12
+      ],
+      "area": 226700.01,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3589,
+      "label": "robotic arm"
+    },
+    {
+      "id": 42,
+      "image_id": 29,
+      "category_id": 1,
+      "bbox": [
+        946.94,
+        147.24,
+        1026.75,
+        747.88
+      ],
+      "area": 767892.42,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3006,
+      "label": "robotic arm"
+    },
+    {
+      "id": 43,
+      "image_id": 30,
+      "category_id": 1,
+      "bbox": [
+        280.81,
+        17.2,
+        1356.57,
+        1335.13
+      ],
+      "area": 1811187.6,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4238,
+      "label": "robotic arm"
+    },
+    {
+      "id": 44,
+      "image_id": 30,
+      "category_id": 1,
+      "bbox": [
+        301.3,
+        18.7,
+        1134.0,
+        715.81
+      ],
+      "area": 811723.57,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3578,
+      "label": "robotic arm"
+    },
+    {
+      "id": 45,
+      "image_id": 31,
+      "category_id": 1,
+      "bbox": [
+        1490.01,
+        828.04,
+        177.13,
+        158.29
+      ],
+      "area": 28037.88,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2747,
+      "label": "robotic arm"
+    },
+    {
+      "id": 46,
+      "image_id": 31,
+      "category_id": 1,
+      "bbox": [
+        130.97,
+        304.23,
+        1248.88,
+        764.34
+      ],
+      "area": 954563.24,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2666,
+      "label": "robotic arm"
+    },
+    {
+      "id": 47,
+      "image_id": 32,
+      "category_id": 1,
+      "bbox": [
+        899.06,
+        2.5,
+        96.34,
+        1170.09
+      ],
+      "area": 112726.0,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3616,
+      "label": "robotic arm"
+    },
+    {
+      "id": 48,
+      "image_id": 33,
+      "category_id": 1,
+      "bbox": [
+        995.56,
+        685.94,
+        113.95,
+        112.6
+      ],
+      "area": 12830.83,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3062,
+      "label": "robotic arm"
+    },
+    {
+      "id": 49,
+      "image_id": 33,
+      "category_id": 1,
+      "bbox": [
+        524.81,
+        696.04,
+        737.94,
+        483.05
+      ],
+      "area": 356458.67,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2574,
+      "label": "robotic arm"
+    },
+    {
+      "id": 50,
+      "image_id": 34,
+      "category_id": 1,
+      "bbox": [
+        538.1,
+        189.58,
+        929.04,
+        1329.42
+      ],
+      "area": 1235094.01,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3915,
+      "label": "robotic arm"
+    },
+    {
+      "id": 51,
+      "image_id": 35,
+      "category_id": 1,
+      "bbox": [
+        327.21,
+        298.6,
+        1104.63,
+        2493.98
+      ],
+      "area": 2754939.6,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3287,
+      "label": "robotic arm"
+    },
+    {
+      "id": 52,
+      "image_id": 35,
+      "category_id": 1,
+      "bbox": [
+        1703.02,
+        1883.09,
+        338.04,
+        482.68
+      ],
+      "area": 163164.92,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2809,
+      "label": "robotic arm"
+    },
+    {
+      "id": 53,
+      "image_id": 35,
+      "category_id": 1,
+      "bbox": [
+        318.91,
+        1504.45,
+        303.83,
+        674.87
+      ],
+      "area": 205046.23,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2766,
+      "label": "robotic arm"
+    },
+    {
+      "id": 54,
+      "image_id": 36,
+      "category_id": 1,
+      "bbox": [
+        252.66,
+        514.28,
+        158.63,
+        305.71
+      ],
+      "area": 48495.75,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3102,
+      "label": "robotic arm"
+    },
+    {
+      "id": 55,
+      "image_id": 36,
+      "category_id": 1,
+      "bbox": [
+        1355.45,
+        130.61,
+        103.19,
+        542.83
+      ],
+      "area": 56013.75,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2583,
+      "label": "robotic arm"
+    },
+    {
+      "id": 56,
+      "image_id": 37,
+      "category_id": 1,
+      "bbox": [
+        215.12,
+        2.01,
+        1627.6,
+        1303.73
+      ],
+      "area": 2121951.6,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4946,
+      "label": "robotic arm"
+    },
+    {
+      "id": 57,
+      "image_id": 37,
+      "category_id": 1,
+      "bbox": [
+        859.68,
+        324.51,
+        978.26,
+        971.99
+      ],
+      "area": 950856.46,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2661,
+      "label": "robotic arm"
+    },
+    {
+      "id": 58,
+      "image_id": 38,
+      "category_id": 1,
+      "bbox": [
+        229.76,
+        895.91,
+        1440.79,
+        1824.39
+      ],
+      "area": 2628560.99,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4161,
+      "label": "robotic arm"
+    },
+    {
+      "id": 59,
+      "image_id": 39,
+      "category_id": 1,
+      "bbox": [
+        666.86,
+        93.88,
+        638.02,
+        897.31
+      ],
+      "area": 572502.55,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3301,
+      "label": "robotic arm"
+    },
+    {
+      "id": 60,
+      "image_id": 40,
+      "category_id": 1,
+      "bbox": [
+        661.89,
+        99.22,
+        703.7,
+        834.45
+      ],
+      "area": 587202.17,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.7467,
+      "label": "robotic arm"
+    },
+    {
+      "id": 61,
+      "image_id": 41,
+      "category_id": 1,
+      "bbox": [
+        541.21,
+        201.63,
+        1185.36,
+        940.41
+      ],
+      "area": 1114726.85,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3753,
+      "label": "robotic arm"
+    },
+    {
+      "id": 62,
+      "image_id": 41,
+      "category_id": 1,
+      "bbox": [
+        1143.04,
+        204.62,
+        582.68,
+        593.16
+      ],
+      "area": 345622.72,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2699,
+      "label": "robotic arm"
+    },
+    {
+      "id": 63,
+      "image_id": 43,
+      "category_id": 1,
+      "bbox": [
+        643.58,
+        183.94,
+        922.08,
+        970.9
+      ],
+      "area": 895249.7,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.7499,
+      "label": "robotic arm"
+    },
+    {
+      "id": 64,
+      "image_id": 44,
+      "category_id": 1,
+      "bbox": [
+        2.7,
+        2.59,
+        1369.45,
+        1350.31
+      ],
+      "area": 1849180.38,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.6391,
+      "label": "robotic arm"
+    },
+    {
+      "id": 65,
+      "image_id": 44,
+      "category_id": 1,
+      "bbox": [
+        1383.09,
+        333.0,
+        350.39,
+        546.76
+      ],
+      "area": 191579.84,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4015,
+      "label": "robotic arm"
+    },
+    {
+      "id": 66,
+      "image_id": 45,
+      "category_id": 1,
+      "bbox": [
+        786.8,
+        268.71,
+        467.39,
+        404.01
+      ],
+      "area": 188830.79,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5079,
+      "label": "robotic arm"
+    },
+    {
+      "id": 67,
+      "image_id": 46,
+      "category_id": 1,
+      "bbox": [
+        679.69,
+        760.59,
+        273.75,
+        218.49
+      ],
+      "area": 59812.56,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3012,
+      "label": "robotic arm"
+    },
+    {
+      "id": 68,
+      "image_id": 46,
+      "category_id": 1,
+      "bbox": [
+        246.24,
+        734.34,
+        1171.56,
+        623.19
+      ],
+      "area": 730108.45,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2582,
+      "label": "robotic"
+    },
+    {
+      "id": 69,
+      "image_id": 46,
+      "category_id": 1,
+      "bbox": [
+        246.68,
+        788.06,
+        326.22,
+        573.14
+      ],
+      "area": 186968.32,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2544,
+      "label": "robotic arm"
+    },
+    {
+      "id": 70,
+      "image_id": 47,
+      "category_id": 1,
+      "bbox": [
+        444.83,
+        192.94,
+        1474.7,
+        2334.04
+      ],
+      "area": 3442001.49,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5655,
+      "label": "robotic arm"
+    },
+    {
+      "id": 71,
+      "image_id": 48,
+      "category_id": 1,
+      "bbox": [
+        933.06,
+        476.4,
+        82.69,
+        402.62
+      ],
+      "area": 33290.67,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4533,
+      "label": "robotic arm"
+    },
+    {
+      "id": 72,
+      "image_id": 49,
+      "category_id": 1,
+      "bbox": [
+        410.73,
+        715.9,
+        1046.67,
+        1631.07
+      ],
+      "area": 1707184.8,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.6651,
+      "label": "robotic arm"
+    },
+    {
+      "id": 73,
+      "image_id": 50,
+      "category_id": 1,
+      "bbox": [
+        156.98,
+        270.72,
+        561.15,
+        739.51
+      ],
+      "area": 414974.24,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4962,
+      "label": "robotic arm"
+    },
+    {
+      "id": 74,
+      "image_id": 51,
+      "category_id": 1,
+      "bbox": [
+        82.31,
+        804.28,
+        1325.39,
+        1760.01
+      ],
+      "area": 2332699.15,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4048,
+      "label": "robotic arm"
+    },
+    {
+      "id": 75,
+      "image_id": 52,
+      "category_id": 1,
+      "bbox": [
+        538.66,
+        286.03,
+        1174.92,
+        934.53
+      ],
+      "area": 1097996.0,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3857,
+      "label": "robotic arm"
+    },
+    {
+      "id": 76,
+      "image_id": 52,
+      "category_id": 1,
+      "bbox": [
+        539.54,
+        502.78,
+        508.27,
+        720.76
+      ],
+      "area": 366342.23,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3292,
+      "label": "robotic arm"
+    },
+    {
+      "id": 77,
+      "image_id": 53,
+      "category_id": 1,
+      "bbox": [
+        544.8,
+        337.74,
+        579.19,
+        524.2
+      ],
+      "area": 303608.26,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.7796,
+      "label": "robotic arm"
+    },
+    {
+      "id": 78,
+      "image_id": 54,
+      "category_id": 1,
+      "bbox": [
+        1509.79,
+        247.43,
+        465.57,
+        794.7
+      ],
+      "area": 369983.87,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3318,
+      "label": "robotic arm"
+    },
+    {
+      "id": 79,
+      "image_id": 54,
+      "category_id": 1,
+      "bbox": [
+        6.45,
+        271.64,
+        1249.41,
+        1115.45
+      ],
+      "area": 1393653.39,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2902,
+      "label": "robotic arm"
+    },
+    {
+      "id": 80,
+      "image_id": 55,
+      "category_id": 1,
+      "bbox": [
+        376.43,
+        1006.12,
+        205.49,
+        458.39
+      ],
+      "area": 94195.14,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2587,
+      "label": "robotic arm"
+    },
+    {
+      "id": 81,
+      "image_id": 56,
+      "category_id": 1,
+      "bbox": [
+        600.7,
+        452.11,
+        1167.24,
+        846.17
+      ],
+      "area": 987688.41,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4293,
+      "label": "robotic arm"
+    },
+    {
+      "id": 82,
+      "image_id": 56,
+      "category_id": 1,
+      "bbox": [
+        607.67,
+        474.0,
+        388.81,
+        598.53
+      ],
+      "area": 232712.88,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2915,
+      "label": "robotic arm"
+    },
+    {
+      "id": 83,
+      "image_id": 57,
+      "category_id": 1,
+      "bbox": [
+        309.37,
+        340.34,
+        156.29,
+        676.48
+      ],
+      "area": 105729.67,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.25,
+      "label": "arm"
+    },
+    {
+      "id": 84,
+      "image_id": 58,
+      "category_id": 1,
+      "bbox": [
+        142.32,
+        1170.31,
+        1840.52,
+        1368.45
+      ],
+      "area": 2518663.83,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3205,
+      "label": "robotic arm"
+    },
+    {
+      "id": 85,
+      "image_id": 59,
+      "category_id": 1,
+      "bbox": [
+        1023.91,
+        1168.22,
+        165.01,
+        439.05
+      ],
+      "area": 72448.48,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4009,
+      "label": "robotic arm"
+    },
+    {
+      "id": 86,
+      "image_id": 59,
+      "category_id": 1,
+      "bbox": [
+        766.94,
+        1161.71,
+        601.4,
+        1203.31
+      ],
+      "area": 723666.88,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2704,
+      "label": "robotic arm"
+    },
+    {
+      "id": 87,
+      "image_id": 60,
+      "category_id": 1,
+      "bbox": [
+        944.09,
+        29.05,
+        168.56,
+        320.09
+      ],
+      "area": 53954.17,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.353,
+      "label": "robotic arm"
+    },
+    {
+      "id": 88,
+      "image_id": 60,
+      "category_id": 1,
+      "bbox": [
+        55.62,
+        354.19,
+        1914.31,
+        948.09
+      ],
+      "area": 1814932.19,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3457,
+      "label": "robotic arm"
+    },
+    {
+      "id": 89,
+      "image_id": 62,
+      "category_id": 1,
+      "bbox": [
+        22.4,
+        473.57,
+        1120.48,
+        2193.12
+      ],
+      "area": 2457353.69,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.645,
+      "label": "robotic arm"
+    },
+    {
+      "id": 90,
+      "image_id": 63,
+      "category_id": 1,
+      "bbox": [
+        1466.98,
+        476.21,
+        578.46,
+        386.93
+      ],
+      "area": 223825.51,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5151,
+      "label": "robotic arm"
+    },
+    {
+      "id": 91,
+      "image_id": 63,
+      "category_id": 1,
+      "bbox": [
+        448.88,
+        945.78,
+        740.18,
+        417.0
+      ],
+      "area": 308655.48,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4506,
+      "label": "robotic arm"
+    },
+    {
+      "id": 92,
+      "image_id": 64,
+      "category_id": 1,
+      "bbox": [
+        3.15,
+        128.92,
+        945.36,
+        1212.36
+      ],
+      "area": 1146116.85,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3685,
+      "label": "robotic arm"
+    },
+    {
+      "id": 93,
+      "image_id": 64,
+      "category_id": 1,
+      "bbox": [
+        1509.27,
+        320.32,
+        536.11,
+        1007.6
+      ],
+      "area": 540185.36,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3631,
+      "label": "robotic arm"
+    },
+    {
+      "id": 94,
+      "image_id": 64,
+      "category_id": 1,
+      "bbox": [
+        656.15,
+        480.51,
+        837.14,
+        877.78
+      ],
+      "area": 734824.02,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3109,
+      "label": "robotic arm"
+    },
+    {
+      "id": 95,
+      "image_id": 64,
+      "category_id": 1,
+      "bbox": [
+        1617.82,
+        316.32,
+        427.99,
+        321.68
+      ],
+      "area": 137673.28,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2502,
+      "label": "arm"
+    },
+    {
+      "id": 96,
+      "image_id": 65,
+      "category_id": 1,
+      "bbox": [
+        711.75,
+        0.0,
+        609.55,
+        1032.54
+      ],
+      "area": 629382.94,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4196,
+      "label": "robotic arm"
+    },
+    {
+      "id": 97,
+      "image_id": 66,
+      "category_id": 1,
+      "bbox": [
+        2.69,
+        354.09,
+        1589.25,
+        638.42
+      ],
+      "area": 1014603.92,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4389,
+      "label": "robotic arm"
+    },
+    {
+      "id": 98,
+      "image_id": 67,
+      "category_id": 1,
+      "bbox": [
+        412.04,
+        1.27,
+        1630.12,
+        1028.66
+      ],
+      "area": 1676836.66,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5191,
+      "label": "robotic arm"
+    },
+    {
+      "id": 99,
+      "image_id": 68,
+      "category_id": 1,
+      "bbox": [
+        1258.01,
+        4.25,
+        786.15,
+        1352.19
+      ],
+      "area": 1063024.49,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.8042,
+      "label": "robotic arm"
+    },
+    {
+      "id": 100,
+      "image_id": 69,
+      "category_id": 1,
+      "bbox": [
+        6.22,
+        4.88,
+        1645.69,
+        1405.4
+      ],
+      "area": 2312864.23,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5571,
+      "label": "robotic arm"
+    },
+    {
+      "id": 101,
+      "image_id": 70,
+      "category_id": 1,
+      "bbox": [
+        927.78,
+        6.54,
+        703.02,
+        1003.84
+      ],
+      "area": 705723.82,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.412,
+      "label": "robotic arm"
+    },
+    {
+      "id": 102,
+      "image_id": 70,
+      "category_id": 1,
+      "bbox": [
+        521.33,
+        109.32,
+        388.14,
+        828.72
+      ],
+      "area": 321658.91,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3322,
+      "label": "robotic arm"
+    },
+    {
+      "id": 103,
+      "image_id": 71,
+      "category_id": 1,
+      "bbox": [
+        2.88,
+        13.84,
+        1995.4,
+        2627.39
+      ],
+      "area": 5242680.72,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5141,
+      "label": "robotic arm"
+    },
+    {
+      "id": 104,
+      "image_id": 71,
+      "category_id": 1,
+      "bbox": [
+        1.12,
+        1990.55,
+        928.42,
+        644.15
+      ],
+      "area": 598043.07,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3031,
+      "label": "robotic arm"
+    },
+    {
+      "id": 105,
+      "image_id": 71,
+      "category_id": 1,
+      "bbox": [
+        2.77,
+        1174.97,
+        930.38,
+        1461.93
+      ],
+      "area": 1360149.23,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2634,
+      "label": "robotic arm"
+    },
+    {
+      "id": 106,
+      "image_id": 72,
+      "category_id": 1,
+      "bbox": [
+        334.45,
+        290.97,
+        1356.97,
+        756.16
+      ],
+      "area": 1026090.31,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4373,
+      "label": "robotic arm"
+    },
+    {
+      "id": 107,
+      "image_id": 72,
+      "category_id": 1,
+      "bbox": [
+        940.79,
+        754.72,
+        139.64,
+        187.07
+      ],
+      "area": 26122.17,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4058,
+      "label": "robotic arm"
+    },
+    {
+      "id": 108,
+      "image_id": 72,
+      "category_id": 1,
+      "bbox": [
+        27.23,
+        21.86,
+        1990.69,
+        1198.13
+      ],
+      "area": 2385102.64,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.343,
+      "label": "robotic arm"
+    },
+    {
+      "id": 109,
+      "image_id": 73,
+      "category_id": 1,
+      "bbox": [
+        768.63,
+        391.75,
+        1106.87,
+        834.54
+      ],
+      "area": 923720.78,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.465,
+      "label": "robotic arm"
+    },
+    {
+      "id": 110,
+      "image_id": 74,
+      "category_id": 1,
+      "bbox": [
+        306.76,
+        729.54,
+        52.74,
+        147.84
+      ],
+      "area": 7797.09,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3606,
+      "label": "robotic arm"
+    },
+    {
+      "id": 111,
+      "image_id": 74,
+      "category_id": 1,
+      "bbox": [
+        141.26,
+        510.38,
+        64.15,
+        304.34
+      ],
+      "area": 19521.89,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3327,
+      "label": "robotic arm"
+    },
+    {
+      "id": 112,
+      "image_id": 74,
+      "category_id": 1,
+      "bbox": [
+        125.1,
+        508.62,
+        81.47,
+        682.04
+      ],
+      "area": 55563.39,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3047,
+      "label": "robotic arm"
+    },
+    {
+      "id": 113,
+      "image_id": 75,
+      "category_id": 1,
+      "bbox": [
+        353.24,
+        3393.44,
+        227.07,
+        241.78
+      ],
+      "area": 54901.16,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3125,
+      "label": "robotic arm"
+    },
+    {
+      "id": 114,
+      "image_id": 75,
+      "category_id": 1,
+      "bbox": [
+        697.65,
+        315.55,
+        853.75,
+        696.28
+      ],
+      "area": 594446.63,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2784,
+      "label": "robotic arm"
+    },
+    {
+      "id": 115,
+      "image_id": 76,
+      "category_id": 1,
+      "bbox": [
+        6.3,
+        4.88,
+        2035.17,
+        1353.07
+      ],
+      "area": 2753738.04,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3972,
+      "label": "robotic arm"
+    },
+    {
+      "id": 116,
+      "image_id": 76,
+      "category_id": 1,
+      "bbox": [
+        386.1,
+        223.31,
+        1045.82,
+        1133.77
+      ],
+      "area": 1185728.49,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3674,
+      "label": "robotic arm"
+    },
+    {
+      "id": 117,
+      "image_id": 77,
+      "category_id": 1,
+      "bbox": [
+        894.48,
+        890.52,
+        92.82,
+        258.75
+      ],
+      "area": 24017.8,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.337,
+      "label": "robotic arm"
+    },
+    {
+      "id": 118,
+      "image_id": 78,
+      "category_id": 1,
+      "bbox": [
+        901.17,
+        411.39,
+        927.02,
+        918.22
+      ],
+      "area": 851204.49,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.466,
+      "label": "robotic arm"
+    },
+    {
+      "id": 119,
+      "image_id": 78,
+      "category_id": 1,
+      "bbox": [
+        256.2,
+        129.51,
+        610.95,
+        627.96
+      ],
+      "area": 383649.26,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4431,
+      "label": "robotic arm"
+    },
+    {
+      "id": 120,
+      "image_id": 79,
+      "category_id": 1,
+      "bbox": [
+        1050.14,
+        323.64,
+        736.31,
+        754.75
+      ],
+      "area": 555723.28,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3216,
+      "label": "robotic arm"
+    },
+    {
+      "id": 121,
+      "image_id": 80,
+      "category_id": 1,
+      "bbox": [
+        892.3,
+        1.18,
+        308.62,
+        651.99
+      ],
+      "area": 201214.68,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.474,
+      "label": "robotic arm"
+    },
+    {
+      "id": 122,
+      "image_id": 80,
+      "category_id": 1,
+      "bbox": [
+        83.44,
+        5.1,
+        1909.96,
+        1523.48
+      ],
+      "area": 2909790.66,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3606,
+      "label": "robotic arm"
+    },
+    {
+      "id": 123,
+      "image_id": 81,
+      "category_id": 1,
+      "bbox": [
+        872.82,
+        1.08,
+        304.89,
+        671.0
+      ],
+      "area": 204577.45,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4991,
+      "label": "robotic arm"
+    },
+    {
+      "id": 124,
+      "image_id": 81,
+      "category_id": 1,
+      "bbox": [
+        45.19,
+        5.38,
+        1971.58,
+        1523.23
+      ],
+      "area": 3003175.55,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3598,
+      "label": "robotic arm"
+    },
+    {
+      "id": 125,
+      "image_id": 82,
+      "category_id": 1,
+      "bbox": [
+        13.54,
+        77.97,
+        2024.26,
+        1663.34
+      ],
+      "area": 3367022.42,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4553,
+      "label": "robotic arm"
+    },
+    {
+      "id": 126,
+      "image_id": 82,
+      "category_id": 1,
+      "bbox": [
+        1236.55,
+        1335.15,
+        340.48,
+        350.63
+      ],
+      "area": 119383.26,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3684,
+      "label": "robotic arm"
+    },
+    {
+      "id": 127,
+      "image_id": 83,
+      "category_id": 1,
+      "bbox": [
+        64.8,
+        102.8,
+        1976.48,
+        1765.47
+      ],
+      "area": 3489429.46,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4299,
+      "label": "robotic arm"
+    },
+    {
+      "id": 128,
+      "image_id": 83,
+      "category_id": 1,
+      "bbox": [
+        183.61,
+        259.83,
+        164.96,
+        1072.51
+      ],
+      "area": 176921.58,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2774,
+      "label": "robotic arm"
+    },
+    {
+      "id": 129,
+      "image_id": 84,
+      "category_id": 1,
+      "bbox": [
+        3.65,
+        103.69,
+        1091.98,
+        1605.41
+      ],
+      "area": 1753072.52,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3651,
+      "label": "robotic arm"
+    },
+    {
+      "id": 130,
+      "image_id": 84,
+      "category_id": 1,
+      "bbox": [
+        998.34,
+        320.23,
+        1045.05,
+        1389.49
+      ],
+      "area": 1452082.88,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2925,
+      "label": "robotic arm"
+    },
+    {
+      "id": 131,
+      "image_id": 85,
+      "category_id": 1,
+      "bbox": [
+        4.54,
+        170.62,
+        1968.05,
+        3916.1
+      ],
+      "area": 7707067.05,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4535,
+      "label": "robotic arm"
+    },
+    {
+      "id": 132,
+      "image_id": 86,
+      "category_id": 1,
+      "bbox": [
+        3.63,
+        6.31,
+        743.75,
+        786.42
+      ],
+      "area": 584904.81,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.269,
+      "label": "robotic arm"
+    },
+    {
+      "id": 133,
+      "image_id": 86,
+      "category_id": 1,
+      "bbox": [
+        4.61,
+        18.82,
+        2037.06,
+        2979.38
+      ],
+      "area": 6069163.89,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2513,
+      "label": "arm"
+    },
+    {
+      "id": 134,
+      "image_id": 87,
+      "category_id": 1,
+      "bbox": [
+        652.87,
+        483.18,
+        1040.23,
+        1051.84
+      ],
+      "area": 1094155.3,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4197,
+      "label": "robotic arm"
+    },
+    {
+      "id": 135,
+      "image_id": 87,
+      "category_id": 1,
+      "bbox": [
+        5.75,
+        2.09,
+        2035.95,
+        1788.6
+      ],
+      "area": 3641499.26,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.303,
+      "label": "robotic arm"
+    },
+    {
+      "id": 136,
+      "image_id": 88,
+      "category_id": 1,
+      "bbox": [
+        1799.55,
+        2283.59,
+        118.65,
+        270.29
+      ],
+      "area": 32070.09,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3213,
+      "label": "robotic arm"
+    },
+    {
+      "id": 137,
+      "image_id": 88,
+      "category_id": 1,
+      "bbox": [
+        1943.79,
+        2266.47,
+        104.13,
+        167.5
+      ],
+      "area": 17441.85,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2848,
+      "label": "robotic arm"
+    },
+    {
+      "id": 138,
+      "image_id": 89,
+      "category_id": 1,
+      "bbox": [
+        4.3,
+        43.24,
+        2038.08,
+        3350.99
+      ],
+      "area": 6829565.58,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4073,
+      "label": "robotic arm"
+    },
+    {
+      "id": 139,
+      "image_id": 90,
+      "category_id": 1,
+      "bbox": [
+        45.42,
+        66.66,
+        1878.13,
+        2994.24
+      ],
+      "area": 5623579.32,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5762,
+      "label": "robotic arm"
+    },
+    {
+      "id": 140,
+      "image_id": 91,
+      "category_id": 1,
+      "bbox": [
+        1081.33,
+        145.9,
+        378.45,
+        607.68
+      ],
+      "area": 229976.72,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4313,
+      "label": "robotic arm"
+    },
+    {
+      "id": 141,
+      "image_id": 92,
+      "category_id": 1,
+      "bbox": [
+        129.91,
+        59.99,
+        1554.23,
+        1469.07
+      ],
+      "area": 2283270.1,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4223,
+      "label": "robotic arm"
+    },
+    {
+      "id": 142,
+      "image_id": 93,
+      "category_id": 1,
+      "bbox": [
+        1342.6,
+        2356.75,
+        626.2,
+        610.92
+      ],
+      "area": 382561.63,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4612,
+      "label": "robotic arm"
+    },
+    {
+      "id": 143,
+      "image_id": 93,
+      "category_id": 1,
+      "bbox": [
+        3.8,
+        67.05,
+        2037.4,
+        2930.87
+      ],
+      "area": 5971338.97,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3844,
+      "label": "robotic arm"
+    },
+    {
+      "id": 144,
+      "image_id": 94,
+      "category_id": 1,
+      "bbox": [
+        82.65,
+        2698.87,
+        315.02,
+        322.76
+      ],
+      "area": 101676.0,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4269,
+      "label": "robotic arm"
+    },
+    {
+      "id": 145,
+      "image_id": 94,
+      "category_id": 1,
+      "bbox": [
+        3.28,
+        63.54,
+        2038.19,
+        2983.34
+      ],
+      "area": 6080622.94,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3244,
+      "label": "robotic arm"
+    },
+    {
+      "id": 146,
+      "image_id": 95,
+      "category_id": 1,
+      "bbox": [
+        144.34,
+        3087.61,
+        281.89,
+        368.81
+      ],
+      "area": 103963.97,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5185,
+      "label": "robotic arm"
+    },
+    {
+      "id": 147,
+      "image_id": 95,
+      "category_id": 1,
+      "bbox": [
+        5.58,
+        81.95,
+        2037.1,
+        3417.82
+      ],
+      "area": 6962443.73,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2923,
+      "label": "robotic arm"
+    },
+    {
+      "id": 148,
+      "image_id": 96,
+      "category_id": 1,
+      "bbox": [
+        54.08,
+        50.21,
+        1892.6,
+        1382.91
+      ],
+      "area": 2617299.42,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3576,
+      "label": "robotic arm"
+    },
+    {
+      "id": 149,
+      "image_id": 97,
+      "category_id": 1,
+      "bbox": [
+        746.41,
+        40.24,
+        957.09,
+        1843.25
+      ],
+      "area": 1764145.17,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4497,
+      "label": "robotic arm"
+    },
+    {
+      "id": 150,
+      "image_id": 97,
+      "category_id": 1,
+      "bbox": [
+        1165.77,
+        282.91,
+        537.46,
+        622.37
+      ],
+      "area": 334498.45,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2777,
+      "label": "robotic arm"
+    },
+    {
+      "id": 151,
+      "image_id": 97,
+      "category_id": 1,
+      "bbox": [
+        770.34,
+        432.97,
+        246.15,
+        631.78
+      ],
+      "area": 155508.94,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2599,
+      "label": "arm"
+    },
+    {
+      "id": 152,
+      "image_id": 98,
+      "category_id": 1,
+      "bbox": [
+        5.42,
+        10.76,
+        2035.63,
+        1514.78
+      ],
+      "area": 3083539.76,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3145,
+      "label": "robotic arm"
+    },
+    {
+      "id": 153,
+      "image_id": 98,
+      "category_id": 1,
+      "bbox": [
+        1286.52,
+        12.19,
+        747.8,
+        437.66
+      ],
+      "area": 327279.09,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2695,
+      "label": "robotic arm"
+    },
+    {
+      "id": 154,
+      "image_id": 98,
+      "category_id": 1,
+      "bbox": [
+        1014.71,
+        9.78,
+        1029.18,
+        1218.8
+      ],
+      "area": 1254367.78,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2545,
+      "label": "robotic arm"
+    },
+    {
+      "id": 155,
+      "image_id": 98,
+      "category_id": 1,
+      "bbox": [
+        1.6,
+        229.18,
+        517.24,
+        420.74
+      ],
+      "area": 217623.98,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2534,
+      "label": "robotic arm"
+    },
+    {
+      "id": 156,
+      "image_id": 99,
+      "category_id": 1,
+      "bbox": [
+        373.32,
+        74.86,
+        1380.82,
+        1408.88
+      ],
+      "area": 1945409.86,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3893,
+      "label": "robotic arm"
+    },
+    {
+      "id": 157,
+      "image_id": 100,
+      "category_id": 1,
+      "bbox": [
+        1174.96,
+        176.73,
+        617.58,
+        1105.95
+      ],
+      "area": 683008.9,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3468,
+      "label": "robotic arm"
+    },
+    {
+      "id": 158,
+      "image_id": 100,
+      "category_id": 1,
+      "bbox": [
+        84.12,
+        58.23,
+        1126.72,
+        1029.71
+      ],
+      "area": 1160189.71,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2546,
+      "label": "robotic arm"
+    },
+    {
+      "id": 159,
+      "image_id": 101,
+      "category_id": 1,
+      "bbox": [
+        383.77,
+        46.27,
+        694.68,
+        979.14
+      ],
+      "area": 680190.78,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.6892,
+      "label": "robotic arm"
+    },
+    {
+      "id": 160,
+      "image_id": 102,
+      "category_id": 1,
+      "bbox": [
+        209.48,
+        440.8,
+        570.01,
+        1090.4
+      ],
+      "area": 621542.87,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.438,
+      "label": "robotic arm"
+    },
+    {
+      "id": 161,
+      "image_id": 102,
+      "category_id": 1,
+      "bbox": [
+        767.13,
+        120.04,
+        517.33,
+        1013.75
+      ],
+      "area": 524443.34,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3167,
+      "label": "robotic arm"
+    },
+    {
+      "id": 162,
+      "image_id": 102,
+      "category_id": 1,
+      "bbox": [
+        1467.56,
+        99.81,
+        576.95,
+        825.93
+      ],
+      "area": 476519.79,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2571,
+      "label": "robotic"
+    },
+    {
+      "id": 163,
+      "image_id": 103,
+      "category_id": 1,
+      "bbox": [
+        99.84,
+        352.88,
+        567.13,
+        676.23
+      ],
+      "area": 383506.58,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5189,
+      "label": "robotic arm"
+    },
+    {
+      "id": 164,
+      "image_id": 103,
+      "category_id": 1,
+      "bbox": [
+        156.52,
+        352.99,
+        423.45,
+        449.64
+      ],
+      "area": 190401.51,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2561,
+      "label": "robotic arm"
+    },
+    {
+      "id": 165,
+      "image_id": 104,
+      "category_id": 1,
+      "bbox": [
+        1444.16,
+        0.3,
+        350.88,
+        258.89
+      ],
+      "area": 90840.37,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3622,
+      "label": "robotic arm"
+    },
+    {
+      "id": 166,
+      "image_id": 104,
+      "category_id": 1,
+      "bbox": [
+        342.85,
+        586.15,
+        1585.17,
+        777.86
+      ],
+      "area": 1233033.01,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3301,
+      "label": "robotic arm"
+    },
+    {
+      "id": 167,
+      "image_id": 104,
+      "category_id": 1,
+      "bbox": [
+        635.28,
+        35.13,
+        733.02,
+        827.66
+      ],
+      "area": 606690.83,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3244,
+      "label": "robotic arm"
+    },
+    {
+      "id": 168,
+      "image_id": 104,
+      "category_id": 1,
+      "bbox": [
+        882.91,
+        35.55,
+        484.34,
+        324.52
+      ],
+      "area": 157179.71,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2907,
+      "label": "robotic arm"
+    },
+    {
+      "id": 169,
+      "image_id": 105,
+      "category_id": 1,
+      "bbox": [
+        2.41,
+        313.62,
+        1371.96,
+        920.12
+      ],
+      "area": 1262372.82,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.7111,
+      "label": "robotic arm"
+    },
+    {
+      "id": 170,
+      "image_id": 106,
+      "category_id": 1,
+      "bbox": [
+        496.11,
+        136.35,
+        1124.99,
+        1394.13
+      ],
+      "area": 1568375.88,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.524,
+      "label": "robotic arm"
+    },
+    {
+      "id": 171,
+      "image_id": 107,
+      "category_id": 1,
+      "bbox": [
+        76.06,
+        724.71,
+        485.16,
+        419.73
+      ],
+      "area": 203637.27,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3923,
+      "label": "robotic arm"
+    },
+    {
+      "id": 172,
+      "image_id": 107,
+      "category_id": 1,
+      "bbox": [
+        1174.72,
+        710.72,
+        713.27,
+        691.88
+      ],
+      "area": 493499.85,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3572,
+      "label": "robotic arm"
+    },
+    {
+      "id": 173,
+      "image_id": 107,
+      "category_id": 1,
+      "bbox": [
+        483.71,
+        731.94,
+        804.02,
+        600.93
+      ],
+      "area": 483161.99,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3294,
+      "label": "robotic arm"
+    },
+    {
+      "id": 174,
+      "image_id": 108,
+      "category_id": 1,
+      "bbox": [
+        623.94,
+        316.92,
+        541.74,
+        629.06
+      ],
+      "area": 340783.15,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3969,
+      "label": "robotic arm"
+    },
+    {
+      "id": 175,
+      "image_id": 108,
+      "category_id": 1,
+      "bbox": [
+        999.97,
+        545.0,
+        793.77,
+        643.51
+      ],
+      "area": 510799.35,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3729,
+      "label": "robotic arm"
+    },
+    {
+      "id": 176,
+      "image_id": 108,
+      "category_id": 1,
+      "bbox": [
+        19.47,
+        574.05,
+        828.43,
+        713.67
+      ],
+      "area": 591226.69,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3698,
+      "label": "robotic arm"
+    },
+    {
+      "id": 177,
+      "image_id": 109,
+      "category_id": 1,
+      "bbox": [
+        970.02,
+        0.0,
+        537.29,
+        1146.75
+      ],
+      "area": 616140.76,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4984,
+      "label": "robotic arm"
+    },
+    {
+      "id": 178,
+      "image_id": 109,
+      "category_id": 1,
+      "bbox": [
+        1665.48,
+        0.0,
+        382.52,
+        1148.95
+      ],
+      "area": 439491.96,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3123,
+      "label": "robotic arm"
+    },
+    {
+      "id": 179,
+      "image_id": 109,
+      "category_id": 1,
+      "bbox": [
+        0.08,
+        0.0,
+        2047.92,
+        1150.32
+      ],
+      "area": 2355772.97,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3085,
+      "label": "robotic arm"
+    },
+    {
+      "id": 180,
+      "image_id": 109,
+      "category_id": 1,
+      "bbox": [
+        315.71,
+        0.0,
+        542.8,
+        1149.71
+      ],
+      "area": 624066.36,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2921,
+      "label": "robotic arm"
+    },
+    {
+      "id": 181,
+      "image_id": 110,
+      "category_id": 1,
+      "bbox": [
+        606.22,
+        382.8,
+        586.29,
+        552.73
+      ],
+      "area": 324062.96,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4679,
+      "label": "robotic arm"
+    },
+    {
+      "id": 182,
+      "image_id": 110,
+      "category_id": 1,
+      "bbox": [
+        1156.82,
+        216.69,
+        459.16,
+        780.19
+      ],
+      "area": 358233.38,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2673,
+      "label": "robotic arm"
+    },
+    {
+      "id": 183,
+      "image_id": 111,
+      "category_id": 1,
+      "bbox": [
+        1719.02,
+        33.59,
+        218.6,
+        980.74
+      ],
+      "area": 214394.2,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3244,
+      "label": "robotic arm"
+    },
+    {
+      "id": 184,
+      "image_id": 111,
+      "category_id": 1,
+      "bbox": [
+        1211.71,
+        22.21,
+        731.35,
+        988.87
+      ],
+      "area": 723210.95,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2998,
+      "label": "robotic arm"
+    },
+    {
+      "id": 185,
+      "image_id": 111,
+      "category_id": 1,
+      "bbox": [
+        151.44,
+        0.86,
+        784.32,
+        772.31
+      ],
+      "area": 605738.26,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2512,
+      "label": "arm"
+    },
+    {
+      "id": 186,
+      "image_id": 112,
+      "category_id": 1,
+      "bbox": [
+        314.8,
+        4.12,
+        947.65,
+        577.8
+      ],
+      "area": 547554.69,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5008,
+      "label": "robotic arm"
+    },
+    {
+      "id": 187,
+      "image_id": 113,
+      "category_id": 1,
+      "bbox": [
+        244.43,
+        0.58,
+        735.72,
+        342.56
+      ],
+      "area": 252028.8,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3907,
+      "label": "robotic arm"
+    },
+    {
+      "id": 188,
+      "image_id": 113,
+      "category_id": 1,
+      "bbox": [
+        4.26,
+        289.29,
+        2038.37,
+        1241.24
+      ],
+      "area": 2530097.76,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3334,
+      "label": "robotic arm"
+    },
+    {
+      "id": 189,
+      "image_id": 113,
+      "category_id": 1,
+      "bbox": [
+        3.39,
+        1.45,
+        976.53,
+        749.6
+      ],
+      "area": 732011.45,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.258,
+      "label": "robotic arm"
+    },
+    {
+      "id": 190,
+      "image_id": 114,
+      "category_id": 1,
+      "bbox": [
+        634.12,
+        80.09,
+        800.38,
+        1029.62
+      ],
+      "area": 824087.24,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4408,
+      "label": "robotic arm"
+    },
+    {
+      "id": 191,
+      "image_id": 115,
+      "category_id": 1,
+      "bbox": [
+        267.3,
+        170.15,
+        210.6,
+        775.34
+      ],
+      "area": 163288.42,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5484,
+      "label": "robotic arm"
+    },
+    {
+      "id": 192,
+      "image_id": 115,
+      "category_id": 1,
+      "bbox": [
+        801.45,
+        169.61,
+        742.4,
+        978.59
+      ],
+      "area": 726504.25,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3763,
+      "label": "robotic arm"
+    },
+    {
+      "id": 193,
+      "image_id": 115,
+      "category_id": 1,
+      "bbox": [
+        903.93,
+        558.53,
+        150.67,
+        555.9
+      ],
+      "area": 83758.57,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2503,
+      "label": "arm"
+    },
+    {
+      "id": 194,
+      "image_id": 116,
+      "category_id": 1,
+      "bbox": [
+        521.28,
+        621.5,
+        315.19,
+        525.63
+      ],
+      "area": 165671.42,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4366,
+      "label": "robotic arm"
+    },
+    {
+      "id": 195,
+      "image_id": 116,
+      "category_id": 1,
+      "bbox": [
+        1116.59,
+        665.81,
+        313.3,
+        422.27
+      ],
+      "area": 132298.53,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4352,
+      "label": "robotic arm"
+    },
+    {
+      "id": 196,
+      "image_id": 116,
+      "category_id": 1,
+      "bbox": [
+        1472.17,
+        707.96,
+        190.41,
+        287.67
+      ],
+      "area": 54775.51,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3288,
+      "label": "robotic arm"
+    },
+    {
+      "id": 197,
+      "image_id": 117,
+      "category_id": 1,
+      "bbox": [
+        1223.06,
+        155.51,
+        818.42,
+        1138.07
+      ],
+      "area": 931418.62,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.425,
+      "label": "robotic arm"
+    },
+    {
+      "id": 198,
+      "image_id": 117,
+      "category_id": 1,
+      "bbox": [
+        64.89,
+        152.37,
+        849.13,
+        1134.35
+      ],
+      "area": 963212.84,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3353,
+      "label": "robotic arm"
+    },
+    {
+      "id": 199,
+      "image_id": 118,
+      "category_id": 1,
+      "bbox": [
+        140.76,
+        233.36,
+        1710.68,
+        2576.39
+      ],
+      "area": 4407373.25,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.7781,
+      "label": "robotic arm"
+    },
+    {
+      "id": 200,
+      "image_id": 119,
+      "category_id": 1,
+      "bbox": [
+        372.42,
+        1513.11,
+        1355.13,
+        1099.74
+      ],
+      "area": 1490297.51,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3403,
+      "label": "robotic arm"
+    },
+    {
+      "id": 201,
+      "image_id": 119,
+      "category_id": 1,
+      "bbox": [
+        768.91,
+        50.61,
+        1179.33,
+        1639.77
+      ],
+      "area": 1933833.5,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.272,
+      "label": "robotic arm"
+    },
+    {
+      "id": 202,
+      "image_id": 119,
+      "category_id": 1,
+      "bbox": [
+        361.98,
+        53.44,
+        1587.7,
+        2555.71
+      ],
+      "area": 4057705.91,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2652,
+      "label": "robotic arm"
+    },
+    {
+      "id": 203,
+      "image_id": 120,
+      "category_id": 1,
+      "bbox": [
+        353.23,
+        722.75,
+        854.81,
+        1831.47
+      ],
+      "area": 1565558.59,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.7816,
+      "label": "robotic arm"
+    },
+    {
+      "id": 204,
+      "image_id": 121,
+      "category_id": 1,
+      "bbox": [
+        380.2,
+        414.11,
+        1320.45,
+        1574.08
+      ],
+      "area": 2078492.51,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.8519,
+      "label": "robotic arm"
+    },
+    {
+      "id": 205,
+      "image_id": 122,
+      "category_id": 1,
+      "bbox": [
+        472.44,
+        275.65,
+        1026.87,
+        1009.82
+      ],
+      "area": 1036959.5,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.7717,
+      "label": "robotic arm"
+    },
+    {
+      "id": 206,
+      "image_id": 123,
+      "category_id": 1,
+      "bbox": [
+        190.03,
+        102.75,
+        1584.92,
+        1314.0
+      ],
+      "area": 2082581.2,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.7415,
+      "label": "robotic arm"
+    },
+    {
+      "id": 207,
+      "image_id": 124,
+      "category_id": 1,
+      "bbox": [
+        568.31,
+        516.75,
+        486.2,
+        282.97
+      ],
+      "area": 137580.77,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4448,
+      "label": "robotic arm"
+    },
+    {
+      "id": 208,
+      "image_id": 124,
+      "category_id": 1,
+      "bbox": [
+        535.88,
+        517.81,
+        944.73,
+        482.19
+      ],
+      "area": 455541.57,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2918,
+      "label": "robotic arm"
+    },
+    {
+      "id": 209,
+      "image_id": 125,
+      "category_id": 1,
+      "bbox": [
+        157.24,
+        410.45,
+        921.15,
+        829.12
+      ],
+      "area": 763736.24,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.6628,
+      "label": "robotic arm"
+    },
+    {
+      "id": 210,
+      "image_id": 125,
+      "category_id": 1,
+      "bbox": [
+        759.25,
+        288.71,
+        997.65,
+        768.83
+      ],
+      "area": 767018.09,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5159,
+      "label": "robotic arm"
+    },
+    {
+      "id": 211,
+      "image_id": 126,
+      "category_id": 1,
+      "bbox": [
+        5.41,
+        1.25,
+        2022.0,
+        1351.93
+      ],
+      "area": 2733603.66,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4525,
+      "label": "robotic arm"
+    },
+    {
+      "id": 212,
+      "image_id": 126,
+      "category_id": 1,
+      "bbox": [
+        2.06,
+        0.0,
+        1362.2,
+        652.96
+      ],
+      "area": 889460.46,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2638,
+      "label": "robotic arm"
+    },
+    {
+      "id": 213,
+      "image_id": 127,
+      "category_id": 1,
+      "bbox": [
+        254.26,
+        6.27,
+        1396.11,
+        1134.7
+      ],
+      "area": 1584163.38,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3039,
+      "label": "robotic arm"
+    },
+    {
+      "id": 214,
+      "image_id": 127,
+      "category_id": 1,
+      "bbox": [
+        268.18,
+        8.69,
+        867.91,
+        757.33
+      ],
+      "area": 657293.49,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.268,
+      "label": "robotic arm"
+    },
+    {
+      "id": 215,
+      "image_id": 128,
+      "category_id": 1,
+      "bbox": [
+        851.29,
+        284.17,
+        413.85,
+        470.05
+      ],
+      "area": 194529.78,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5768,
+      "label": "robotic arm"
+    },
+    {
+      "id": 216,
+      "image_id": 128,
+      "category_id": 1,
+      "bbox": [
+        851.94,
+        300.29,
+        412.18,
+        216.39
+      ],
+      "area": 89194.27,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2758,
+      "label": "robotic arm"
+    },
+    {
+      "id": 217,
+      "image_id": 129,
+      "category_id": 1,
+      "bbox": [
+        1319.35,
+        396.36,
+        272.79,
+        322.85
+      ],
+      "area": 88072.0,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.7531,
+      "label": "robotic arm"
+    },
+    {
+      "id": 218,
+      "image_id": 130,
+      "category_id": 1,
+      "bbox": [
+        3.05,
+        198.39,
+        1714.58,
+        508.57
+      ],
+      "area": 871981.56,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4964,
+      "label": "robotic arm"
+    },
+    {
+      "id": 219,
+      "image_id": 130,
+      "category_id": 1,
+      "bbox": [
+        4.68,
+        197.02,
+        1726.16,
+        1119.12
+      ],
+      "area": 1931784.6,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3452,
+      "label": "robotic arm"
+    },
+    {
+      "id": 220,
+      "image_id": 130,
+      "category_id": 1,
+      "bbox": [
+        2.0,
+        200.01,
+        685.55,
+        192.15
+      ],
+      "area": 131727.94,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3029,
+      "label": "robotic arm"
+    },
+    {
+      "id": 221,
+      "image_id": 131,
+      "category_id": 1,
+      "bbox": [
+        354.58,
+        252.59,
+        436.12,
+        272.52
+      ],
+      "area": 118853.77,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.6598,
+      "label": "robotic arm"
+    },
+    {
+      "id": 222,
+      "image_id": 131,
+      "category_id": 1,
+      "bbox": [
+        1299.24,
+        271.2,
+        404.36,
+        272.74
+      ],
+      "area": 110284.04,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5405,
+      "label": "robotic arm"
+    },
+    {
+      "id": 223,
+      "image_id": 131,
+      "category_id": 1,
+      "bbox": [
+        1654.66,
+        906.25,
+        265.19,
+        269.31
+      ],
+      "area": 71416.42,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3445,
+      "label": "robotic arm"
+    },
+    {
+      "id": 224,
+      "image_id": 131,
+      "category_id": 1,
+      "bbox": [
+        1267.26,
+        979.18,
+        238.89,
+        289.24
+      ],
+      "area": 69096.12,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3104,
+      "label": "robotic arm"
+    },
+    {
+      "id": 225,
+      "image_id": 132,
+      "category_id": 1,
+      "bbox": [
+        515.14,
+        465.27,
+        1127.32,
+        817.96
+      ],
+      "area": 922101.61,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3624,
+      "label": "robotic arm"
+    },
+    {
+      "id": 226,
+      "image_id": 132,
+      "category_id": 1,
+      "bbox": [
+        1174.51,
+        275.88,
+        331.6,
+        211.87
+      ],
+      "area": 70256.39,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2904,
+      "label": "robotic arm"
+    },
+    {
+      "id": 227,
+      "image_id": 133,
+      "category_id": 1,
+      "bbox": [
+        445.2,
+        219.24,
+        1599.25,
+        1141.58
+      ],
+      "area": 1825678.75,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5595,
+      "label": "robotic arm"
+    },
+    {
+      "id": 228,
+      "image_id": 134,
+      "category_id": 1,
+      "bbox": [
+        846.73,
+        0.7,
+        713.04,
+        1167.1
+      ],
+      "area": 832194.68,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3797,
+      "label": "robotic arm"
+    },
+    {
+      "id": 229,
+      "image_id": 134,
+      "category_id": 1,
+      "bbox": [
+        2.07,
+        765.45,
+        784.05,
+        1617.35
+      ],
+      "area": 1268076.21,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2747,
+      "label": "robotic arm"
+    },
+    {
+      "id": 230,
+      "image_id": 135,
+      "category_id": 1,
+      "bbox": [
+        153.49,
+        167.78,
+        837.3,
+        1639.95
+      ],
+      "area": 1373133.08,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4472,
+      "label": "robotic arm"
+    },
+    {
+      "id": 231,
+      "image_id": 136,
+      "category_id": 1,
+      "bbox": [
+        892.03,
+        10.37,
+        1150.7,
+        1506.26
+      ],
+      "area": 1733252.27,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3421,
+      "label": "robotic arm"
+    },
+    {
+      "id": 232,
+      "image_id": 136,
+      "category_id": 1,
+      "bbox": [
+        2.88,
+        54.06,
+        757.01,
+        1225.86
+      ],
+      "area": 927982.69,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3385,
+      "label": "robotic arm"
+    },
+    {
+      "id": 233,
+      "image_id": 136,
+      "category_id": 1,
+      "bbox": [
+        422.12,
+        120.39,
+        1305.87,
+        1110.96
+      ],
+      "area": 1450761.46,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2759,
+      "label": "robotic arm"
+    },
+    {
+      "id": 234,
+      "image_id": 137,
+      "category_id": 1,
+      "bbox": [
+        51.87,
+        687.67,
+        1926.41,
+        554.56
+      ],
+      "area": 1068314.04,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.8714,
+      "label": "robotic arm"
+    },
+    {
+      "id": 235,
+      "image_id": 138,
+      "category_id": 1,
+      "bbox": [
+        8.45,
+        111.89,
+        1760.0,
+        1385.61
+      ],
+      "area": 2438666.72,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3684,
+      "label": "robotic arm"
+    },
+    {
+      "id": 236,
+      "image_id": 139,
+      "category_id": 1,
+      "bbox": [
+        131.04,
+        163.55,
+        730.44,
+        1103.06
+      ],
+      "area": 805712.9,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.431,
+      "label": "robotic arm"
+    },
+    {
+      "id": 237,
+      "image_id": 139,
+      "category_id": 1,
+      "bbox": [
+        1486.96,
+        339.69,
+        716.74,
+        719.39
+      ],
+      "area": 515620.63,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3482,
+      "label": "robotic arm"
+    },
+    {
+      "id": 238,
+      "image_id": 139,
+      "category_id": 1,
+      "bbox": [
+        909.55,
+        252.95,
+        648.07,
+        899.58
+      ],
+      "area": 582985.06,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3162,
+      "label": "robotic arm"
+    },
+    {
+      "id": 239,
+      "image_id": 140,
+      "category_id": 1,
+      "bbox": [
+        1150.07,
+        5.35,
+        1840.28,
+        1888.37
+      ],
+      "area": 3475127.48,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.378,
+      "label": "robotic arm"
+    },
+    {
+      "id": 240,
+      "image_id": 141,
+      "category_id": 1,
+      "bbox": [
+        18.33,
+        10.73,
+        3788.86,
+        2534.99
+      ],
+      "area": 9604717.58,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3235,
+      "label": "robotic arm"
+    },
+    {
+      "id": 241,
+      "image_id": 141,
+      "category_id": 1,
+      "bbox": [
+        2.85,
+        3.2,
+        1726.93,
+        1691.36
+      ],
+      "area": 2920867.99,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.313,
+      "label": "robotic arm"
+    },
+    {
+      "id": 242,
+      "image_id": 142,
+      "category_id": 1,
+      "bbox": [
+        157.27,
+        120.59,
+        1604.42,
+        1358.03
+      ],
+      "area": 2178849.66,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5013,
+      "label": "robotic arm"
+    },
+    {
+      "id": 243,
+      "image_id": 143,
+      "category_id": 1,
+      "bbox": [
+        189.87,
+        104.43,
+        1853.56,
+        2333.18
+      ],
+      "area": 4324702.1,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.6818,
+      "label": "robotic arm"
+    },
+    {
+      "id": 244,
+      "image_id": 144,
+      "category_id": 1,
+      "bbox": [
+        467.26,
+        67.94,
+        1446.48,
+        2371.45
+      ],
+      "area": 3430249.03,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.6152,
+      "label": "robotic arm"
+    },
+    {
+      "id": 245,
+      "image_id": 145,
+      "category_id": 1,
+      "bbox": [
+        1479.31,
+        562.67,
+        1767.78,
+        1774.79
+      ],
+      "area": 3137440.12,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4808,
+      "label": "robotic arm"
+    },
+    {
+      "id": 246,
+      "image_id": 146,
+      "category_id": 1,
+      "bbox": [
+        75.59,
+        20.55,
+        2265.32,
+        2408.1
+      ],
+      "area": 5455122.21,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4537,
+      "label": "robotic arm"
+    },
+    {
+      "id": 247,
+      "image_id": 147,
+      "category_id": 1,
+      "bbox": [
+        1009.12,
+        559.78,
+        1173.12,
+        1214.19
+      ],
+      "area": 1424384.13,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.333,
+      "label": "robotic arm"
+    },
+    {
+      "id": 248,
+      "image_id": 148,
+      "category_id": 1,
+      "bbox": [
+        1529.53,
+        1.79,
+        1724.42,
+        1031.23
+      ],
+      "area": 1778269.31,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3059,
+      "label": "robotic arm"
+    },
+    {
+      "id": 249,
+      "image_id": 149,
+      "category_id": 1,
+      "bbox": [
+        675.92,
+        252.55,
+        1917.74,
+        2173.38
+      ],
+      "area": 4167982.52,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3301,
+      "label": "robotic arm"
+    },
+    {
+      "id": 250,
+      "image_id": 150,
+      "category_id": 1,
+      "bbox": [
+        1172.32,
+        386.57,
+        1049.1,
+        1391.74
+      ],
+      "area": 1460073.42,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3917,
+      "label": "robotic arm"
+    },
+    {
+      "id": 251,
+      "image_id": 150,
+      "category_id": 1,
+      "bbox": [
+        67.54,
+        7.72,
+        3169.65,
+        2415.92
+      ],
+      "area": 7657627.9,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2521,
+      "label": "robotic arm"
+    },
+    {
+      "id": 252,
+      "image_id": 151,
+      "category_id": 1,
+      "bbox": [
+        10.47,
+        749.88,
+        1509.76,
+        721.14
+      ],
+      "area": 1088752.39,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5011,
+      "label": "robotic arm"
+    },
+    {
+      "id": 253,
+      "image_id": 152,
+      "category_id": 1,
+      "bbox": [
+        272.1,
+        100.08,
+        2976.45,
+        2335.28
+      ],
+      "area": 6950845.43,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.679,
+      "label": "robotic arm"
+    },
+    {
+      "id": 254,
+      "image_id": 153,
+      "category_id": 1,
+      "bbox": [
+        166.07,
+        648.5,
+        2185.98,
+        875.13
+      ],
+      "area": 1913029.48,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4252,
+      "label": "robotic arm"
+    },
+    {
+      "id": 255,
+      "image_id": 153,
+      "category_id": 1,
+      "bbox": [
+        164.34,
+        647.89,
+        2188.21,
+        350.77
+      ],
+      "area": 767548.48,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3589,
+      "label": "robotic arm"
+    },
+    {
+      "id": 256,
+      "image_id": 154,
+      "category_id": 1,
+      "bbox": [
+        9.05,
+        4.31,
+        3814.64,
+        2145.4
+      ],
+      "area": 8183922.09,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.354,
+      "label": "robotic arm"
+    },
+    {
+      "id": 257,
+      "image_id": 154,
+      "category_id": 1,
+      "bbox": [
+        3.77,
+        653.41,
+        2406.65,
+        1112.72
+      ],
+      "area": 2677923.78,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3528,
+      "label": "robotic arm"
+    },
+    {
+      "id": 258,
+      "image_id": 154,
+      "category_id": 1,
+      "bbox": [
+        1571.15,
+        2.15,
+        1919.86,
+        1354.48
+      ],
+      "area": 2600415.71,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2536,
+      "label": "arm"
+    },
+    {
+      "id": 259,
+      "image_id": 155,
+      "category_id": 1,
+      "bbox": [
+        3.86,
+        27.19,
+        894.97,
+        751.34
+      ],
+      "area": 672427.38,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3336,
+      "label": "robotic arm"
+    },
+    {
+      "id": 260,
+      "image_id": 156,
+      "category_id": 1,
+      "bbox": [
+        2415.05,
+        294.61,
+        988.07,
+        1562.62
+      ],
+      "area": 1543973.82,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4684,
+      "label": "robotic arm"
+    },
+    {
+      "id": 261,
+      "image_id": 156,
+      "category_id": 1,
+      "bbox": [
+        2499.2,
+        995.14,
+        898.1,
+        847.82
+      ],
+      "area": 761434.5,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3617,
+      "label": "robotic arm"
+    },
+    {
+      "id": 262,
+      "image_id": 157,
+      "category_id": 1,
+      "bbox": [
+        7.34,
+        5.17,
+        3055.95,
+        4075.09
+      ],
+      "area": 12453253.45,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4666,
+      "label": "robotic arm"
+    },
+    {
+      "id": 263,
+      "image_id": 157,
+      "category_id": 1,
+      "bbox": [
+        0.0,
+        0.0,
+        3066.38,
+        1076.95
+      ],
+      "area": 3302326.43,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2657,
+      "label": "robotic arm"
+    },
+    {
+      "id": 264,
+      "image_id": 158,
+      "category_id": 1,
+      "bbox": [
+        113.32,
+        307.24,
+        232.34,
+        308.87
+      ],
+      "area": 71761.07,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3111,
+      "label": "robotic arm"
+    },
+    {
+      "id": 265,
+      "image_id": 158,
+      "category_id": 1,
+      "bbox": [
+        559.81,
+        341.74,
+        502.57,
+        214.26
+      ],
+      "area": 107681.99,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2784,
+      "label": "robotic arm"
+    },
+    {
+      "id": 266,
+      "image_id": 159,
+      "category_id": 1,
+      "bbox": [
+        5.1,
+        443.17,
+        2747.51,
+        2421.9
+      ],
+      "area": 6654198.49,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5059,
+      "label": "robotic arm"
+    },
+    {
+      "id": 267,
+      "image_id": 160,
+      "category_id": 1,
+      "bbox": [
+        1778.05,
+        68.39,
+        1574.46,
+        1835.37
+      ],
+      "area": 2889727.6,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2909,
+      "label": "robotic arm"
+    },
+    {
+      "id": 268,
+      "image_id": 160,
+      "category_id": 1,
+      "bbox": [
+        1578.34,
+        461.48,
+        499.12,
+        299.11
+      ],
+      "area": 149293.36,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2557,
+      "label": "robotic arm"
+    },
+    {
+      "id": 269,
+      "image_id": 161,
+      "category_id": 1,
+      "bbox": [
+        1684.84,
+        1173.55,
+        871.45,
+        1629.69
+      ],
+      "area": 1420189.61,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4259,
+      "label": "robotic arm"
+    },
+    {
+      "id": 270,
+      "image_id": 162,
+      "category_id": 1,
+      "bbox": [
+        4.18,
+        110.01,
+        574.69,
+        563.75
+      ],
+      "area": 323982.22,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.4514,
+      "label": "robotic arm"
+    },
+    {
+      "id": 271,
+      "image_id": 162,
+      "category_id": 1,
+      "bbox": [
+        1008.91,
+        41.97,
+        404.94,
+        927.85
+      ],
+      "area": 375726.28,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2934,
+      "label": "robotic arm"
+    },
+    {
+      "id": 272,
+      "image_id": 163,
+      "category_id": 1,
+      "bbox": [
+        10.52,
+        10.08,
+        2043.65,
+        1925.43
+      ],
+      "area": 3934907.41,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.6304,
+      "label": "robotic arm"
+    },
+    {
+      "id": 273,
+      "image_id": 164,
+      "category_id": 1,
+      "bbox": [
+        272.75,
+        186.74,
+        2188.79,
+        838.54
+      ],
+      "area": 1835394.18,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.6458,
+      "label": "robotic arm"
+    },
+    {
+      "id": 274,
+      "image_id": 165,
+      "category_id": 1,
+      "bbox": [
+        1755.55,
+        607.05,
+        1278.58,
+        1273.41
+      ],
+      "area": 1628167.37,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.7209,
+      "label": "robotic arm"
+    },
+    {
+      "id": 275,
+      "image_id": 166,
+      "category_id": 1,
+      "bbox": [
+        36.36,
+        7.82,
+        2977.45,
+        3365.58
+      ],
+      "area": 10020858.17,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3969,
+      "label": "robotic arm"
+    },
+    {
+      "id": 276,
+      "image_id": 166,
+      "category_id": 1,
+      "bbox": [
+        48.96,
+        2.08,
+        2788.7,
+        1357.57
+      ],
+      "area": 3785846.71,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2501,
+      "label": "arm"
+    },
+    {
+      "id": 277,
+      "image_id": 167,
+      "category_id": 1,
+      "bbox": [
+        822.55,
+        77.72,
+        1885.82,
+        1846.76
+      ],
+      "area": 3482649.94,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3293,
+      "label": "robotic arm"
+    },
+    {
+      "id": 278,
+      "image_id": 168,
+      "category_id": 1,
+      "bbox": [
+        322.54,
+        2.18,
+        1828.26,
+        1674.3
+      ],
+      "area": 3061042.62,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.5992,
+      "label": "robotic arm"
+    },
+    {
+      "id": 279,
+      "image_id": 169,
+      "category_id": 1,
+      "bbox": [
+        9.15,
+        6.66,
+        2412.83,
+        2512.23
+      ],
+      "area": 6061594.24,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.6801,
+      "label": "robotic arm"
+    },
+    {
+      "id": 280,
+      "image_id": 170,
+      "category_id": 1,
+      "bbox": [
+        192.0,
+        666.58,
+        908.39,
+        559.04
+      ],
+      "area": 507826.94,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.334,
+      "label": "robotic arm"
+    },
+    {
+      "id": 281,
+      "image_id": 170,
+      "category_id": 1,
+      "bbox": [
+        202.13,
+        7.66,
+        899.74,
+        1217.59
+      ],
+      "area": 1095515.64,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.3171,
+      "label": "robotic arm"
+    },
+    {
+      "id": 282,
+      "image_id": 170,
+      "category_id": 1,
+      "bbox": [
+        672.0,
+        2.9,
+        740.05,
+        1043.82
+      ],
+      "area": 772471.09,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.2725,
+      "label": "robotic arm"
+    },
+    {
+      "id": 283,
+      "image_id": 170,
+      "category_id": 1,
+      "bbox": [
+        798.85,
+        2.95,
+        241.58,
+        554.35
+      ],
+      "area": 133921.08,
+      "iscrowd": 0,
+      "segmentation": [],
+      "score": 0.262,
+      "label": "arm"
+    }
+  ]
+}
