@@ -10,6 +10,7 @@
   <link rel="stylesheet" href="/static/styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#detector">Skip to the detector</a>
   <div class="page-glow" aria-hidden="true"></div>
 
   <header class="topbar">
@@ -28,12 +29,14 @@
       </span>
     </a>
     <nav class="topnav" aria-label="Sections">
+      <a href="#tour" id="tour-link">Tour</a>
       <a href="#detector">Detector</a>
       <a href="#auditor">Auditor</a>
       <a href="#system" data-tab-link="system">System</a>
+      <button type="button" class="nav-button" id="open-help" aria-haspopup="dialog">Help <kbd>?</kbd></button>
       <a href="/api/docs" target="_blank" rel="noreferrer">API</a>
     </nav>
-    <div class="status-pill" id="status-pill" title="Backend status">
+    <div class="status-pill" id="status-pill" title="Backend status" role="status">
       <span class="status-dot" id="status-dot"></span>
       <span id="status-text">connecting</span>
     </div>
@@ -59,6 +62,7 @@
             Use camera
           </button>
         </div>
+        <p class="hero-hint">New here? <a href="#tour">Take the 4-step tour</a> · <button type="button" class="link-button" id="hero-help">keyboard shortcuts</button></p>
       </div>
       <div class="hero-stats" aria-label="Project statistics">
         <div class="stat-card">
@@ -84,6 +88,54 @@
       </div>
     </section>
 
+    <section class="tour" id="tour" aria-labelledby="tour-title">
+      <div class="tour-intro">
+        <p class="eyebrow"><span class="eyebrow-line"></span> 60-second tour</p>
+        <h2 id="tour-title">Try the whole pipeline.</h2>
+        <p class="tour-sub">Four short steps. Progress is saved on this device, and every card is a shortcut.</p>
+        <div class="tour-meta">
+          <span class="tour-progress" id="tour-progress">0 of 4 complete</span>
+          <span class="tour-session" id="tour-session">0 images · 0 questions</span>
+          <button type="button" class="tour-dismiss" id="tour-dismiss">Hide tour</button>
+        </div>
+        <div class="tour-bar" aria-hidden="true"><i id="tour-bar-fill"></i></div>
+      </div>
+      <ol class="tour-steps" id="tour-steps">
+        <li class="tour-step" data-step="sample">
+          <button type="button" class="tour-card" data-tour-action="sample">
+            <span class="tour-num">01</span>
+            <span class="tour-check" aria-hidden="true">✓</span>
+            <strong>Run a sample</strong>
+            <span>Load a labelled arm image and watch boxes appear.</span>
+          </button>
+        </li>
+        <li class="tour-step" data-step="compare">
+          <button type="button" class="tour-card" data-tour-action="compare">
+            <span class="tour-num">02</span>
+            <span class="tour-check" aria-hidden="true">✓</span>
+            <strong>Compare a second</strong>
+            <span>Switch images to see how the detector generalises.</span>
+          </button>
+        </li>
+        <li class="tour-step" data-step="ask">
+          <button type="button" class="tour-card" data-tour-action="ask">
+            <span class="tour-num">03</span>
+            <span class="tour-check" aria-hidden="true">✓</span>
+            <strong>Ask the auditor</strong>
+            <span>Get a cited answer computed from 202 documents.</span>
+          </button>
+        </li>
+        <li class="tour-step" data-step="feedback">
+          <button type="button" class="tour-card" data-tour-action="feedback">
+            <span class="tour-num">04</span>
+            <span class="tour-check" aria-hidden="true">✓</span>
+            <strong>Rate the experience</strong>
+            <span>One click. It saves locally and improves the UAT.</span>
+          </button>
+        </li>
+      </ol>
+    </section>
+
     <section class="workspace" id="detector">
       <article class="panel detector-panel">
         <header class="panel-head">
@@ -104,7 +156,7 @@
             </svg>
           </div>
           <p class="drop-title">Drop an image here</p>
-          <p class="drop-sub">or <span class="link-like">browse</span> · paste with <kbd>Ctrl</kbd>+<kbd>V</kbd></p>
+          <p class="drop-sub">or <span class="link-like">browse</span> · paste with <kbd>Ctrl</kbd>+<kbd>V</kbd> · press <kbd>U</kbd></p>
           <p class="drop-meta">JPEG, PNG, WebP · up to 16 MB</p>
           <div class="samples-wrap">
             <span class="samples-label">Or try a labelled sample</span>
@@ -115,7 +167,7 @@
         <div class="viewer" id="viewer" hidden>
           <div class="canvas-wrap" id="canvas-wrap">
             <canvas id="preview-canvas"></canvas>
-            <div class="viewer-badge" id="viewer-badge">0 boxes</div>
+            <div class="viewer-badge" id="viewer-badge" aria-live="polite">0 boxes</div>
             <button class="viewer-reset" id="reset-image" title="Choose another image" aria-label="Choose another image">
               <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
             </button>
@@ -127,17 +179,39 @@
           </div>
         </div>
 
+        <div class="result-summary" id="result-summary" aria-live="polite" hidden>
+          <div class="result-verdict">
+            <span class="verdict-dot" id="verdict-dot" aria-hidden="true"></span>
+            <div>
+              <strong id="verdict-label">—</strong>
+              <span id="verdict-detail">—</span>
+            </div>
+          </div>
+          <div class="result-tools">
+            <button type="button" class="mini-btn" id="toggle-boxes" aria-pressed="true" title="Show or hide boxes (B)">Hide boxes</button>
+            <button type="button" class="mini-btn" id="next-sample" title="Load the next sample (N)">Next sample →</button>
+            <button type="button" class="mini-btn" id="result-help" title="How to read this result (?)">How to read this</button>
+          </div>
+          <p class="result-hint" id="result-hint"></p>
+        </div>
+
         <div class="controls" id="controls" hidden>
           <label class="control">
             <span class="control-label">Confidence <output id="score-output">0.10</output></span>
-            <input type="range" id="score-slider" min="0.01" max="0.9" step="0.01" value="0.10">
-            <span class="control-hint">Lower = more boxes, more false positives</span>
+            <input type="range" id="score-slider" min="0.01" max="0.9" step="0.01" value="0.10" aria-label="Confidence threshold" aria-describedby="score-hint">
+            <span class="control-hint" id="score-hint">Lower = more boxes, more false positives</span>
           </label>
           <label class="control">
             <span class="control-label">NMS IoU <output id="nms-output">0.50</output></span>
-            <input type="range" id="nms-slider" min="0.1" max="0.9" step="0.05" value="0.5">
-            <span class="control-hint">Higher = keep more overlapping boxes</span>
+            <input type="range" id="nms-slider" min="0.1" max="0.9" step="0.05" value="0.5" aria-label="NMS IoU threshold" aria-describedby="nms-hint">
+            <span class="control-hint" id="nms-hint">Higher = keep more overlapping boxes</span>
           </label>
+          <div class="preset-row" role="group" aria-label="Confidence presets">
+            <span class="preset-label">Quick presets</span>
+            <button type="button" class="preset" data-score="0.05" aria-pressed="false">More boxes <span>0.05</span></button>
+            <button type="button" class="preset active" data-score="0.10" aria-pressed="true">Balanced <span>0.10</span></button>
+            <button type="button" class="preset" data-score="0.20" aria-pressed="false">Strict <span>0.20</span></button>
+          </div>
         </div>
 
         <div class="detections" id="detections" hidden>
@@ -151,12 +225,13 @@
         <div class="panel-actions" id="panel-actions" hidden>
           <button class="btn btn-small btn-ghost" id="download-image">Download annotated</button>
           <button class="btn btn-small btn-ghost" id="download-json">Download JSON</button>
+          <button class="btn btn-small btn-ghost" id="copy-summary">Copy summary</button>
           <button class="btn btn-small btn-ghost" id="new-image">New image</button>
         </div>
 
         <div class="empty-state" id="empty-state">
           <p><strong>No image loaded.</strong> The detector runs at 256×256 on CPU,
-          then maps boxes back to your original resolution.</p>
+          then maps boxes back to your original resolution. Try a sample above — it takes one click.</p>
         </div>
       </article>
 
@@ -169,9 +244,12 @@
           <span class="chip" id="provider-chip">offline planner</span>
         </header>
 
-        <div class="tabs" role="tablist" aria-label="Auditor views">
-          <button class="tab active" id="tab-ask" role="tab" aria-selected="true">Ask</button>
-          <button class="tab" id="tab-system" role="tab" aria-selected="false">System</button>
+        <div class="tabs-row">
+          <div class="tabs" role="tablist" aria-label="Auditor views">
+            <button class="tab active" id="tab-ask" role="tab" aria-selected="true">Ask</button>
+            <button class="tab" id="tab-system" role="tab" aria-selected="false">System</button>
+          </div>
+          <button type="button" class="chat-clear" id="clear-chat" hidden>Clear chat</button>
         </div>
 
         <div class="tab-panel" id="panel-ask" role="tabpanel">
@@ -215,11 +293,17 @@
               </ol>
             </section>
             <section class="system-block">
+              <h3>UAT feedback</h3>
+              <div class="feedback-summary" id="feedback-summary">Loading…</div>
+              <button type="button" class="btn btn-small btn-ghost" id="open-feedback">Share feedback</button>
+            </section>
+            <section class="system-block">
               <h3>API</h3>
               <p class="muted small">Everything the UI does is available over HTTP.</p>
               <div class="endpoint-list">
                 <code>POST /api/detect</code><span>multipart image → boxes</span>
                 <code>POST /api/audit</code><span>question → cited answer</span>
+                <code>POST /api/feedback</code><span>rating + comment → local JSONL</span>
                 <code>GET /api/overview</code><span>dataset + metrics</span>
                 <a href="/api/docs" target="_blank" rel="noreferrer">OpenAPI docs ↗</a>
               </div>
@@ -254,6 +338,8 @@
       <span>Built for the Augle AI AI/ML internship · 2026</span>
     </div>
     <div class="footer-links">
+      <button type="button" class="link-button" id="footer-help">Help &amp; shortcuts</button>
+      <button type="button" class="link-button" id="footer-feedback">Share feedback</button>
       <a href="/api/docs" target="_blank" rel="noreferrer">API docs</a>
       <a href="#top">Back to top ↑</a>
     </div>
@@ -281,6 +367,126 @@
         <button class="btn btn-primary" id="capture-photo" disabled>Capture &amp; use</button>
       </div>
       <p class="camera-note">Live mode sends frames to the local detector. Nothing leaves your machine.</p>
+    </div>
+  </div>
+
+  <div class="modal" id="help-modal" hidden>
+    <div class="modal-card help-card" role="dialog" aria-modal="true" aria-labelledby="help-title">
+      <header>
+        <div>
+          <p class="panel-index">Guide</p>
+          <h2 id="help-title">How to use Augle Vision</h2>
+          <p class="modal-sub">Everything runs locally. No account, no upload to a third party.</p>
+        </div>
+        <button class="icon-btn" id="help-close" aria-label="Close help">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+      </header>
+      <div class="help-grid">
+        <section class="help-block">
+          <h3>Quick start</h3>
+          <ol class="help-list">
+            <li>Click a sample, drop an image, paste with <kbd>Ctrl</kbd>+<kbd>V</kbd>, or open the camera.</li>
+            <li>Read the verdict card: top score, box count and a plain-language hint.</li>
+            <li>Use the presets or sliders to compare more boxes against stricter ones.</li>
+            <li>Ask the auditor a question and open <em>Retrieved evidence</em> to check the receipts.</li>
+          </ol>
+        </section>
+        <section class="help-block" id="help-results">
+          <h3>Reading the results</h3>
+          <p>A score is the model's confidence, not a guarantee of correctness. This baseline scores conservatively, so <strong>0.10</strong> is the recommended start.</p>
+          <ul class="help-list">
+            <li><span class="legend-dot teal"></span>Teal box: score ≥ 0.20 — strongest detections.</li>
+            <li><span class="legend-dot amber"></span>Amber box: score 0.10–0.20 — plausible candidates.</li>
+            <li><span class="legend-dot coral"></span>Coral box: score &lt; 0.10 — weak candidates.</li>
+            <li>Many boxes at a low threshold is expected from this baseline; raise confidence to tighten.</li>
+          </ul>
+        </section>
+        <section class="help-block">
+          <h3>Keyboard shortcuts</h3>
+          <div class="shortcut-grid">
+            <kbd>U</kbd><span>Upload an image</span>
+            <kbd>C</kbd><span>Open the camera</span>
+            <kbd>A</kbd><span>Jump to the auditor</span>
+            <kbd>B</kbd><span>Show or hide boxes</span>
+            <kbd>N</kbd><span>Load the next sample</span>
+            <kbd>?</kbd><span>Open this guide</span>
+            <kbd>Esc</kbd><span>Close a dialog or clear the active box</span>
+            <kbd>Enter</kbd><span>Send a question (Shift+Enter for a new line)</span>
+          </div>
+        </section>
+        <section class="help-block">
+          <h3>Troubleshooting</h3>
+          <ul class="help-list">
+            <li><strong>Camera blocked:</strong> allow permission in the browser, or upload an image instead.</li>
+            <li><strong>No boxes:</strong> lower confidence to 0.05, or try another sample.</li>
+            <li><strong>Auditor says “offline planner”:</strong> that is the default and it still computes real numbers. Add an LLM key in <code>.env</code> for a hosted model.</li>
+            <li><strong>Backend offline:</strong> restart with <code>python app.py</code> and reload.</li>
+          </ul>
+        </section>
+        <section class="help-block">
+          <h3>Privacy</h3>
+          <p>Images and camera frames are sent only to the local FastAPI process. Feedback is stored locally in <code>artifacts/feedback.jsonl</code>. There is no analytics or third-party tracking.</p>
+        </section>
+        <section class="help-block">
+          <h3>Accessibility</h3>
+          <p>All controls are keyboard reachable, dialogs trap focus, sliders expose their values, and the layout reflows to a single column on mobile. Use the skip link at the top of the page to jump straight to the detector.</p>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="feedback-modal" hidden>
+    <div class="modal-card feedback-card" role="dialog" aria-modal="true" aria-labelledby="feedback-title">
+      <header>
+        <div>
+          <p class="panel-index">UAT</p>
+          <h2 id="feedback-title">How was the experience?</h2>
+          <p class="modal-sub">One rating and an optional sentence. It takes about 15 seconds.</p>
+        </div>
+        <button class="icon-btn" id="feedback-close" aria-label="Close feedback">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+      </header>
+      <form id="feedback-form" class="feedback-form">
+        <div class="feedback-body" id="feedback-body">
+          <fieldset class="rating-field">
+            <legend>How useful was this?</legend>
+            <div class="stars" role="radiogroup" aria-label="Rating from 1 to 5">
+              <input type="radio" id="rating-1" name="rating" value="1"><label for="rating-1" title="1 — Needs work" aria-label="1 star, needs work">★</label>
+              <input type="radio" id="rating-2" name="rating" value="2"><label for="rating-2" title="2 — Fair" aria-label="2 stars, fair">★</label>
+              <input type="radio" id="rating-3" name="rating" value="3"><label for="rating-3" title="3 — Good" aria-label="3 stars, good">★</label>
+              <input type="radio" id="rating-4" name="rating" value="4"><label for="rating-4" title="4 — Very good" aria-label="4 stars, very good">★</label>
+              <input type="radio" id="rating-5" name="rating" value="5"><label for="rating-5" title="5 — Excellent" aria-label="5 stars, excellent">★</label>
+            </div>
+            <output class="rating-label" id="rating-label">Select a rating</output>
+          </fieldset>
+          <label class="feedback-field">
+            <span>I am a…</span>
+            <select id="feedback-role">
+              <option value="">Prefer not to say</option>
+              <option value="Student">Student</option>
+              <option value="Recruiter">Recruiter / hiring manager</option>
+              <option value="ML engineer">ML engineer</option>
+              <option value="Designer">Designer</option>
+              <option value="Other">Other</option>
+            </select>
+          </label>
+          <label class="feedback-field">
+            <span>What worked? What should improve?</span>
+            <textarea id="feedback-comment" rows="4" maxlength="1000" placeholder="Optional — one sentence is plenty."></textarea>
+          </label>
+          <div class="feedback-actions">
+            <button type="submit" class="btn btn-primary" id="feedback-submit" disabled>Send feedback</button>
+            <span class="feedback-note" id="feedback-note">Stored locally on this machine. No account, no tracking.</span>
+          </div>
+        </div>
+        <div class="feedback-success" id="feedback-success" hidden>
+          <strong>Thank you — feedback saved.</strong>
+          <p id="feedback-success-text"></p>
+          <button type="button" class="btn btn-small btn-primary" id="feedback-done">Close</button>
+        </div>
+      </form>
     </div>
   </div>
 

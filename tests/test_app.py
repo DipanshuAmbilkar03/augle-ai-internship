@@ -89,6 +89,9 @@ def test_index_page_renders(client: TestClient) -> None:
     assert response.status_code == 200
     assert "Augle Vision" in response.text
     assert "/static/app.js" in response.text
+    assert 'id="tour"' in response.text
+    assert 'id="help-modal"' in response.text
+    assert 'id="feedback-modal"' in response.text
 
 
 def test_health_reports_models(client: TestClient) -> None:
@@ -162,3 +165,62 @@ def test_audit_endpoint_answers_with_tools(client: TestClient) -> None:
     assert payload["provider"] == "offline"
     assert payload["tool_calls"]
     assert "283" in payload["answer"]
+
+
+def test_feedback_endpoint_records_and_summarises(
+    client: TestClient, tmp_path: Path
+) -> None:
+    original = app_module.app.state.feedback_path
+    app_module.app.state.feedback_path = tmp_path / "feedback.jsonl"
+    try:
+        empty = client.get("/api/feedback/summary")
+        assert empty.status_code == 200
+        assert empty.json()["count"] == 0
+        assert empty.json()["average"] is None
+
+        first = client.post(
+            "/api/feedback",
+            json={
+                "rating": 5,
+                "comment": "Clear first-run tour.",
+                "role": "Student",
+                "page": "/",
+            },
+        )
+        assert first.status_code == 201
+        first_payload = first.json()
+        assert first_payload["ok"] is True
+        assert first_payload["count"] == 1
+        assert first_payload["average"] == 5.0
+
+        second = client.post(
+            "/api/feedback",
+            json={"rating": 3, "comment": "", "role": "Recruiter"},
+        )
+        assert second.status_code == 201
+        assert second.json()["count"] == 2
+        assert second.json()["average"] == 4.0
+
+        summary = client.get("/api/feedback/summary").json()
+        assert summary["count"] == 2
+        assert summary["ratings_count"] == 2
+        assert summary["average"] == 4.0
+        assert summary["ratings"] == {"1": 0, "2": 0, "3": 1, "4": 0, "5": 1}
+
+        lines = (tmp_path / "feedback.jsonl").read_text(encoding="utf-8").splitlines()
+        assert len(lines) == 2
+        assert '"rating": 5' in lines[0]
+    finally:
+        app_module.app.state.feedback_path = original
+
+
+def test_feedback_endpoint_validates_input(client: TestClient) -> None:
+    assert client.post("/api/feedback", json={"rating": 0}).status_code == 422
+    assert client.post("/api/feedback", json={"rating": 6}).status_code == 422
+    assert (
+        client.post(
+            "/api/feedback",
+            json={"rating": 4, "comment": "x" * 1001},
+        ).status_code
+        == 422
+    )

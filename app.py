@@ -19,10 +19,13 @@ try the detector without hunting for a photo.
 
 from __future__ import annotations
 
+import json
 import os
+import threading
 import time
 from collections import Counter
 from contextlib import asynccontextmanager
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
@@ -193,6 +196,10 @@ async def lifespan(application: FastAPI):
     application.state.auditor = AuditorService()
     application.state.samples = _sample_catalog()
     application.state.sample_cache = {}
+    application.state.feedback_path = Path(
+        os.getenv("AUGLE_FEEDBACK_PATH", str(ROOT / "artifacts/feedback.jsonl"))
+    )
+    application.state.feedback_lock = threading.Lock()
     yield
 
 
@@ -220,6 +227,46 @@ async def add_headers(request, call_next):
 
 class AuditRequest(BaseModel):
     question: str = Field(min_length=3, max_length=800)
+
+
+class FeedbackRequest(BaseModel):
+    rating: int = Field(ge=1, le=5)
+    comment: str = Field(default="", max_length=1000)
+    role: str = Field(default="", max_length=40)
+    page: str = Field(default="", max_length=200)
+
+
+def _feedback_entries(path: Path) -> list[dict[str, Any]]:
+    if not path.exists():
+        return []
+    entries: list[dict[str, Any]] = []
+    with path.open("r", encoding="utf-8") as handle:
+        for line in handle:
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                value = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(value, dict):
+                entries.append(value)
+    return entries
+
+
+def _feedback_summary(entries: list[dict[str, Any]]) -> dict[str, Any]:
+    ratings = [
+        int(entry["rating"])
+        for entry in entries
+        if isinstance(entry.get("rating"), int) and 1 <= entry["rating"] <= 5
+    ]
+    distribution = {str(score): ratings.count(score) for score in range(1, 6)}
+    return {
+        "count": len(entries),
+        "ratings_count": len(ratings),
+        "average": round(sum(ratings) / len(ratings), 2) if ratings else None,
+        "ratings": distribution,
+    }
 
 
 async def _read_upload(file: UploadFile) -> bytes:
@@ -351,6 +398,32 @@ def audit(request: AuditRequest) -> JSONResponse:
     except Exception as exc:
         raise HTTPException(status_code=500, detail=str(exc)) from exc
     return JSONResponse(result)
+
+
+@app.post("/api/feedback", status_code=201)
+def submit_feedback(request: FeedbackRequest) -> dict[str, Any]:
+    """Store a UAT response locally as one JSONL record."""
+    path: Path = app.state.feedback_path
+    entry = {
+        "timestamp": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "rating": request.rating,
+        "comment": request.comment.strip(),
+        "role": request.role.strip(),
+        "page": request.page.strip(),
+    }
+    with app.state.feedback_lock:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        with path.open("a", encoding="utf-8") as handle:
+            handle.write(json.dumps(entry, ensure_ascii=False) + "\n")
+        entries = _feedback_entries(path)
+    return {"ok": True, **_feedback_summary(entries)}
+
+
+@app.get("/api/feedback/summary")
+def feedback_summary() -> dict[str, Any]:
+    with app.state.feedback_lock:
+        entries = _feedback_entries(app.state.feedback_path)
+    return _feedback_summary(entries)
 
 
 @app.get("/favicon.ico", include_in_schema=False)

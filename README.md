@@ -23,12 +23,32 @@ Open **http://127.0.0.1:8010** (or run `make app`). No API key is required.
 
 What you can do in the UI:
 
+- **Take the tour**: four clickable cards walk through sample → compare → ask → feedback. Progress is saved in `localStorage` and the tour can be hidden or reopened from the top bar.
 - **Detect**: drop an image, paste with `Ctrl+V`, browse, or click one of the six labelled samples. Boxes are drawn in original-image pixels with the score, area and NMS applied.
+- **Read the verdict**: every result gets a plain-language card — *Confident match*, *Possible match*, *Low-confidence match* or *No arm found* — with the top score, box count and a hint on what to do next.
+- **Tune**: use the **More boxes / Balanced / Strict** presets or the confidence and NMS-IoU sliders; the image is re-scored immediately. Toggle boxes with `B` to compare against the raw photo.
+- **Compare**: jump to the next sample with `N` or the result toolbar, and copy a text summary of the detection.
 - **Live input**: open the camera, start live detection, and watch boxes track the arm. Nothing leaves the machine.
-- **Tune**: move the confidence and NMS-IoU sliders; the image is re-scored immediately.
 - **Export**: download the annotated PNG or the raw detection JSON.
-- **Audit**: ask about counts, licences, imbalance or overfitting. The deterministic offline planner works with no key and calls the same Python tools as the LLM path.
-- **Inspect the system**: the System tab shows the live checkpoint, held-out metrics, pipeline and API endpoints. Interactive docs are at **/api/docs**.
+- **Audit**: ask about counts, licences, imbalance or overfitting. Answers support tables, retrieved evidence and tool traces, plus copy, clear-chat, follow-up chips and retry on error.
+- **Give feedback**: rate the experience 1–5 with an optional comment. Responses append to `artifacts/feedback.jsonl` and the System tab shows the live average.
+- **Get help**: the `?` dialog covers quick start, how to read scores, keyboard shortcuts, troubleshooting, privacy and accessibility.
+- **Inspect the system**: the System tab shows the live checkpoint, held-out metrics, pipeline, UAT summary and API endpoints. Interactive docs are at **/api/docs**.
+
+### Keyboard shortcuts
+
+| Key | Action |
+|---|---|
+| `U` | Upload an image |
+| `C` | Open the camera |
+| `A` | Jump to the auditor |
+| `B` | Show or hide boxes |
+| `N` | Load the next sample |
+| `?` | Open help |
+| `Esc` | Close a dialog or clear the active box |
+| `Enter` / `Shift+Enter` | Send a question / new line |
+
+Shortcuts are ignored while typing in a field or when a dialog is open.
 
 The auditor can optionally use a hosted OpenAI-compatible model. Copy `.env.example` to `.env` and fill in the provider, key, base URL and model. Otherwise it stays offline.
 
@@ -39,6 +59,37 @@ The service is CPU-only. After warm-up, a 256px frame takes roughly 50 ms on the
 ![Detection result](artifacts/app_detection.png)
 
 ![Auditor answer](artifacts/app_auditor.png)
+
+![Help and shortcuts](artifacts/app_help.png)
+
+![In-app UAT feedback](artifacts/app_feedback.png)
+
+![Mobile layout](artifacts/app_mobile.png)
+
+---
+
+## Usability and UAT
+
+The UI is designed to be judged as a product, not only as a model demo. The usability layer adds:
+
+- a **guided tour** with saved progress and clickable shortcut cards;
+- **result interpretation** that separates confidence from correctness and explains what to do when scores are low;
+- **confidence presets**, a box toggle, next-sample navigation and a copyable detection summary;
+- **auditor affordances**: follow-up suggestions, copy answer, clear chat and retry on error;
+- **keyboard shortcuts**, focus-trapped dialogs and a skip link;
+- **in-app feedback** stored locally as JSONL, with an average shown in the System tab.
+
+The test plan, personas, tasks, acceptance thresholds and results template live in [`docs/UAT_PLAN.md`](docs/UAT_PLAN.md). The current verification record — including the automated browser pass and the remaining moderated-round template — is in [`docs/UAT_RESULTS.md`](docs/UAT_RESULTS.md).
+
+To run a round:
+
+1. Start the app and open `http://127.0.0.1:8010`.
+2. In the browser console, reset first-run state with `localStorage.removeItem("augle.tour.v1")` if needed.
+3. Follow the task sheet in the plan; record success, time, SEQ and SUS.
+4. Export or inspect `artifacts/feedback.jsonl` (override with `AUGLE_FEEDBACK_PATH`).
+5. Fill the participant and findings tables in the results document.
+
+The feedback endpoint is `POST /api/feedback` (rating 1–5, optional comment/role/page) and the summary is `GET /api/feedback/summary`.
 
 ---
 
@@ -71,7 +122,9 @@ The service is CPU-only. After warm-up, a 256px frame takes roughly 50 ms on the
 |---|---|
 | `collect_and_annotate.py` | Playwright scraper, Grounding DINO zero-shot labeling, COCO writer, schema validator |
 | `app.py` | FastAPI web application: detection, curated samples, auditor chat, health/overview API |
-| `web/` | Framework-free browser UI: upload/drag/paste, live camera, sliders, detection list, auditor chat |
+| `web/` | Framework-free browser UI: guided tour, upload/drag/paste, live camera, presets, result verdicts, detection list, auditor chat, help and feedback dialogs |
+| `docs/UAT_PLAN.md` | Personas, task sheet, metrics, acceptance thresholds and results template |
+| `docs/UAT_RESULTS.md` | Round 0 verification record plus the moderated-round template |
 | `augle/inference.py` | Single-image preprocessing, checkpoint loading, NMS, inverse-letterbox mapping to original pixels |
 | `augle/auditor_service.py` | Keeps the persisted RAG index and auditor alive across HTTP requests |
 | `dataset.py` | Custom `torch.utils.data.Dataset`/`DataLoader`, OpenCV letterbox + affine pipeline, target encoding/decoding |
@@ -588,6 +641,13 @@ The run below is copied from the generated transcript. It was produced by the of
 | `artifacts/test_predictions.jpg` | Ground-truth vs predicted boxes on 12 test images |
 | `artifacts/auditor_demo.md` / `.json` | Full four-question auditor run with tool traces |
 | `artifacts/auditor_index/` | Persistent 202-document vector index |
+| `artifacts/app_home.png` | Landing page with hero, tour and live status |
+| `artifacts/app_detection.png` | Detection result with verdict, presets and box list |
+| `artifacts/app_auditor.png` | Auditor answer with evidence and follow-up chips |
+| `artifacts/app_help.png` | Help dialog with shortcuts and troubleshooting |
+| `artifacts/app_feedback.png` | In-app UAT feedback form |
+| `artifacts/app_mobile.png` | 390 px mobile layout |
+| `docs/UAT_PLAN.md` / `docs/UAT_RESULTS.md` | Usability test plan and verification record |
 
 The raw images are under `data/raw/images/` (261 MB). They are kept separately from the code archive because of size; the manifest and COCO file record every source URL and licence so the set can be rebuilt with the scraper.
 

@@ -11,5 +11,11 @@ __pycache__/
 # Local submission archives (the repository itself is the submission)
 submission/
 
+# Personal interview preparation notes (not part of the submission)
+preparation/
+
+# Local UAT feedback (stored on the machine that runs the app)
+artifacts/feedback.jsonl
+
 # Scratch/test output
 data/coco_test/
