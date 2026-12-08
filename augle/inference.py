@@ -66,6 +66,8 @@ class Prediction:
     candidates: int
     score_threshold: float
     nms_iou: float
+    grid_size: int = 32
+    raw_candidates: int = 1024
 
     def to_dict(self) -> dict[str, Any]:
         return {
@@ -76,6 +78,8 @@ class Prediction:
             ],
             "count": len(self.detections),
             "candidates": self.candidates,
+            "raw_candidates": self.raw_candidates,
+            "grid_size": self.grid_size,
             "inference_ms": round(self.inference_ms, 2),
             "image_size": self.image_size,
             "score_threshold": self.score_threshold,
@@ -169,8 +173,9 @@ class DetectorService:
         )
 
         objectness_logits, box_predictions = self.model(tensor)
+        grid_size = self.image_size // 8
         boxes, scores = decode_predictions(
-            objectness_logits, box_predictions, self.image_size // 8
+            objectness_logits, box_predictions, grid_size
         )
         boxes = boxes[0].cpu()
         scores = scores[0].cpu()
@@ -216,6 +221,8 @@ class DetectorService:
             candidates=candidates,
             score_threshold=float(score_threshold),
             nms_iou=float(nms_iou),
+            grid_size=grid_size,
+            raw_candidates=grid_size * grid_size,
         )
 
     def predict_bytes(

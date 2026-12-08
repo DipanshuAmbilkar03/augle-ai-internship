@@ -56,6 +56,7 @@ const els = {
   verdictLabel: $("#verdict-label"),
   verdictDetail: $("#verdict-detail"),
   resultHint: $("#result-hint"),
+  resultTrace: $("#result-trace"),
   toggleBoxes: $("#toggle-boxes"),
   nextSample: $("#next-sample"),
   resultHelp: $("#result-help"),
@@ -64,6 +65,7 @@ const els = {
   nmsSlider: $("#nms-slider"),
   scoreOutput: $("#score-output"),
   nmsOutput: $("#nms-output"),
+  filterReadout: $("#filter-readout"),
   detections: $("#detections"),
   detectionList: $("#detection-list"),
   detectionCount: $("#detection-count"),
@@ -90,6 +92,8 @@ const els = {
   liveToggle: $("#live-toggle"),
   capturePhoto: $("#capture-photo"),
   helpModal: $("#help-modal"),
+  pipelineHelp: $("#pipeline-help"),
+  controlsHelp: $("#controls-help"),
   feedbackModal: $("#feedback-modal"),
   feedbackForm: $("#feedback-form"),
   feedbackBody: $("#feedback-body"),
@@ -319,8 +323,19 @@ document.addEventListener("DOMContentLoaded", () => {
 function updateSliderLabels() {
   els.scoreOutput.textContent = state.threshold.toFixed(2);
   els.nmsOutput.textContent = state.nms.toFixed(2);
-  els.scoreSlider.setAttribute("aria-valuetext", `${state.threshold.toFixed(2)} — lower shows more boxes`);
-  els.nmsSlider.setAttribute("aria-valuetext", `${state.nms.toFixed(2)} — higher keeps more overlapping boxes`);
+  els.scoreSlider.setAttribute(
+    "aria-valuetext",
+    `${state.threshold.toFixed(2)} — minimum score for a box to appear`,
+  );
+  els.nmsSlider.setAttribute(
+    "aria-valuetext",
+    `${state.nms.toFixed(2)} — overlap above which boxes count as duplicates`,
+  );
+  if (els.filterReadout) {
+    els.filterReadout.textContent =
+      `Showing boxes scoring ≥ ${state.threshold.toFixed(2)} · ` +
+      `duplicates overlapping more than ${Math.round(state.nms * 100)}% are merged.`;
+  }
   $$(".preset").forEach((button) => {
     const active = Math.abs(Number(button.dataset.score) - state.threshold) < 0.001;
     button.classList.toggle("active", active);
@@ -396,6 +411,8 @@ function bindEvents() {
   els.toggleBoxes.addEventListener("click", toggleBoxes);
   els.nextSample.addEventListener("click", nextSample);
   els.resultHelp.addEventListener("click", () => openHelp("results"));
+  els.pipelineHelp.addEventListener("click", () => openHelp("flow"));
+  els.controlsHelp.addEventListener("click", () => openHelp("sliders"));
 
   els.scoreSlider.addEventListener("input", () => {
     state.threshold = Number(els.scoreSlider.value);
@@ -552,11 +569,23 @@ function focusAuditor() {
 
 function openHelp(section) {
   openDialog(els.helpModal, "#help-close");
-  if (section === "results") {
-    requestAnimationFrame(() => {
-      $("#help-results")?.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
-  }
+  const card = $(".modal-card", els.helpModal);
+  if (card) card.scrollTop = 0;
+  const targetId =
+    section === "results"
+      ? "#help-results"
+      : section === "flow"
+        ? "#help-flow"
+        : section === "sliders"
+          ? "#help-sliders"
+          : null;
+  if (!targetId) return;
+  const target = $(targetId);
+  if (!target) return;
+  target.classList.remove("help-highlight");
+  void target.offsetWidth;
+  target.classList.add("help-highlight");
+  setTimeout(() => target.classList.remove("help-highlight"), 1800);
 }
 
 function runTourAction(action) {
@@ -838,6 +867,7 @@ function resetImage() {
   els.emptyState.hidden = false;
   els.canvasWrap.classList.remove("scanning");
   els.badge.textContent = "0 boxes";
+  els.resultTrace.textContent = "";
   els.detectionList.innerHTML = "";
   els.imageMeta.textContent = "—";
   els.inferenceMeta.textContent = "—";
@@ -894,9 +924,14 @@ function renderResult() {
   const data = state.result;
   if (!data) return;
   const count = data.count || 0;
+  const raw = Number(data.raw_candidates || (data.grid_size ? data.grid_size ** 2 : 1024));
+  const threshold = Number(data.score_threshold ?? state.threshold).toFixed(2);
   updateBoxBadge();
   els.imageMeta.textContent = `${data.image.width}×${data.image.height} → ${data.image_size}×${data.image_size}`;
-  els.inferenceMeta.textContent = `${fmtNumber(data.inference_ms, 1)} ms · ${fmtNumber(data.candidates, 0)} candidates`;
+  els.inferenceMeta.textContent = `${fmtNumber(data.inference_ms, 1)} ms`;
+  els.resultTrace.textContent =
+    `${fmtNumber(raw, 0)} cell scores → ${fmtNumber(data.candidates, 0)} above ${threshold} → ` +
+    `${fmtNumber(count, 0)} boxes after duplicate removal`;
   els.resultSummary.hidden = false;
   els.detections.hidden = false;
   els.panelActions.hidden = false;
@@ -1012,7 +1047,7 @@ function drawPreview() {
 function renderDetectionList() {
   const data = state.result;
   els.detectionList.innerHTML = "";
-  els.detectionCount.textContent = `${data.count} of ${data.candidates} candidates`;
+  els.detectionCount.textContent = `${data.count} of ${data.candidates} above cutoff`;
   if (!data.count) {
     const item = document.createElement("li");
     item.className = "detection-empty";

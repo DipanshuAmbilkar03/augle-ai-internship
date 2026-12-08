@@ -69,6 +69,9 @@ def test_predict_maps_boxes_to_original_pixels(service: DetectorService) -> None
     payload = prediction.to_dict()
     assert payload["count"] == len(prediction.detections)
     assert payload["detections"][0]["label"] == "robotic arm"
+    assert payload["grid_size"] == 32
+    assert payload["raw_candidates"] == 1024
+    assert payload["candidates"] <= payload["raw_candidates"]
 
 
 def test_predict_bytes_decodes_jpeg(service: DetectorService) -> None:
@@ -90,6 +93,11 @@ def test_index_page_renders(client: TestClient) -> None:
     assert "Augle Vision" in response.text
     assert "/static/app.js" in response.text
     assert 'id="tour"' in response.text
+    assert 'id="pipeline"' in response.text
+    assert 'id="flow"' in response.text
+    assert 'id="result-trace"' in response.text
+    assert 'id="help-flow"' in response.text
+    assert 'id="help-sliders"' in response.text
     assert 'id="help-modal"' in response.text
     assert 'id="feedback-modal"' in response.text
 

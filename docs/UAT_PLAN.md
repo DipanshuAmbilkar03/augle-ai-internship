@@ -60,10 +60,11 @@ Each task is read aloud verbatim. Record success, time, assists and the SEQ scor
 - Watch for: does the hero CTA, dropzone or tour get used? Any dead ends?
 - Target: ≤ 60 s, no assistance.
 
-### T2 — Read the result
-> "In your own words, what is this result telling you? Is the detector sure?"
+### T2 — Read the result and the pipeline
+> "In your own words, what is this result telling you? Is the detector sure? And what did the app do with your image before it drew these boxes?"
 
-- Success: mentions boxes/scores and that the top score is modest; does not claim the boxes are ground truth.
+- Success: mentions boxes/scores and that the top score is modest; does not claim the boxes are ground truth; names at least one preprocessing or filtering step (resize, 32×32 grid, confidence cutoff, duplicate removal).
+- Watch for: whether the pipeline strip or result trace is noticed; whether the slider purpose is understood.
 - Target: correct interpretation without opening Help.
 
 ### T3 — Compare thresholds

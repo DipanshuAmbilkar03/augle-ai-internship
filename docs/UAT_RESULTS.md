@@ -22,6 +22,10 @@
 | Box toggle | Press `B`, then `B` again | Button reads `Show boxes`/`Hide boxes`, `aria-pressed` flips, badge shows `24 boxes · hidden` then `24 boxes` | Pass |
 | Confidence preset | Click `Strict 0.20` | Slider becomes `0.20`, preset `aria-pressed="true"`, detection re-runs | Pass |
 | Result verdict | Read summary after detection | Plain-language verdict plus hint; colour-coded teal/amber/coral legend | Pass |
+| Pipeline strip | Load page, read detector header | 4 steps: image in → resize → scan 32×32 (1,024 boxes) → filter; help opens to the full flow | Pass |
+| Result trace | Run a sample at 0.10 | `1,024 cell scores → 208 above 0.10 → 6 boxes after duplicate removal` | Pass |
+| Slider explainer | Change preset, open `What do these filters do?` | Filter readout updates (`≥ 0.20`, `> 50%`); help opens to the confidence/NMS section | Pass |
+| Auditor scope | Load page, read auditor header | Note states the chat audits the dataset/run and the uploaded image goes only to the detector | Pass |
 | Auditor | Click a suggested question | Answer arrives, 3 follow-up chips, `Copy answer` action, session `2 images · 1 question` | Pass |
 | Evidence | Expand retrieved evidence / tool calls | Tables and lists render without layout breakage | Pass |
 | Clear chat | Click `Clear chat` | Chat returns to intro, 4 suggestions restored, button hides again | Pass |
@@ -77,6 +81,8 @@ Test data was written to a temporary path during verification, so the repository
 
 | Finding | Severity | Fix |
 |---|---|---|
+| First-run users could not explain what happens to an uploaded image or why the confidence/NMS sliders exist | P1 | Added the always-visible 4-step pipeline, a per-result trace (`1,024 cell scores → … → boxes after duplicate removal`), plain-language slider labels, and help sections for the image flow and slider purpose |
+| Users could think the auditor analyses the uploaded photo | P1 | Added a scope note in the auditor: the chat audits the dataset and training run; the image goes only to the detector |
 | First-run users had no obvious path from landing page to a result | P1 | Added the 4-step tour with saved progress and clickable cards |
 | A raw score did not tell a non-ML user whether to trust the result | P1 | Added verdict card (`Confident` / `Possible` / `Low-confidence` / `No arm`), top score, threshold and a plain-language hint |
 | Markdown tables from the auditor rendered as plain pipes | P2 | Added a safe table renderer with horizontal scroll on narrow screens |

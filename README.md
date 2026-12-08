@@ -50,6 +50,23 @@ What you can do in the UI:
 
 Shortcuts are ignored while typing in a field or when a dialog is open.
 
+### What happens to an uploaded image
+
+1. **Stay local.** The browser sends the file to the local FastAPI process; it is decoded and never uploaded to a third party.
+2. **Letterbox.** The image is scaled without stretching and padded to 256×256. The padding and scale are recorded so boxes can be mapped back later.
+3. **Scan.** The CNN scores a 32×32 grid: 1,024 cells, each proposing one box and a confidence score.
+4. **Cut off weak boxes.** The confidence slider drops every proposal below the chosen score.
+5. **Remove duplicates.** NMS keeps the highest-scoring box and suppresses boxes that overlap it more than the NMS-IoU slider allows.
+6. **Map back and draw.** Surviving boxes are converted from the 256×256 letterbox to original-image pixels and drawn on the canvas.
+
+The result card shows the exact trace, for example:
+
+```text
+1,024 cell scores → 208 above 0.10 → 6 boxes after duplicate removal
+```
+
+The two sliders only filter the model's proposals; they do not retrain or change the model. The auditor is a separate path: it answers questions about the dataset and training run, not about the uploaded photo.
+
 The auditor can optionally use a hosted OpenAI-compatible model. Copy `.env.example` to `.env` and fill in the provider, key, base URL and model. Otherwise it stays offline.
 
 The service is CPU-only. After warm-up, a 256px frame takes roughly 50 ms on the development machine; the first request is slower because the checkpoint and embedding model are loaded at startup.

@@ -62,7 +62,7 @@
             Use camera
           </button>
         </div>
-        <p class="hero-hint">New here? <a href="#tour">Take the 4-step tour</a> · <button type="button" class="link-button" id="hero-help">keyboard shortcuts</button></p>
+        <p class="hero-hint">New here? <a href="#tour">Take the 4-step tour</a> · <a href="#flow">How the app fits together</a> · <button type="button" class="link-button" id="hero-help">keyboard shortcuts</button></p>
       </div>
       <div class="hero-stats" aria-label="Project statistics">
         <div class="stat-card">
@@ -146,6 +146,29 @@
           <span class="chip" id="model-chip">loading model…</span>
         </header>
 
+        <ol class="pipeline" id="pipeline" aria-label="What happens to your image">
+          <li class="pipeline-step">
+            <span class="pipeline-num">1</span>
+            <div><strong>Image in</strong><span>upload · camera · sample</span></div>
+          </li>
+          <li class="pipeline-step">
+            <span class="pipeline-num">2</span>
+            <div><strong>Resize</strong><span>letterbox to 256×256</span></div>
+          </li>
+          <li class="pipeline-step">
+            <span class="pipeline-num">3</span>
+            <div><strong>Scan</strong><span>32×32 grid → 1,024 boxes</span></div>
+          </li>
+          <li class="pipeline-step">
+            <span class="pipeline-num">4</span>
+            <div><strong>Filter</strong><span>score cutoff + duplicates</span></div>
+          </li>
+        </ol>
+        <div class="pipeline-foot">
+          <p>Every box you see comes from this exact sequence.</p>
+          <button type="button" class="link-button" id="pipeline-help">What happens to my image? ↓</button>
+        </div>
+
         <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Upload an image">
           <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp,image/bmp" hidden>
           <div class="drop-icon" aria-hidden="true">
@@ -193,25 +216,39 @@
             <button type="button" class="mini-btn" id="result-help" title="How to read this result (?)">How to read this</button>
           </div>
           <p class="result-hint" id="result-hint"></p>
+          <p class="result-trace" id="result-trace"></p>
         </div>
 
         <div class="controls" id="controls" hidden>
-          <label class="control">
-            <span class="control-label">Confidence <output id="score-output">0.10</output></span>
-            <input type="range" id="score-slider" min="0.01" max="0.9" step="0.01" value="0.10" aria-label="Confidence threshold" aria-describedby="score-hint">
-            <span class="control-hint" id="score-hint">Lower = more boxes, more false positives</span>
-          </label>
-          <label class="control">
-            <span class="control-label">NMS IoU <output id="nms-output">0.50</output></span>
-            <input type="range" id="nms-slider" min="0.1" max="0.9" step="0.05" value="0.5" aria-label="NMS IoU threshold" aria-describedby="nms-hint">
-            <span class="control-hint" id="nms-hint">Higher = keep more overlapping boxes</span>
-          </label>
+          <div class="controls-head">
+            <div>
+              <h3>Fine-tune what is shown</h3>
+              <p>Pick a preset. Open Advanced only if you want to change the two filters yourself.</p>
+            </div>
+            <button type="button" class="link-button" id="controls-help">What do these filters do?</button>
+          </div>
           <div class="preset-row" role="group" aria-label="Confidence presets">
             <span class="preset-label">Quick presets</span>
-            <button type="button" class="preset" data-score="0.05" aria-pressed="false">More boxes <span>0.05</span></button>
-            <button type="button" class="preset active" data-score="0.10" aria-pressed="true">Balanced <span>0.10</span></button>
-            <button type="button" class="preset" data-score="0.20" aria-pressed="false">Strict <span>0.20</span></button>
+            <button type="button" class="preset" data-score="0.05" aria-pressed="false" title="Show weaker candidates too">More boxes <span>0.05</span></button>
+            <button type="button" class="preset active" data-score="0.10" aria-pressed="true" title="Recommended starting point">Balanced <span>0.10</span></button>
+            <button type="button" class="preset" data-score="0.20" aria-pressed="false" title="Keep only stronger detections">Strict <span>0.20</span></button>
           </div>
+          <details class="advanced-controls" id="advanced-controls">
+            <summary>Advanced: confidence cutoff &amp; duplicate overlap</summary>
+            <div class="advanced-grid">
+              <label class="control">
+                <span class="control-label">Confidence cutoff <output id="score-output">0.10</output></span>
+                <input type="range" id="score-slider" min="0.01" max="0.9" step="0.01" value="0.10" aria-label="Confidence threshold" aria-describedby="score-hint">
+                <span class="control-hint" id="score-hint">Minimum score for a box to appear. Lower = more boxes, more false positives.</span>
+              </label>
+              <label class="control">
+                <span class="control-label">Duplicate overlap <output id="nms-output">0.50</output></span>
+                <input type="range" id="nms-slider" min="0.1" max="0.9" step="0.05" value="0.5" aria-label="NMS IoU threshold" aria-describedby="nms-hint" title="NMS IoU — overlap above which boxes count as duplicates">
+                <span class="control-hint" id="nms-hint">Two boxes overlapping more than this count as duplicates. Higher = keep more overlapping boxes.</span>
+              </label>
+            </div>
+            <p class="filter-readout" id="filter-readout">Showing boxes scoring ≥ 0.10 · duplicates with more than 50% overlap are merged.</p>
+          </details>
         </div>
 
         <div class="detections" id="detections" hidden>
@@ -230,8 +267,9 @@
         </div>
 
         <div class="empty-state" id="empty-state">
-          <p><strong>No image loaded.</strong> The detector runs at 256×256 on CPU,
-          then maps boxes back to your original resolution. Try a sample above — it takes one click.</p>
+          <p><strong>No image loaded.</strong> Add one above and the app will resize it to
+          256×256, score 1,024 grid cells, drop weak boxes with the confidence cutoff,
+          merge duplicate boxes, then draw what remains on your original image.</p>
         </div>
       </article>
 
@@ -253,11 +291,12 @@
         </div>
 
         <div class="tab-panel" id="panel-ask" role="tabpanel">
+          <p class="auditor-scope"><strong>Scope:</strong> this chat audits the dataset and training run. Your uploaded image goes only to the detector — it is not sent here.</p>
           <div class="chat" id="chat" aria-live="polite">
             <div class="msg msg-assistant intro">
               <div class="msg-avatar">A</div>
               <div class="msg-body">
-                <p><strong>I audit the dataset and the training run.</strong> I retrieve from 202 generated documents and compute exact statistics with six Python tools — no guessed numbers.</p>
+                <p><strong>I audit the dataset and the training run.</strong> I retrieve from 202 generated documents and compute exact statistics with six Python tools — no guessed numbers. I do not look at the image you upload; that goes only to the detector.</p>
                 <p class="muted">Try one of these:</p>
                 <div class="suggestions" id="suggestions"></div>
               </div>
@@ -318,16 +357,16 @@
       </aside>
     </section>
 
-    <section class="flow-band" aria-label="How it works">
+    <section class="flow-band" id="flow" aria-label="How it works">
       <div class="flow-intro">
         <p class="eyebrow"><span class="eyebrow-line"></span> One pipeline</p>
         <h2>From pixels to an answer you can check.</h2>
       </div>
       <div class="flow-steps">
-        <div class="flow-step"><span>1</span><strong>Image</strong><p>Letterbox to 256, ImageNet normalisation — exactly as in training.</p></div>
-        <div class="flow-step"><span>2</span><strong>Detector</strong><p>3.1M-param residual CNN, 32×32 anchor-free head, focal + CIoU.</p></div>
-        <div class="flow-step"><span>3</span><strong>Boxes</strong><p>NMS, score threshold, inverse letterbox back to original pixels.</p></div>
-        <div class="flow-step"><span>4</span><strong>Auditor</strong><p>Retrieval plus six exact tools. Numbers computed, not guessed.</p></div>
+        <div class="flow-step"><span>1</span><strong>Image</strong><p>Your photo is letterboxed to 256×256. It never leaves the machine.</p></div>
+        <div class="flow-step"><span>2</span><strong>Detector</strong><p>A 3.1M-param CNN scores a 32×32 grid — 1,024 candidate boxes.</p></div>
+        <div class="flow-step"><span>3</span><strong>Filter</strong><p>Confidence drops weak boxes, NMS merges duplicates, boxes map back to your pixels.</p></div>
+        <div class="flow-step"><span>4</span><strong>Auditor</strong><p>Separate from the image: ask about the dataset and training run. Answers cite documents and tools.</p></div>
       </div>
     </section>
   </main>
@@ -391,6 +430,22 @@
             <li>Use the presets or sliders to compare more boxes against stricter ones.</li>
             <li>Ask the auditor a question and open <em>Retrieved evidence</em> to check the receipts.</li>
           </ol>
+        </section>
+        <section class="help-block" id="help-flow">
+          <h3>What happens to your image</h3>
+          <ol class="help-list">
+            <li><strong>Add it.</strong> Upload, paste, open the camera, or pick a sample. The image stays on this machine.</li>
+            <li><strong>Resize it.</strong> The app letterboxes the photo to 256×256 — scaled without stretching and padded to a square.</li>
+            <li><strong>Scan it.</strong> The CNN splits that square into a 32×32 grid. Each of the 1,024 cells proposes one box and a confidence score.</li>
+            <li><strong>Filter it.</strong> The confidence cutoff drops weak boxes. NMS removes duplicates. At most 100 boxes survive.</li>
+            <li><strong>Map it back.</strong> Boxes are converted from the 256×256 letterbox to your original pixel coordinates, then drawn on the photo.</li>
+          </ol>
+        </section>
+        <section class="help-block" id="help-sliders">
+          <h3>Why confidence and NMS IoU?</h3>
+          <p><strong>Confidence</strong> is the minimum score a box needs to be shown. Every grid cell produces a score, including background, so the cutoff decides how many weak candidates appear. Lower = more boxes and more false positives; higher = fewer, stricter boxes.</p>
+          <p><strong>NMS IoU</strong> controls duplicate removal. IoU is the overlap between two boxes: 0 means no overlap, 1 means identical. Non-maximum suppression keeps the highest-scoring box and removes any other box that overlaps it more than this value. Higher = keep more overlapping boxes; lower = merge more aggressively.</p>
+          <p>The defaults are 0.10 confidence and 0.50 NMS IoU. This baseline scores conservatively, so 0.10 is a useful starting point; the presets jump to 0.05 for weaker candidates or 0.20 for stricter boxes.</p>
         </section>
         <section class="help-block" id="help-results">
           <h3>Reading the results</h3>
