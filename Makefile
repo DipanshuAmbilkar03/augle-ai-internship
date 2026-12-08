@@ -1,4 +1,4 @@
-.PHONY: install scrape annotate validate train audit demo test lint
+.PHONY: install scrape annotate validate train audit demo app test lint
 
 install:
 	python -m pip install -r requirements.txt
@@ -22,9 +22,12 @@ audit:
 demo:
 	python llm_auditor.py demo
 
+app:
+	python app.py
+
 test:
 	python -m pytest -q tests
 
 lint:
-	ruff check augle collect_and_annotate.py dataset.py train.py llm_auditor.py tests
-	ruff format --check augle collect_and_annotate.py dataset.py train.py llm_auditor.py tests
+	ruff check augle app.py collect_and_annotate.py dataset.py train.py llm_auditor.py tests
+	ruff format --check augle app.py collect_and_annotate.py dataset.py train.py llm_auditor.py tests

@@ -8,6 +8,40 @@ The pipeline collects a licensed image dataset with **Playwright**, auto-labels 
 
 ---
 
+## Run the web app
+
+The complete application is a FastAPI service with a browser UI. It loads the trained checkpoint once, accepts uploads or live camera frames, and wraps the RAG auditor behind the same six tools.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python app.py
+```
+
+Open **http://127.0.0.1:8010** (or run `make app`). No API key is required.
+
+What you can do in the UI:
+
+- **Detect**: drop an image, paste with `Ctrl+V`, browse, or click one of the six labelled samples. Boxes are drawn in original-image pixels with the score, area and NMS applied.
+- **Live input**: open the camera, start live detection, and watch boxes track the arm. Nothing leaves the machine.
+- **Tune**: move the confidence and NMS-IoU sliders; the image is re-scored immediately.
+- **Export**: download the annotated PNG or the raw detection JSON.
+- **Audit**: ask about counts, licences, imbalance or overfitting. The deterministic offline planner works with no key and calls the same Python tools as the LLM path.
+- **Inspect the system**: the System tab shows the live checkpoint, held-out metrics, pipeline and API endpoints. Interactive docs are at **/api/docs**.
+
+The auditor can optionally use a hosted OpenAI-compatible model. Copy `.env.example` to `.env` and fill in the provider, key, base URL and model. Otherwise it stays offline.
+
+The service is CPU-only. After warm-up, a 256px frame takes roughly 50 ms on the development machine; the first request is slower because the checkpoint and embedding model are loaded at startup.
+
+![Augle Vision web app](artifacts/app_home.png)
+
+![Detection result](artifacts/app_detection.png)
+
+![Auditor answer](artifacts/app_auditor.png)
+
+---
+
 ## Results at a glance
 
 | Metric | Value |
@@ -36,6 +70,10 @@ The pipeline collects a licensed image dataset with **Playwright**, auto-labels 
 | File | Purpose |
 |---|---|
 | `collect_and_annotate.py` | Playwright scraper, Grounding DINO zero-shot labeling, COCO writer, schema validator |
+| `app.py` | FastAPI web application: detection, curated samples, auditor chat, health/overview API |
+| `web/` | Framework-free browser UI: upload/drag/paste, live camera, sliders, detection list, auditor chat |
+| `augle/inference.py` | Single-image preprocessing, checkpoint loading, NMS, inverse-letterbox mapping to original pixels |
+| `augle/auditor_service.py` | Keeps the persisted RAG index and auditor alive across HTTP requests |
 | `dataset.py` | Custom `torch.utils.data.Dataset`/`DataLoader`, OpenCV letterbox + affine pipeline, target encoding/decoding |
 | `train.py` | Custom residual CNN, focal + CIoU loss, warmup-cosine LR, early stopping, TensorBoard, checkpoints, mAP |
 | `llm_auditor.py` | RAG ingestion, Sentence-Transformers/NumPy vector store, tool calling, OpenAI/Anthropic/offline agents |
@@ -43,7 +81,7 @@ The pipeline collects a licensed image dataset with **Playwright**, auto-labels 
 | `README.md` | Setup, architecture, reproducibility, demo outputs |
 | `augle/geometry.py` | Shared OpenCV geometry: letterbox, affine transforms, masks, NMS |
 | `augle/coco_utils.py` | COCO validation, deterministic splits, statistical health metrics |
-| `tests/` | Geometry, COCO validation and dataset regression tests |
+| `tests/` | Geometry, COCO, dataset, inference and web-API regression tests |
 | `scripts/plot_metrics.py` | Converts the JSONL training log into the curves above |
 | `scripts/evaluate.py` | Reloads `best.pt`, recomputes held-out test metrics, renders a prediction grid |
 
@@ -85,7 +123,7 @@ python llm_auditor.py build
 python llm_auditor.py demo
 ```
 
-Or use the `Makefile` shortcuts: `make install`, `make scrape`, `make annotate`, `make train`, `make audit`, `make demo`, `make test`.
+Or use the `Makefile` shortcuts: `make install`, `make scrape`, `make annotate`, `make train`, `make audit`, `make demo`, `make app`, `make test`.
 
 ---
 
@@ -348,7 +386,7 @@ The offline planner is intentionally transparent: it labels its answer as offlin
 
 ### 5.4 End-to-end demo run (logged output)
 
-Full transcript for all four questions: [`artifacts/auditor_demo.md`](artifacts/auditor_demo.md). The demo exercises four distinct tool-call scenarios:
+Full transcript for all four questions: [`artifacts/auditor_demo.md`](artifacts/auditor_demo.md). The checked-in transcript is a live run through an OpenAI-compatible endpoint, which demonstrates the function-calling path; the excerpt below is from the offline planner (the web app default), so both modes are represented. The demo exercises four distinct tool-call scenarios:
 
 1. **Dataset health + box-area distribution** → `dataset_overview`, `box_area_stats`, `class_balance`, `training_summary`
 2. **Suspiciously small boxes** → `find_suspicious_boxes`, `box_area_stats`
@@ -526,6 +564,7 @@ The run below is copied from the generated transcript. It was produced by the of
 ### Known limitations
 
 - **CPU training**: the detector is small and trained at 256px for a 2-day assignment, not a production-scale detector. mAP is modest on a 168-image, auto-labelled dataset (134 training images).
+- **Low confidence scores**: the checkpoint's best demo scores sit around 0.11-0.23, so the web app defaults its slider to 0.10. Lowering it to 0.05 exposes many overlapping candidates; this is a property of the baseline model, not the web layer.
 - **Label noise**: Grounding DINO boxes can be loose or duplicated; NMS and area filters reduce but do not eliminate this.
 - **Single class**: the assignment's example mentions class imbalance. This dataset has one class, so the `class_balance` tool reports that class imbalance is not applicable and analyses image-level density instead. The tool is written generically and will report per-class imbalance for multi-class COCO files.
 - **Wikimedia rate limits**: the scraper uses the thumbnail endpoint and batched metadata requests to stay within limits. A very large scrape may still need a longer delay.

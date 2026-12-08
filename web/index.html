@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Augle Vision · Detector + Auditor</title>
+  <meta name="description" content="Robotic-arm detection and dataset auditing, end to end.">
+  <meta name="theme-color" content="#f6f1e6">
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Augle Vision home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <rect x="3" y="3" width="26" height="26" rx="7" stroke="currentColor" stroke-width="1.6"/>
+          <path d="M9 21.5 13.4 11h5.2L23 21.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M11.4 17.4h9.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          <circle cx="16" cy="8.2" r="1.7" fill="currentColor"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <strong>Augle Vision</strong>
+        <small>detector + auditor</small>
+      </span>
+    </a>
+    <nav class="topnav" aria-label="Sections">
+      <a href="#detector">Detector</a>
+      <a href="#auditor">Auditor</a>
+      <a href="#system" data-tab-link="system">System</a>
+      <a href="/api/docs" target="_blank" rel="noreferrer">API</a>
+    </nav>
+    <div class="status-pill" id="status-pill" title="Backend status">
+      <span class="status-dot" id="status-dot"></span>
+      <span id="status-text">connecting</span>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Robotic arm · end-to-end</p>
+        <h1>See it. Box it.<br><em>Ask why.</em></h1>
+        <p class="hero-sub">
+          A 3.1M-parameter detector trained from scratch on 168 licensed images,
+          paired with a retrieval-augmented auditor that answers with numbers and
+          receipts. Upload a photo or open your camera.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="hero-upload">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 14V4m0 0L6 8m4-4 4 4M4 14v2h12v-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Upload an image
+          </button>
+          <button class="btn btn-ghost" id="hero-camera">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="5.5" width="15" height="11" rx="2.2" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="11" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M7 5.5 8.2 3.5h3.6L13 5.5" stroke="currentColor" stroke-width="1.5"/></svg>
+            Use camera
+          </button>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="Project statistics">
+        <div class="stat-card">
+          <span class="stat-kicker">Dataset</span>
+          <strong id="stat-images">168</strong>
+          <span class="stat-label">licensed images</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-kicker">Labels</span>
+          <strong id="stat-boxes">283</strong>
+          <span class="stat-label">validated boxes</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-kicker">Model</span>
+          <strong id="stat-params">3.1M</strong>
+          <span class="stat-label">parameters · CPU</span>
+        </div>
+        <div class="stat-card accent">
+          <span class="stat-kicker">Held-out test</span>
+          <strong id="stat-map">0.117</strong>
+          <span class="stat-label">mAP@0.5</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="workspace" id="detector">
+      <article class="panel detector-panel">
+        <header class="panel-head">
+          <div>
+            <p class="panel-index">01 · Detector</p>
+            <h2>Find the arm</h2>
+          </div>
+          <span class="chip" id="model-chip">loading model…</span>
+        </header>
+
+        <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Upload an image">
+          <input type="file" id="file-input" accept="image/jpeg,image/png,image/webp,image/bmp" hidden>
+          <div class="drop-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <rect x="5" y="9" width="38" height="30" rx="5" stroke="currentColor" stroke-width="1.7"/>
+              <circle cx="17" cy="20" r="3.4" stroke="currentColor" stroke-width="1.7"/>
+              <path d="m8 34 10.5-9 7 6 5-4L40 34" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <p class="drop-title">Drop an image here</p>
+          <p class="drop-sub">or <span class="link-like">browse</span> · paste with <kbd>Ctrl</kbd>+<kbd>V</kbd></p>
+          <p class="drop-meta">JPEG, PNG, WebP · up to 16 MB</p>
+          <div class="samples-wrap">
+            <span class="samples-label">Or try a labelled sample</span>
+            <div class="samples" id="samples" aria-label="Sample images"></div>
+          </div>
+        </div>
+
+        <div class="viewer" id="viewer" hidden>
+          <div class="canvas-wrap" id="canvas-wrap">
+            <canvas id="preview-canvas"></canvas>
+            <div class="viewer-badge" id="viewer-badge">0 boxes</div>
+            <button class="viewer-reset" id="reset-image" title="Choose another image" aria-label="Choose another image">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </button>
+            <div class="scanline" id="scanline" aria-hidden="true"></div>
+          </div>
+          <div class="viewer-meta">
+            <span id="image-meta">—</span>
+            <span id="inference-meta">—</span>
+          </div>
+        </div>
+
+        <div class="controls" id="controls" hidden>
+          <label class="control">
+            <span class="control-label">Confidence <output id="score-output">0.10</output></span>
+            <input type="range" id="score-slider" min="0.01" max="0.9" step="0.01" value="0.10">
+            <span class="control-hint">Lower = more boxes, more false positives</span>
+          </label>
+          <label class="control">
+            <span class="control-label">NMS IoU <output id="nms-output">0.50</output></span>
+            <input type="range" id="nms-slider" min="0.1" max="0.9" step="0.05" value="0.5">
+            <span class="control-hint">Higher = keep more overlapping boxes</span>
+          </label>
+        </div>
+
+        <div class="detections" id="detections" hidden>
+          <div class="detections-head">
+            <h3>Detections</h3>
+            <span id="detection-count">0</span>
+          </div>
+          <ol class="detection-list" id="detection-list"></ol>
+        </div>
+
+        <div class="panel-actions" id="panel-actions" hidden>
+          <button class="btn btn-small btn-ghost" id="download-image">Download annotated</button>
+          <button class="btn btn-small btn-ghost" id="download-json">Download JSON</button>
+          <button class="btn btn-small btn-ghost" id="new-image">New image</button>
+        </div>
+
+        <div class="empty-state" id="empty-state">
+          <p><strong>No image loaded.</strong> The detector runs at 256×256 on CPU,
+          then maps boxes back to your original resolution.</p>
+        </div>
+      </article>
+
+      <aside class="panel auditor-panel" id="auditor">
+        <header class="panel-head">
+          <div>
+            <p class="panel-index">02 · Auditor</p>
+            <h2>Ask the run</h2>
+          </div>
+          <span class="chip" id="provider-chip">offline planner</span>
+        </header>
+
+        <div class="tabs" role="tablist" aria-label="Auditor views">
+          <button class="tab active" id="tab-ask" role="tab" aria-selected="true">Ask</button>
+          <button class="tab" id="tab-system" role="tab" aria-selected="false">System</button>
+        </div>
+
+        <div class="tab-panel" id="panel-ask" role="tabpanel">
+          <div class="chat" id="chat" aria-live="polite">
+            <div class="msg msg-assistant intro">
+              <div class="msg-avatar">A</div>
+              <div class="msg-body">
+                <p><strong>I audit the dataset and the training run.</strong> I retrieve from 202 generated documents and compute exact statistics with six Python tools — no guessed numbers.</p>
+                <p class="muted">Try one of these:</p>
+                <div class="suggestions" id="suggestions"></div>
+              </div>
+            </div>
+          </div>
+          <form class="composer" id="audit-form">
+            <textarea id="question" rows="1" maxlength="800" placeholder="Ask about boxes, licences, overfitting…" aria-label="Question for the auditor"></textarea>
+            <button class="send-btn" id="send-btn" type="submit" aria-label="Send question">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m3 10 13-6-4.2 12-2.4-4.6L3 10Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m9.4 11.4 3.4-3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </button>
+          </form>
+          <p class="provider-note" id="provider-note">Deterministic offline planner. Same tools, retrieval and numbers as the LLM path.</p>
+        </div>
+
+        <div class="tab-panel" id="panel-system" role="tabpanel" hidden>
+          <div class="system-scroll">
+            <section class="system-block">
+              <h3>Live model</h3>
+              <dl class="fact-grid" id="model-facts"></dl>
+            </section>
+            <section class="system-block">
+              <h3>Held-out metrics</h3>
+              <div class="metric-table" id="metric-table"></div>
+            </section>
+            <section class="system-block">
+              <h3>Pipeline</h3>
+              <ol class="pipeline-list">
+                <li><span>01</span><div><strong>Collect</strong>Playwright + MediaWiki API · 170 licensed images</div></li>
+                <li><span>02</span><div><strong>Label</strong>Grounding DINO · prompt “robotic arm.” · NMS + area filter</div></li>
+                <li><span>03</span><div><strong>Validate</strong>COCO schema, geometry, splits · 0 errors / 0 warnings</div></li>
+                <li><span>04</span><div><strong>Train</strong>Custom residual CNN · focal + CIoU · 27 epochs on CPU</div></li>
+                <li><span>05</span><div><strong>Audit</strong>202 docs · MiniLM + NumPy cosine · 6 tools</div></li>
+              </ol>
+            </section>
+            <section class="system-block">
+              <h3>API</h3>
+              <p class="muted small">Everything the UI does is available over HTTP.</p>
+              <div class="endpoint-list">
+                <code>POST /api/detect</code><span>multipart image → boxes</span>
+                <code>POST /api/audit</code><span>question → cited answer</span>
+                <code>GET /api/overview</code><span>dataset + metrics</span>
+                <a href="/api/docs" target="_blank" rel="noreferrer">OpenAPI docs ↗</a>
+              </div>
+            </section>
+            <section class="system-block">
+              <h3>Project</h3>
+              <p class="muted small">Robotic-arm detection, from Wikimedia curation to a RAG auditor. Code, tests and the full write-up live in the repository.</p>
+              <a class="repo-link" href="https://github.com/DipanshuAmbilkar03/augle-ai-internship" target="_blank" rel="noreferrer">github.com/DipanshuAmbilkar03/augle-ai-internship ↗</a>
+            </section>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="flow-band" aria-label="How it works">
+      <div class="flow-intro">
+        <p class="eyebrow"><span class="eyebrow-line"></span> One pipeline</p>
+        <h2>From pixels to an answer you can check.</h2>
+      </div>
+      <div class="flow-steps">
+        <div class="flow-step"><span>1</span><strong>Image</strong><p>Letterbox to 256, ImageNet normalisation — exactly as in training.</p></div>
+        <div class="flow-step"><span>2</span><strong>Detector</strong><p>3.1M-param residual CNN, 32×32 anchor-free head, focal + CIoU.</p></div>
+        <div class="flow-step"><span>3</span><strong>Boxes</strong><p>NMS, score threshold, inverse letterbox back to original pixels.</p></div>
+        <div class="flow-step"><span>4</span><strong>Auditor</strong><p>Retrieval plus six exact tools. Numbers computed, not guessed.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>Augle Vision</strong>
+      <span>Built for the Augle AI AI/ML internship · 2026</span>
+    </div>
+    <div class="footer-links">
+      <a href="/api/docs" target="_blank" rel="noreferrer">API docs</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="camera-modal" id="camera-modal" hidden>
+    <div class="camera-card" role="dialog" aria-modal="true" aria-labelledby="camera-title">
+      <header>
+        <div>
+          <p class="panel-index">Live input</p>
+          <h2 id="camera-title">Camera</h2>
+        </div>
+        <button class="icon-btn" id="camera-close" aria-label="Close camera">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+        </button>
+      </header>
+      <div class="camera-stage">
+        <video id="camera-video" autoplay playsinline muted></video>
+        <canvas id="camera-overlay"></canvas>
+        <div class="camera-hud" id="camera-hud">camera off</div>
+        <div class="camera-error" id="camera-error" hidden>Camera permission was denied. You can still upload an image.</div>
+      </div>
+      <div class="camera-actions">
+        <button class="btn btn-ghost" id="live-toggle">Start live detect</button>
+        <button class="btn btn-primary" id="capture-photo" disabled>Capture &amp; use</button>
+      </div>
+      <p class="camera-note">Live mode sends frames to the local detector. Nothing leaves your machine.</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
