@@ -375,7 +375,7 @@ async function loadSamples() {
       image.loading = "lazy";
 
       const caption = document.createElement("span");
-      caption.textContent = `${sample.boxes} box${sample.boxes === 1 ? "" : "es"}`;
+      caption.textContent = `${sample.boxes} label${sample.boxes === 1 ? "" : "s"}`;
 
       button.append(image, caption);
       button.addEventListener("click", (event) => {

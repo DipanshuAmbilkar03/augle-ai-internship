@@ -47,7 +47,7 @@ MAX_PIXELS = 40_000_000
 UPLOAD_CHUNK = 1024 * 1024
 
 # Curated from the labelled set: different robots, sizes and box counts.
-SAMPLE_IMAGE_IDS = (13, 137, 121, 9, 125, 44)
+SAMPLE_IMAGE_IDS = (13, 9, 44, 143, 152, 125)
 SAMPLE_THUMB_MAX = 360
 SAMPLE_IMAGE_MAX = 1400
 
