@@ -110,13 +110,17 @@ class AuditorService:
         self.available = True
 
     def status(self) -> dict[str, Any]:
+        try:
+            index_display = str(self.index_dir.resolve().relative_to(ROOT))
+        except ValueError:
+            index_display = str(self.index_dir)
         return {
             "available": self.available,
             "provider": self.provider,
             "model": self.model,
             "documents": self.documents,
             "embedder": self.embedder_name,
-            "index": str(self.index_dir),
+            "index": index_display,
             "error": self.error,
         }
 

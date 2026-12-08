@@ -11,6 +11,8 @@ const state = {
   threshold: 0.10,
   nms: 0.5,
   busy: false,
+  pendingDetect: false,
+  generation: 0,
   activeDetection: -1,
   detectTimer: null,
   camera: {
@@ -139,6 +141,12 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 function bindEvents() {
+  // Prevent the browser from navigating away when a file is dropped outside
+  // the dropzone; the dropzone has its own handler.
+  ["dragover", "drop"].forEach((name) => {
+    window.addEventListener(name, (event) => event.preventDefault());
+  });
+
   els.dropzone.addEventListener("click", () => els.fileInput.click());
   els.dropzone.addEventListener("keydown", (event) => {
     if (event.key === "Enter" || event.key === " ") {
@@ -422,8 +430,10 @@ function handleFile(file) {
     return;
   }
   if (state.imageUrl) URL.revokeObjectURL(state.imageUrl);
+  state.generation += 1;
   state.file = file;
   state.result = null;
+  state.pendingDetect = false;
   state.activeDetection = -1;
   state.imageUrl = URL.createObjectURL(file);
 
@@ -448,6 +458,8 @@ function handleFile(file) {
 
 function resetImage() {
   if (state.imageUrl) URL.revokeObjectURL(state.imageUrl);
+  state.generation += 1;
+  state.pendingDetect = false;
   state.file = null;
   state.image = null;
   state.imageUrl = null;
@@ -473,8 +485,15 @@ function scheduleDetect() {
 }
 
 async function detect() {
-  if (!state.file || state.busy) return;
+  const file = state.file;
+  const generation = state.generation;
+  if (!file) return;
+  if (state.busy) {
+    state.pendingDetect = true;
+    return;
+  }
   state.busy = true;
+  state.pendingDetect = false;
   els.canvasWrap.classList.add("scanning");
   els.badge.textContent = "scanning…";
   try {
@@ -484,17 +503,24 @@ async function detect() {
       max_detections: "100",
     });
     const form = new FormData();
-    form.append("file", state.file, state.file.name || "frame.jpg");
+    form.append("file", file, file.name || "frame.jpg");
     const data = await jsonRequest(`/api/detect?${params}`, { method: "POST", body: form });
+    if (generation !== state.generation) return;
     state.result = data;
     state.activeDetection = -1;
     renderResult();
   } catch (error) {
-    toast(error.message || "Detection failed", "error");
-    els.badge.textContent = "error";
+    if (generation === state.generation) {
+      toast(error.message || "Detection failed", "error");
+      els.badge.textContent = "error";
+    }
   } finally {
     state.busy = false;
     els.canvasWrap.classList.remove("scanning");
+    if (state.pendingDetect && state.file) {
+      state.pendingDetect = false;
+      detect();
+    }
   }
 }
 
